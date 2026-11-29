@@ -18,14 +18,14 @@ holds the exact diffs; this file is the human-readable summary.
 | P2 | Remove the four priority claims; cite da Silva & Avelino and "Beyond Individual Intelligence" | ☑ (review wording) |
 | P3 | Correct statements about own materials (S1–S112 list, full logs) | ☑ (iteration log needs cleanup before public release) |
 | P4 | One rule for publication years (version of record); regenerate Fig. 3 | ☑ |
-| P5 | Rebuild PDF from real source; strip TODOs and comments; add llncs.cls / splncs04.bst | ☐ |
-| P6 | Front matter: tum.de address, ORCID, remove seminar framing | ☐ |
+| P5 | Rebuild PDF from real source; strip TODOs and comments; add llncs.cls / splncs04.bst | ◐ comments stripped, metadata set; class files + build + author TODOs open |
+| P6 | Front matter: tum.de address, ORCID, remove seminar framing | ◐ slots added; needs e-mail + ORCID |
 | P7 | (not specified in checklist) | — |
 
 ### Should fix
 | Item | Task | Status |
 |---|---|---|
-| S1 | Recode EC7 exclusion reasons | ☐ |
+| S1 | Recode EC7 exclusion reasons | ☑ (5 rows pending rescreen) |
 | S2 | Complete snowball arithmetic in Sec. 4.3 | ☐ |
 | S3 | Add four missing limitations to Sec. 4.6 | ☐ |
 | S4 | Move corpus history out of abstract, results, conclusion | ☐ |
@@ -111,3 +111,17 @@ directly on P1 (RQ4-d).
   (`--proposed` gives a preview from the AI-proposed columns: X=5, Y=4, Z=8; not for the paper).
 - Still open: author decisions in the CSV; fill placeholders; recode the out-of-protocol Tier-1 exclusions;
   then decide whether the Abstract/Conclusion mention the rescreen.
+
+### 2026-11-29 — P5, P6, S1
+
+- `AUTHOR_REVIEW.md`: one list of everything waiting on the author.
+- P5: `scripts/strip_latex_comments.py` removed 229 comment lines from main.tex and sections/ (history keeps them).
+  AI declaration ported from the submitted PDF (the source had a TODO); a `\todo` notes it is not yet updated
+  for the publication revision. PDF title/author/keywords set via `\hypersetup`. The submitted PDF matches the
+  copy in `~/Desktop/.../CAN_Submission/`; the `İnanç_CAN_Report_Latex` folder next to it is empty.
+  Not done: llncs.cls / splncs04.bst (need a download), compile check (no TeX here).
+- P6: `\orcidID{\todo{ORCID}}` and `\email{\todo{TUM e-mail}}` slots. No seminar framing remains in the paper text.
+- S1: `scripts/recode_exclusions.py` recoded 45 of the 48 EC7 rows from their written reasons. New totals:
+  EC1 61, EC2 5, EC3 9, EC4 7, EC5 7, EC6 20, EC7 3, IC1 not met 4, IC2 not met 19, pending rescreen 5 (= 140).
+  Fixed 3 copied DOIs. General Info counts and note updated; Sec. 4.6 descriptive validity now says the error persisted
+  and was recoded.
