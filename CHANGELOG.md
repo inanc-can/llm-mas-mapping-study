@@ -29,7 +29,7 @@ holds the exact diffs; this file is the human-readable summary.
 | S2 | Complete snowball arithmetic in Sec. 4.3 | ☑ |
 | S3 | Add four missing limitations to Sec. 4.6 | ☑ (review wording) |
 | S4 | Move corpus history out of abstract, results, conclusion | ☑ |
-| S5 | Clean the references | ☐ |
+| S5 | Clean the references | ☑ (Tran et al. re-check is yours) |
 | S6 | Fix the small errors | ☐ |
 | S7 | Build the replication package (licence, README, DOI) | ☐ |
 
@@ -140,3 +140,14 @@ directly on P1 (RQ4-d).
 - S4: corpus-history percentages removed from Abstract, Results, Discussion and Conclusion; Sec. 4.6 now gives the
   93-stage → final counts (RQ4 13 → 21, RQ3 31 → 45, RQ1 23 → 23; from STATUS.md, which has RQ3 = 31 where the
   checklist says 32).
+
+### 2026-11-29 — S5 references
+
+- Wieringa et al. now cited where the research-type classification is used (Sec. 4, Sec. 5).
+- Added and cited: AutoGen (COLM 2024), MetaGPT (ICLR 2024), CrewAI and LangGraph (repos), TheBotCompany (arXiv 2603.25928),
+  Adaptive Graph Pruning (ECAI 2025), NetSafe (Findings ACL 2025), Topology Linearization (IEEE TNSE 2026), and the four
+  Appendix-B borderline exclusions (metadata from Crossref).
+- "Active industrial use" replaced by "widely used" (no source available); Background's "industrial adoption" dropped.
+- ChatDev cited as ACL 2024; G-Designer venue ICML 2025 (PMLR 267); SMoA venue PAKDD 2025 (LNCS, pp. 54–65).
+- BibTeX capitals protected (SagaLLM, SMoA, OFA-MAS, G-Designer, LLM, …). Aegis working note was already removed under P4.
+- Not done: re-checking the Tran et al. "cite no studies" sentence (listed in AUTHOR_REVIEW.md).

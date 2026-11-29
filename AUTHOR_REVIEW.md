@@ -28,6 +28,11 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
   the RQ4-d lower-bound sentences (Abstract, Intro contribution 3, Results, Discussion, Conclusion);
   the RQ2-e/RQ4-d boundary rule (Sec. 4); the rescreen paragraph (Sec. 4 validity); limitations added under S3.
 
+- [ ] **Tran et al. claim (S5).** The Discussion says Tran et al. "cite no studies" addressing failure recovery.
+  Re-read their "Unified Governance" section before this goes public.
+- [ ] **"Widely used" frameworks (S5).** The Introduction no longer claims "active industrial use" (no source);
+  it now says the frameworks are widely used, citing the papers/repos. Add an adoption source if you want the stronger claim.
+
 ## Before the repo goes public
 - [ ] Clean up `data/iteration_log.md` (open TODOs, empty step-3/4 templates, stale counts, old seq/P numbers).
 - [ ] Decide the licence holder line in `LICENSE` files (S7) and make the GitHub repo public only after the above.
