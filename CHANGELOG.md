@@ -100,3 +100,14 @@ directly on P1 (RQ4-d).
 - Paper text and workbook counts NOT changed: waiting for author decisions and a choice on how to report
   (separate targeted rescreen recommended, to avoid biasing the 112-paper map toward RQ4).
 - Found DOI mix-ups in Excluded Studies Tier-1 rows (S1).
+
+### 2026-11-29 — P1: rescreen reported separately
+
+- Decision (author): report the targeted rescreen as a separate result; the 112-paper map stays unchanged.
+- Sec. 4 validity: describes the rescreen (28 candidates, three source lists, criteria, reasons in
+  `screening/rq4d_rescreen.csv`) and why it is kept out of the map.
+- Sec. 5 (RQ4 paragraph) and Discussion: result sentences with `\todo{X/Y/Z}` placeholders.
+- `scripts/summarize_rescreen.py` computes X, Y, Z from the author columns once filled
+  (`--proposed` gives a preview from the AI-proposed columns: X=5, Y=4, Z=8; not for the paper).
+- Still open: author decisions in the CSV; fill placeholders; recode the out-of-protocol Tier-1 exclusions;
+  then decide whether the Abstract/Conclusion mention the rescreen.

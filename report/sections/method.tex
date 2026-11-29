@@ -669,7 +669,16 @@ shares depend on how far the search is pushed. The same applies to the
 RQ4-d count of 2 papers: it is a lower bound produced by the search
 string and the screening decisions, since the unscreened Tier-2 pool
 contains at least 15 further candidate titles on failure attribution or
-recovery. The RQ facets
+recovery. To size this gap, a targeted rescreen was run after the main
+classification: 28 candidates --- 15 Tier-2 titles on failure
+attribution, fault injection, fault tolerance, or recovery; 6
+abstract-stage exclusions whose titles match RQ4-d; and 7 Tier-1
+exclusions on governance, failure tracing, or recovery --- were screened
+against IC1--IC4 and EC1--EC7, with a reason recorded for every decision
+(\texttt{screening/rq4d\_rescreen.csv}). Because only failure- and
+governance-related candidates were rescreened, the results are reported
+separately and are not added to the 112-paper map, whose facet shares
+would otherwise be biased toward RQ4. The RQ facets
 themselves, by contrast, were fixed a priori (Section~\ref{sec:method:rq}).
 
 This assessment was conducted with Petersen et al.'s own rigor rubric
