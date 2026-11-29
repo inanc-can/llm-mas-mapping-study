@@ -1,46 +1,28 @@
-% =====================================================================
-%  A Systematic Mapping Study of LLM-Based Multi-Agent Orchestration:
-%  Topologies, Coordination, Control, and Governance
-%
-%  Author : Inanc Can  (TU Munich seminar "Trends on Autonomous Agents")
-%  Format : Springer LNCS
-%
-%  OVERLEAF SETUP
-%  -------------
-%  1. Start a new Overleaf project from the "Springer LNCS" template
-%     (it ships llncs.cls + splncs04.bst).
-%  2. Upload this file as main.tex, plus the sections/ folder,
-%     references.bib, and the figures/ folder.
-%  3. Compile with pdfLaTeX. Bibliography: pdfLaTeX -> BibTeX -> pdfLaTeX x2.
-%
-%  WRITING ORDER (Wallwork sec.1.8): Method -> Results -> Discussion
-%  -> Introduction + Related Work -> Conclusion -> Abstract (final).
-%  Draft each section in its own file under sections/.
-% =====================================================================
 \documentclass[runningheads]{llncs}
 
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{graphicx}
-\usepackage{booktabs}      % nicer tables (\toprule \midrule \bottomrule)
-\usepackage{multirow}      % multi-row cells (Results demographics table)
+\usepackage{booktabs}
+\usepackage{multirow}
 \usepackage{array}
 \usepackage{amsmath}
 \usepackage{url}
 \usepackage{hyperref}
-\usepackage{orcidlink}     % remove if Overleaf template lacks it
+\hypersetup{
+  unicode=true,
+  pdftitle={A Systematic Mapping Study of LLM-Based Multi-Agent Orchestration: Topologies, Coordination, Control, and Governance},
+  pdfauthor={İnanç Can},
+  pdfkeywords={multi-agent systems, large language models, orchestration, systematic mapping study}
+}
+\usepackage{orcidlink}
 \usepackage{xcolor}
-\usepackage{pgfplots}      % native vector charts (Results section)
+\usepackage{pgfplots}
 \pgfplotsset{compat=1.18}
-\usetikzlibrary{arrows.meta}     % Stealth arrow tips (Background schematic)
-\usetikzlibrary{shapes.geometric} % diamond node shape (Background schematic)
-\usetikzlibrary{calc}            % ($(a)!t!(b)$) coordinate calc (Background schematic)
+\usetikzlibrary{arrows.meta}
+\usetikzlibrary{shapes.geometric}
+\usetikzlibrary{calc}
 
-% --- Validated chart palette (dataviz skill, references/palette.md) ---
-% Categorical slots 1-4 (blue/orange/aqua/yellow), adjacent-pair CVD-safe.
-% Emphasis gray cleared >=3:1 contrast on a white surface (see chat log).
-% NOTE: must come AFTER \usepackage{xcolor} -- \definecolor is an xcolor
-% command and silently misbehaves if xcolor isn't loaded yet.
 \definecolor{chartblue}{HTML}{2A78D6}
 \definecolor{chartorange}{HTML}{EB6834}
 \definecolor{chartaqua}{HTML}{1BAF7A}
@@ -51,9 +33,6 @@
 
 \graphicspath{{figures/}}
 
-% --- TODO note macro: shows up red in the PDF so nothing is forgotten.
-%     Delete the definition (or set to {}) before final submission and
-%     the notes vanish.
 \newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
 
 \begin{document}
@@ -61,10 +40,9 @@
 \title{A Systematic Mapping Study of LLM-Based Multi-Agent
 Orchestration: Topologies, Coordination, Control, and Governance}
 
-% LNCS: a short form for the running head
 \titlerunning{A Systematic Mapping of LLM-Based Multi-Agent Orchestration}
 
-\author{İnanç Can}
+\author{İnanç Can\orcidID{\todo{ORCID}}}
 \authorrunning{İ. Can}
 
 \institute{Technical University of Munich, Munich, Germany \\
@@ -72,11 +50,6 @@ Orchestration: Topologies, Coordination, Control, and Governance}
 
 \maketitle
 
-% =====================================================================
-%  ABSTRACT  --  write LAST (Wallwork Ch.12).
-%  ~150-200 words, must stand alone for a reader outside the field.
-%  5 moves: context / problem / what we did / what we found / why it matters.
-% =====================================================================
 \begin{abstract}
 Existing surveys of LLM-based multi-agent orchestration organize the
 field from various angles, but most do not report a reproducible,
@@ -100,9 +73,6 @@ on governance and failure recovery.
 orchestration \and systematic mapping study}
 \end{abstract}
 
-% =====================================================================
-%  SECTIONS  --  one file each (Wallwork sec.1.9).
-% =====================================================================
 \input{sections/introduction}
 \input{sections/background}
 \input{sections/related_work}
@@ -112,11 +82,9 @@ orchestration \and systematic mapping study}
 \input{sections/conclusion}
 \input{sections/ai_declaration}
 
-% ---------------------------------------------------------------------
 \bibliographystyle{splncs04}
 \bibliography{references}
 
-% ---------------------------------------------------------------------
 \input{sections/appendix}
 
 \end{document}

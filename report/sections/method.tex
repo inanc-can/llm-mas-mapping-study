@@ -1,23 +1,3 @@
-% =====================================================================
-%  SECTION 3 -- RESEARCH METHOD
-% =====================================================================
-%  This is the heart of an SMS and the largest section (~7 pp).
-%  Structure fixed by Petersen 2015 sec.5.3: six subsections, in this order.
-%  Write it FIRST (Wallwork sec.1.8) -- it is the most factual and builds
-%  momentum. Start with 3.3 (you know it cold), then 3.1, 3.2, 3.4.
-%
-%  READ BEFORE DRAFTING: Wallwork Ch.15 (Methods), skim Ch.5 (concision).
-%  Method-section prose points from Wallwork Ch.15:
-%    - past simple for what you did ("we searched", "the query returned")
-%    - do not let it read as a bulleted list -- connect the steps
-%    - state choices AND their justification (15.10)
-%    - name numbers as digits (15.14); be precise, avoid ambiguity (15.15)
-%
-%  PARAPHRASING PETERSEN (AI policy + Turnitin): read the passage, close
-%  the book, write what it means in your own words and structure, then
-%  check back for accuracy not wording. If it looks structurally like the
-%  original, rewrite.
-% =====================================================================
 \section{Research Method}
 \label{sec:method}
 
@@ -31,7 +11,6 @@ subsections describe each phase---search, study selection, data
 extraction, and classification---while Fig.~\ref{fig:funnel} summarises
 the screening flow.
 
-% ---------------------------------------------------------------------
 \subsection{Research Questions}
 \label{sec:method:rq}
 
@@ -144,82 +123,8 @@ provided in Table~\ref{tab:search-strings}.
 
 \subsection{Study Selection}
 \label{sec:method:selection}
-% CHECKLIST (~2.5 pp -- the meatiest subsection; DRAFT THIS ONE FIRST)
-%  [ ] The 3-stage screening funnel: title -> abstract -> full text.
-%      Reference Fig.~\ref{fig:funnel}. Give the numbers:
-%        3,176 -> 2,487 (dedup) -> 1,354 (title) -> 192 entered full text
-%        (138 abstract-Include + 54 abstract-Maybe carried forward)
-%        -> 95 full-text Include -> +17 Tier-1 snowball -> -9 keywording-
-%        pass exclusions -> 112 final.
-%  [ ] "Inclusive when in doubt" policy (Petersen sec.3.3): the 54
-%      abstract-stage "Maybe" papers were all carried to full text.
-%  [ ] Inclusion criteria IC1-IC4 and exclusion criteria EC1-EC7.
-%      Full list -> Appendix C; here summarise and highlight the two
-%      hard boundary pairs:
-%        - IC2 / EC1: primary contribution is a GENERALIZABLE orchestration
-%          abstraction  vs  a vertical-domain application
-%        - IC3 / EC3: the LLM is the COORDINATOR  vs  the LLM is auxiliary
-%          to a classical (MA)RL algorithm that does the real coordination
-%      Both have WRITTEN DECISION RULES (state them).
-%  [ ] THE SE-ORIGIN RULE (finding 5 -- a methodological contribution).
-%      Many multi-agent papers come from software engineering (ChatDev,
-%      MetaGPT, AgileCoder). Three tests, ALL must pass to stay included:
-%        (i)  abstraction    -- primary named contribution is a
-%             domain-independent orchestration mechanism
-%        (ii) transferability -- argued or shown to work beyond the SE
-%             evaluation setting
-%        (iii) evaluation-embedding -- if the SE framing is removed, is
-%             there still a paper? If not, it is EC1.
-%      Worked outcome: ChatDev / MetaGPT pass; "TheBotCompany" fails
-%      (ii)+(iii) -- the closest call. Why the rule was needed: a
-%      meaningful fraction of these calls were reversed on individual
-%      review, i.e. the boundary was inconsistent without a written rule.
-%  [ ] Deduplication: Google Sheets SORTN exact-title match. A post-hoc
-%      audit found 13 near-duplicate pairs the method missed, all sharing
-%      a DOI but differing in title punctuation; none affected the final
-%      included set. (Recomputed 2026-09-20 directly against the live
-%      workbook -- corrected from an earlier "11 of 13 share a DOI"
-%      figure, which did not reproduce.)
-%  [ ] AI-ASSISTED SCREENING (required disclosure -- supervisor email):
-%        - the author read every paper and made every include/exclude
-%          decision himself; an AI assistant was consulted only on
-%          specific cases where the call was unclear (not a first-pass
-%          screening pipeline) -- matches the drafted prose below, an
-%          input to the Declaration of AI Use
-%  [ ] FORWARD SNOWBALLING (single bounded pass):
-%        - seeds: the 5 most-cited papers per RQ = 20 seeds (OpenAlex
-%          citation counts), chosen to represent all four facets
-%        - forward citations retrieved via Semantic Scholar:
-%          20 seeds -> 1,126 citing records -> 1,041 unique -> 1,010 new
-%          (corrected 2026-09-20: was "1,024" in earlier drafts/STATUS.md;
-%          the frozen JSON gives 948 + 62 = 1,010 exactly, verified via
-%          scripts/regenerate_snowballing.py --mode replay)
-%          candidates -> 62 flagged as surveys + ~948 primary
-%        - Tier 1 = cited by >=2 seeds (60 papers): ALL screened
-%          individually against the same IC/EC -> 17 included / 43 excluded
-%        - Tier 2 = single-seed (888 papers): NOT screened -- name this
-%          as a scoping limitation
-%        - backward snowballing deprioritised (2023+ corpus)
-%  [ ] Two recording-process slips surfaced and were corrected on manual
-%      review -- forward-reference to sec.3.6 (descriptive validity):
-%        - a spreadsheet fill-down error mis-tagged ~34 exclusion reasons,
-%          which had hidden 9 wrongly-excluded in-scope papers
-%        - a tooling script save silently reverted one manual edit
-%  SOURCES: STATUS.md; iteration_log.md (SE-origin rule, exclusions);
-%           screening/*; reports/snowballing_reproduction_report.md
-%  NOTE (2026-09-20): the Search-Recall Assessment subsection that used to
-%  follow Forward Snowballing was REMOVED -- the 20-paper test-set's
-%  construction (filtering 217 combined survey references down to 20) had
-%  no locatable audit trail, and the author decided to drop the recall
-%  claim entirely (Introduction, Conclusion, and this Databases
-%  subsection's \ref were all updated to match) rather than present an
-%  unaudited number. See report/notes/search_recall_task_brief.md for the
-%  full history if this is ever revisited.
 
   \subsubsection{Eligibility Criteria}
-  % Scope, main exclusions, and the two difficult boundaries.
-  % Explain the SE-origin decision rule here.
-  % Refer to Appendix C for the complete criteria.
 
   \begin{table}[htbp]
   \centering
@@ -258,16 +163,6 @@ provided in Table~\ref{tab:search-strings}.
   not required for inclusion, and its presence alone does not determine
   eligibility -- see EC3. \\
   \addlinespace
-  % \todo{IC3/EC3 boundary confirmed against screening/APPENDIX_EXCLUDED_
-  % STUDIES.md (EC3 block, 7 exclusions, e.g.\ the LEHR / reward-shaping
-  % entry: "Fails IC3, which requires the LLM itself to be the
-  % coordinating/decision-making agent"). Rule as applied: the LLM must
-  % hold the top-level coordinating role; an RL sub-component the LLM
-  % invokes does not disqualify a paper. No included paper in the corpus
-  % specifically tests this hybrid (LLM-led + RL sub-module) case, so the
-  % boundary is confirmed on the exclusion side only -- consider noting
-  % this as an untested edge in Validity Evaluation (sec.3.6) rather than
-  % asserting the hybrid case is resolved by evidence.}
 
   IC4 &
   English-language conference or journal papers, arXiv preprints,
@@ -477,7 +372,6 @@ provided in Table~\ref{tab:search-strings}.
   fall outside this timeframe. This limitation reduces the expected
   benefit of pursuing this direction relative to the effort required.
 
-% ---------------------------------------------------------------------
 \subsection{Data Extraction}
 \label{sec:method:extraction}
 
@@ -511,8 +405,6 @@ Data extraction was conducted for every paper that passed full-text
 screening. Consequently, all 112 entries in the post-screening record
 correspond to a row in the extraction record.
 
-
-% ---------------------------------------------------------------------
 \subsection{Analysis and Classification}
 \label{sec:method:classification}
 
@@ -620,8 +512,6 @@ recording every merge, split, and rename decision
 support auditability. Publisher abstracts are omitted from the released
 log; each row carries the paper's DOI.
 
-
-% ---------------------------------------------------------------------
 \subsection{Validity Evaluation}
 \label{sec:method:validity}
 
