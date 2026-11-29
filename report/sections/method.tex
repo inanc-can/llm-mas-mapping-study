@@ -325,8 +325,11 @@ provided in Table~\ref{tab:search-strings}.
   keywording-pass re-read excluded 8 studies that did not meet IC2 on
   closer reading; a fill-down-error re-check reinstated 9
   wrongly-excluded studies; forward snowballing added 16 studies
-  (described in the next subsection); and a gap-check reclassified 2
-  further studies. Together, $93 - 8 + 9 + 16 + 2 = 112$; the
+  (described in the next subsection); and a gap check reclassified 2
+  further studies. The gap check was a review of every full-text
+  exclusion that lacked a recorded reason: while the missing reasons were
+  added, two papers originally coded Exclude or Maybe were found to meet
+  the inclusion criteria and were reclassified as Include. Together, $93 - 8 + 9 + 16 + 2 = 112$; the
   keywording-pass exclusions and the fill-down error are both discussed
   further as descriptive-validity threats in
   Section~\ref{sec:method:validity}.
@@ -346,9 +349,11 @@ provided in Table~\ref{tab:search-strings}.
 
   \textbf{Retrieval.} Forward citations for the 20 seed papers were
   retrieved via Semantic Scholar, yielding 1,126 citing records. Of
-  these, 1,041 were unique and 1,010 were new candidates not already in
-  the corpus. A further 62 papers were identified as surveys and
-  excluded, leaving 948 candidates for primary studies.
+  these, 1,041 were unique; 17 were already in the 93-paper corpus,
+  leaving 1,024 new candidates, and a manual triage removed 14 further
+  records as non-English or venue-index entries, leaving 1,010. Of these,
+  62 were identified as surveys and excluded (EC6), leaving 948
+  candidates for primary studies.
 
   \textbf{Tiering.} The candidates were organized into tiers based on the
   number of seed papers that cited them. Tier 1 includes 60 papers cited
@@ -364,7 +369,12 @@ provided in Table~\ref{tab:search-strings}.
   inclusions and 43 exclusions under the same criteria applied throughout
   the review. One of the 17 -- TheBotCompany -- was subsequently excluded
   during the later keywording-pass re-read (Section~\ref{sec:method:selection}),
-  leaving 16 of the 60 Tier-1 candidates in the final corpus.
+  leaving 16 of the 60 Tier-1 candidates in the final corpus. A title
+  match of the full candidate pool against the final corpus finds 19
+  candidates: these 16, plus three single-seed (Tier-2) titles that
+  entered the corpus through the database search (two in the
+  fill-down-error reinstatement and one in the gap check) and also appear
+  in the snowball pool.
 
   \textbf{Backward Snowballing.} Backward snowballing was deprioritized.
   The corpus is restricted to studies published from 2023 onward (IC4),
@@ -555,10 +565,25 @@ from IEEE Xplore, the ACM Digital Library, and Scopus. Separately, IC2
 deliberately scoped the review to papers contributing a generalizable
 orchestration mechanism, rather than vertical applications.
 
+Four further limitations affect coverage. First, the third facet of the
+search string contains no term for memory, communication, governance,
+verification, failure, or security, so RQ2 and RQ4 papers were found
+only when they also used a coordination word; this under-samples exactly
+the facets that the map reports as smaller. Second, the databases
+returned only 7 records dated 2023 out of 3,176, and widely used
+frameworks such as AutoGen, MetaGPT, ChatDev, and CAMEL are not in the
+corpus, so the absence of 2023 papers describes the search rather than
+the field. Third, 13 of the 20 snowball seeds had fewer than 10 citations
+at retrieval time, which limits how much forward snowballing could
+recover, and one seed was later excluded from the corpus. Fourth, each
+paper was assigned to exactly one facet and one sub-category, so papers
+that contribute to two facets are counted only under their primary
+contribution.
+
 Interpretive validity -- if the conclusions are reasonable given the
-results -- RQ4's share changed during the screening process and showed an
-incremental increase (14, 17, then 19\%, per the Discussion), so facet
-shares depend on how far the search is pushed. The same applies to the
+results -- facet shares depend on how far the search is pushed: between the
+93-paper database-search stage and the final corpus, RQ4 grew from 13 to
+21 papers and RQ3 from 31 to 45, while RQ1 stayed at 23. The same applies to the
 RQ4-d count of 2 papers: it is a lower bound produced by the search
 string and the screening decisions, since the unscreened Tier-2 pool
 contains at least 15 further candidate titles on failure attribution or

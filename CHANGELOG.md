@@ -26,9 +26,9 @@ holds the exact diffs; this file is the human-readable summary.
 | Item | Task | Status |
 |---|---|---|
 | S1 | Recode EC7 exclusion reasons | ☑ (5 rows pending rescreen) |
-| S2 | Complete snowball arithmetic in Sec. 4.3 | ☐ |
-| S3 | Add four missing limitations to Sec. 4.6 | ☐ |
-| S4 | Move corpus history out of abstract, results, conclusion | ☐ |
+| S2 | Complete snowball arithmetic in Sec. 4.3 | ☑ |
+| S3 | Add four missing limitations to Sec. 4.6 | ☑ (review wording) |
+| S4 | Move corpus history out of abstract, results, conclusion | ☑ |
 | S5 | Clean the references | ☐ |
 | S6 | Fix the small errors | ☐ |
 | S7 | Build the replication package (licence, README, DOI) | ☐ |
@@ -125,3 +125,18 @@ directly on P1 (RQ4-d).
   EC1 61, EC2 5, EC3 9, EC4 7, EC5 7, EC6 20, EC7 3, IC1 not met 4, IC2 not met 19, pending rescreen 5 (= 140).
   Fixed 3 copied DOIs. General Info counts and note updated; Sec. 4.6 descriptive validity now says the error persisted
   and was recoded.
+
+### 2026-11-29 — S2, S3, S4
+
+- S2: Sec. 4.3 now runs 1,126 → 1,041 unique → 17 already in corpus → 1,024 → 14 dropped in triage (non-English /
+  venue-index) → 1,010 → 62 surveys → 948 (60 Tier 1 / 888 Tier 2). "Gap check" defined (review of full-text
+  exclusions lacking a reason; 2 reclassified Include). The 19 title matches = 16 Tier-1 inclusions + 3 Tier-2 titles
+  that entered via the database search (Accountability-Based Tactic and Topology Linearization in the fill-down
+  reinstatement, Cost of Consensus in the gap check), verified against STATUS.md.
+- S3: four limitations added to Sec. 4.6 (search-string facet, 7 records from 2023 and missing AutoGen/MetaGPT/ChatDev/
+  CAMEL, 13 of 20 seeds < 10 citations with one seed later excluded, single-facet assignment); all four facts checked
+  against the workbook and seed list. Introduction's "from zero in 2023" reworded.
+  Note: `data/iteration_log.md` says ChatDev, MetaGPT and AgileCoder "remain in" the corpus; they do not.
+- S4: corpus-history percentages removed from Abstract, Results, Discussion and Conclusion; Sec. 4.6 now gives the
+  93-stage → final counts (RQ4 13 → 21, RQ3 31 → 45, RQ1 23 → 23; from STATUS.md, which has RQ3 = 31 where the
+  checklist says 32).
