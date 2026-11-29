@@ -36,6 +36,8 @@ VERSION_OF_RECORD = {
     "P098": (2026, "International Conference on Learning Representations (ICLR 2026)", None,
              "Conference Paper",
              "https://proceedings.iclr.cc/paper_files/paper/2026/hash/62d9ece9e48573b663bc048176cfbff3-Abstract-Conference.html"),
+    "P068": (2026, "Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2026)", None,
+             "Conference Paper", "workbook venue field (checklist S6: was typed Other)"),
     "P100": (2026, "International Conference on Learning Representations (ICLR 2026)", None,
              "Conference Paper",
              "https://proceedings.iclr.cc/paper_files/paper/2026/hash/688964ef60e83fb3c3efebdffe2f06f7-Abstract-Conference.html"),
@@ -50,9 +52,7 @@ def venue_type(doc_type, venue):
     v = (venue or "").lower()
     if d == "preprint":
         return "Preprint (arXiv)"
-    if d in ("journal article", "article", "other"):
-        # "Other" (P068) is counted with journals as in the seminar version;
-        # checklist item S6 tracks that separately.
+    if d in ("journal article", "article"):
         return "Journal article (refereed)"
     if "machine learning research" in v or "pmlr" in v or "international conference on machine learning" in v:
         return "Conf. proc. (PMLR)"

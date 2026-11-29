@@ -30,7 +30,7 @@ holds the exact diffs; this file is the human-readable summary.
 | S3 | Add four missing limitations to Sec. 4.6 | ☑ (review wording) |
 | S4 | Move corpus history out of abstract, results, conclusion | ☑ |
 | S5 | Clean the references | ☑ (Tran et al. re-check is yours) |
-| S6 | Fix the small errors | ☐ |
+| S6 | Fix the small errors | ☑ (P001 research type is yours) |
 | S7 | Build the replication package (licence, README, DOI) | ☐ |
 
 ## Log
@@ -151,3 +151,14 @@ directly on P1 (RQ4-d).
 - ChatDev cited as ACL 2024; G-Designer venue ICML 2025 (PMLR 267); SMoA venue PAKDD 2025 (LNCS, pp. 54–65).
 - BibTeX capitals protected (SagaLLM, SMoA, OFA-MAS, G-Designer, LLM, …). Aegis working note was already removed under P4.
 - Not done: re-checking the Tran et al. "cite no studies" sentence (listed in AUTHOR_REVIEW.md).
+
+### 2026-11-29 — S6 small errors
+
+- Abstract stray comma: fixed earlier (P2).
+- Sec. 5 RQ2 paragraph pointed to a worked example in Sec. 4.4 that does not exist; it now points to the RQ2 example
+  paper in Table 1 (the four-tier hierarchical memory paper).
+- RQ4-d is now "failure attribution and recovery" everywhere (the remaining "self-correction" mentions name MASC's method).
+- IC4: notes that no framework documentation or repository was returned by the search or included.
+- P068 (AAMAS 2026) recoded Other -> Conference Paper. Fig. 4 and Sec. 5.1: conference 85 (76%), journal 15,
+  preprint 8, PMLR 4. `apply_version_of_record.py` no longer counts "Other" as a journal.
+- P001 (only Evaluation Research, method Simulation): left for the author (AUTHOR_REVIEW.md).
