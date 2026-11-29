@@ -10,11 +10,11 @@ are now in active industrial use, each offering its own approach to
 orchestrating multiple LLM Agents to reach a common goal.
 Academic output has grown at a comparable pace.
 In the corpus assembled for this review, publications on LLM-based
-multi-agent systems have increased from zero in 2023 to 8 in 2024, 50
-in 2025, and 54 in the first half of 2026 alone.
+multi-agent systems have increased from zero in 2023 to 8 in 2024, 45
+in 2025, and 59 in the first half of 2026 alone.
 Current research seeks to provide insights into popular frameworks;
-however, no systematic approach to map MAS mechanisms independently of
-any vertical has been identified.
+however, few studies map MAS mechanisms systematically and
+independently of any vertical.
 
 This gap matters because vertical applications of LLM-based multi-agent
 systems --- in healthcare, finance, software engineering, and elsewhere ---
@@ -34,16 +34,20 @@ al.~\cite{tran2025collab} and Guo et al.~\cite{guo2024survey}, organize
 the field narratively and by dimension, rather than through a
 reproducible and counted protocol; where they raise concerns such as
 governance and reliability, they do so descriptively rather than by
-sizing how much of the literature actually addresses them.
+sizing how much of the literature actually addresses them. A concurrent
+systematic mapping study by da Silva and Avelino~\cite{dasilva2026sms}
+counts the literature on orchestration, interoperability, and
+architecture; Section~\ref{sec:related} sets out how this review
+differs from it.
 
 This review makes three contributions. First, it provides a systematic,
 protocol-driven map of 112 papers along the four orchestration facets
 above, built on a reproducible search strategy and an auditable exclusion
 trail. Second, it offers a keyworded second-level classification of 22
 mechanism sub-categories, derived through open coding of paper abstracts
-following Petersen et al.'s keywording method, with the complete
-per-paper keyword log and all merge, split, and rename decisions released
-as supplementary material for auditability. Third, it identifies and
+following Petersen et al.'s keywording method, with the classification
+scheme, a sample of the per-paper keyword log, and the full per-paper
+coding released as supplementary material for auditability. Third, it identifies and
 sizes a specific under-studied cell --- failure attribution and recovery
 (2 papers) --- moving beyond prior surveys' treatment of governance and
 reliability as a named but uncounted future concern, to an actual count
@@ -52,8 +56,7 @@ protocol underlying this map, a specific decision rule was needed to
 resolve the boundary between orchestration research and
 software-engineering applications.
 
-The aim of this review is to establish, for the first time, a
-protocol-driven map of the mechanisms underlying LLM-based multi-agent
+The aim of this review is to establish a protocol-driven map of the mechanisms underlying LLM-based multi-agent
 orchestration, sized and structured well enough to reveal not only what
 the field has built but where it has not yet looked.
 

@@ -17,12 +17,13 @@
 \label{sec:results:demographics}
 
 The corpus mostly includes publications from the last two years, with 8
-papers from 2024 and none earlier. The distribution between 2025 and
-2026 is roughly even; it is also worth noting that the 2026 publications
-are cut off after 7 July, the query date (see
+papers from 2024 and none earlier, 45 from 2025, and 59 from 2026.
+Years are coded by the version of record (EC7), so a 2025 preprint
+published at a 2026 venue counts as 2026. The 2026 publications are cut
+off after 7 July, the query date (see
 Figure~\ref{fig:year-distribution}).
 
-Most of the corpus comes from conference proceedings (81 of 112, 72\%),
+Most of the corpus comes from conference proceedings (84 of 112, 75\%),
 with a few journal articles and preprints (see
 Figure~\ref{fig:venue-type}). Research methods are mostly Simulation,
 comprising 82 out of 112 cases (73\%) (see
@@ -46,7 +47,7 @@ by only a single paper.
   width=0.85\linewidth,
   height=4.5cm,
   bar width=22pt,
-  ymin=0, ymax=60,
+  ymin=0, ymax=65,
   ylabel={Number of papers},
   symbolic x coords={2024,2025,2026},
   xtick=data,
@@ -66,9 +67,9 @@ by only a single paper.
 \addlegendentry{RQ1}
 \addplot[fill=chartorange, draw=none] coordinates {(2024,4) (2025,8) (2026,11)};
 \addlegendentry{RQ2}
-\addplot[fill=chartaqua, draw=none] coordinates {(2024,3) (2025,21) (2026,21)};
+\addplot[fill=chartaqua, draw=none] coordinates {(2024,3) (2025,18) (2026,24)};
 \addlegendentry{RQ3}
-\addplot[fill=chartyellow, draw=none] coordinates {(2024,0) (2025,11) (2026,10)};
+\addplot[fill=chartyellow, draw=none] coordinates {(2024,0) (2025,9) (2026,12)};
 \addlegendentry{RQ4}
 \end{axis}
 \end{tikzpicture}
@@ -98,8 +99,8 @@ by only a single paper.
   nodes near coords style={font=\small, text=black, xshift=2pt},
 ]
 \addplot[fill=chartblue, draw=none] coordinates {
-  (81,{Conference proceedings}) (15,{Journal article (refereed)})
-  (13,{Preprint (arXiv)}) (3,{Conf.\ proc.\ (PMLR)})};
+  (84,{Conference proceedings}) (16,{Journal article (refereed)})
+  (8,{Preprint (arXiv)}) (4,{Conf.\ proc.\ (PMLR)})};
 \end{axis}
 \end{tikzpicture}
 \caption{Venue type distribution (n=112).}
