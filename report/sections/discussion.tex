@@ -1,0 +1,92 @@
+% =====================================================================
+%  SECTION 5 -- DISCUSSION
+% =====================================================================
+\section{Discussion}
+\label{sec:discussion}
+
+Across all RQs, RQ1 and RQ2 have 23 papers each, RQ3 has 45, and RQ4
+has 21. This distribution was similar throughout the screening
+process, with RQ4 consistently the smallest facet at each stage of the
+corpus's growth --- 14\% when the corpus stood at 93 papers, 17\% at
+121 papers, and 19\% in the final set of 112. In this section, I
+review why RQ4 is less studied than others.
+
+Recent surveys of multi-agent systems that use large language models
+(LLMs) show a clear gap in research. Tran et al.~\cite{tran2025collab}
+talk about governance in a section called ``Unified Governance.'' They
+stress the need for robust methods to identify and recover from
+failures in these systems, but they cite no studies that address this
+issue. Their points about ethical risks are important, but they also
+lack citations to relevant research.
+
+Guo et al.~\cite{guo2024survey} focus on hallucination in a subsection
+titled ``Addressing Hallucination'' (\S6.2). They explain that one
+agent's hallucination can affect other agents in the system. Both
+surveys discuss this topic, but they place these discussions under
+headings such as ``future work'' or ``challenges and opportunities''
+rather than integrating them into the core structure of the existing
+literature.
+
+RQ4's 21 papers are divided into six sub-categories: robustness (RQ4-a,
+4 papers), topology-security (RQ4-b, 4 papers), threat detection
+(RQ4-c, 3 papers), failure attribution (RQ4-d, 2 papers), trust
+infrastructure (RQ4-e, 5 papers), and observability (RQ4-f, 3 papers).
+
+The sub-category failure attribution and recovery (RQ4-d) stands out as
+an unexplored area, with only two papers: Aegis, an automated
+error-generation and attribution dataset, and MASC, a metacognitive
+self-correction method using step-level anomaly detection. Both were
+published in 2025, with none in 2024 or 2026. The rest of RQ4 shows the
+opposite trend: from zero papers in 2024, the remaining five
+sub-categories grew to 9 in 2025 and 10 in 2026. RQ4-d's flat count
+against this growth suggests a genuine, specific gap.
+
+It is possible that the overall thinness of RQ4, compared to RQ1--RQ3,
+reflects a developmental lag rather than neglect. RQ4's earliest paper
+in the corpus is from 2025, a year later than the earliest papers in
+RQ1, RQ2, and RQ3, all of which appear already in 2024; RQ4 is a
+younger facet that entered the corpus later than the topological and
+coordination work addressed by RQ1--RQ3.
+
+Another way to read this situation, rather than considering RQ4 as a
+new area, is that RQ4 is not regarded as important as other facets.
+This small increase might not continue as a future trend, since this
+study examines a limited timeframe.
+
+First, once RQ4 (excluding RQ4-d) becomes part of the corpus, its
+growth is rapid: it increases from zero papers in 2024 to 9 in 2025 and
+10 in 2026, among the most significant relative jumps of any sub-group
+examined in this study. Second, RQ4 is not significantly less rigorous
+compared to the rest of the corpus. Validation Research accounts for a
+nearly identical share across all facets: RQ1 has 20 out of 23 (87.0\%),
+RQ2 has 20 out of 23 (87.0\%), RQ3 has 39 out of 45 (86.7\%), and RQ4
+has 18 out of 21 (85.7\%). This indicates that the field as a whole,
+not just RQ4, remains in an early, lab-bound stage of evaluation. Data
+over a longer period should be tracked to enable a more concrete
+analysis.
+
+However, this catch-up pattern does not extend to RQ4-d. While the rest
+of RQ4 shows the same rapid, late-arriving growth as the rest of the
+corpus, RQ4-d does not follow suit: it appears only in 2025 with 2
+papers, has no entries in 2024 or 2026, and shows no subsequent growth.
+Thus, while the lag explanation accounts for RQ4's volume relative to
+the rest of the corpus, it does not explain why this specific
+sub-problem, unlike the other five sub-categories of RQ4, has shown no
+growth at all.
+
+It is important to note that the same underlying technical
+object---the communication graph or topology connecting agents---
+appears across several distinct sub-categories within the
+classification scheme itself. For instance, RQ1-d (automatically
+generated architecture, e.g., G-Designer) addresses the generation of
+this structure, RQ3-a (adaptive graph and topology routing, e.g.,
+Adaptive Graph Pruning) focuses on dynamic routing through it, and
+RQ4-b (topology-based security, e.g., NetSafe, Topology Linearization)
+is concerned with defending it. This observation is illustrative rather
+than exhaustive, but it clearly demonstrates that the four-facet
+scheme---though established a priori and methodologically principled
+(see Section~\ref{sec:method:rq})---organizes papers by the problems
+they tackle rather than by the shared mechanisms they employ.
+Therefore, a paper that generates a topology and another that defends
+one can end up in different categories, even if they utilize the same
+technical object.

@@ -1,0 +1,70 @@
+% =====================================================================
+%  SECTION 1 -- INTRODUCTION
+% =====================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Multi-Agent Systems using Large Language Models have gained attention
+and are being used in production: AutoGen, CrewAI, LangGraph, and MetaGPT
+are now in active industrial use, each offering its own approach to
+orchestrating multiple LLM Agents to reach a common goal.
+Academic output has grown at a comparable pace.
+In the corpus assembled for this review, publications on LLM-based
+multi-agent systems have increased from zero in 2023 to 8 in 2024, 50
+in 2025, and 54 in the first half of 2026 alone.
+Current research seeks to provide insights into popular frameworks;
+however, no systematic approach to map MAS mechanisms independently of
+any vertical has been identified.
+
+This gap matters because vertical applications of LLM-based multi-agent
+systems --- in healthcare, finance, software engineering, and elsewhere ---
+each tends to resolve the same underlying orchestration problems in
+domain-specific ways, without a shared vocabulary for the reusable
+mechanisms involved. A vertical-independent, abstraction-level study is
+needed to identify what those reusable mechanisms actually are. This
+review addresses that need by asking four research questions: what
+execution topologies and structural paradigms are used to organize these
+systems (RQ1); what coordination, state-sharing, and modular memory
+primitives they employ (RQ2); how they perform dynamic routing, adaptive
+control, and negotiation (RQ3); and how they address governance,
+observability, verification, and failure recovery (RQ4).
+
+Existing surveys of LLM-based multi-agent systems, notably Tran et
+al.~\cite{tran2025collab} and Guo et al.~\cite{guo2024survey}, organize
+the field narratively and by dimension, rather than through a
+reproducible and counted protocol; where they raise concerns such as
+governance and reliability, they do so descriptively rather than by
+sizing how much of the literature actually addresses them.
+
+This review makes three contributions. First, it provides a systematic,
+protocol-driven map of 112 papers along the four orchestration facets
+above, built on a reproducible search strategy and an auditable exclusion
+trail. Second, it offers a keyworded second-level classification of 22
+mechanism sub-categories, derived through open coding of paper abstracts
+following Petersen et al.'s keywording method, with the complete
+per-paper keyword log and all merge, split, and rename decisions released
+as supplementary material for auditability. Third, it identifies and
+sizes a specific under-studied cell --- failure attribution and recovery
+(2 papers) --- moving beyond prior surveys' treatment of governance and
+reliability as a named but uncounted future concern, to an actual count
+of how little work currently addresses it. As part of the search
+protocol underlying this map, a specific decision rule was needed to
+resolve the boundary between orchestration research and
+software-engineering applications.
+
+The aim of this review is to establish, for the first time, a
+protocol-driven map of the mechanisms underlying LLM-based multi-agent
+orchestration, sized and structured well enough to reveal not only what
+the field has built but where it has not yet looked.
+
+The remainder of this paper is organized as follows.
+Section~\ref{sec:background} provides background on multi-agent systems
+and large language models. Section~\ref{sec:related} positions this
+review against existing surveys of LLM-based multi-agent systems.
+Section~\ref{sec:method} details the review methodology, including
+search strategy, screening procedure, and classification scheme
+derivation. Section~\ref{sec:results} presents the systematic map and
+descriptive statistics of the corpus. Section~\ref{sec:discussion}
+discusses the map's implications, including the governance and
+failure-recovery gap identified above, and
+Section~\ref{sec:conclusion} concludes.

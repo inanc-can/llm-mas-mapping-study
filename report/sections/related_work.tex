@@ -1,0 +1,70 @@
+% =====================================================================
+%  SECTION 3 -- RELATED WORK
+% =====================================================================
+\section{Related Work}
+\label{sec:related}
+
+Multiple surveys have examined LLM-based multi-agent systems, each using a
+different perspective to organize the field, mostly without counting how
+much of the literature addresses a given mechanism.
+
+Neither Tran et al.~\cite{tran2025collab} nor Guo et al.~\cite{guo2024survey}
+organize the field through a reproducible protocol, inclusion/exclusion
+criteria, or a report of mechanism-paper counts. The field divides into
+five areas in Tran et al.\ — actors, types, structures, strategies, and
+coordination protocols — and into four in Guo et al.: agent-environment
+interface, profiling, communication, and capability acquisition. As
+discussed in Section~\ref{sec:discussion}, both name governance-related
+mechanisms in their respective closing sections — Tran et al.\ under
+"Open Problems \& Discussion," Guo et al.\ under "Challenges and
+Opportunities" — rather than treating them as an organizing category of
+the field.
+
+A systematic approach using PRISMA guidelines is applied by Silveira et
+al.~\cite{silveira2026}, with a search string built around four core
+pillars, a two-stage study-selection process (title/abstract, then
+full-text), transparent inclusion and exclusion criteria, and a PRISMA
+flow diagram; their results are correspondingly quantitative, reporting
+the ratio of studies by, for example, clinical context and hierarchical
+structure adoption. However, this survey explores the field specifically
+in the context of clinical decision support, using techniques such as
+multi-agent reinforcement learning and generative AI. Their reporting
+approach is methodologically similar to this study's, but their scope is
+confined to a single application domain rather than orchestration
+mechanisms in general.
+
+Orchestration frameworks, communication protocols, and deployment
+concerns are the focus of Zhu et al.~\cite{orchestrationsurvey2026}, who
+examine coordination structures from two perspectives: topology
+(centralized, decentralized, hierarchical) and adaptability (static,
+dynamic-adaptive); these two axes correspond to this study's RQ1 and
+RQ3. In contrast to Tran et al. and Guo et al., Zhu et al.\ provide
+concrete examples of how failures are handled in various frameworks and
+address trust and safety using data from the AI Agent Index, which found
+that 25 out of 30 surveyed systems don't provide safety evaluations.
+Zhu et al. still describe the research as "a structured narrative survey
+rather than a fully systematic review"; their breakdown of various
+frameworks addresses relevant information for this research, but does
+not count the contribution to a specific mechanism.
+
+The work closest to RQ4 (governance) is Vargas Arce et
+al.~\cite{arce2026beyond}, surveying bias, privacy, robustness, and
+interpretability across three orchestration alternatives — debate-based,
+workflow-based, and hybrid — collected from research across arXiv, ACL
+Anthology, and several major venues. Their conclusion expresses a
+structural fragmentation in the literature they examined, noting that
+current frameworks lack a unified methodology to assess emergent
+behaviors and systemic vulnerabilities, echoing this study's own RQ4-d
+finding: how thin the literature is (Section~\ref{sec:discussion}). This
+survey remains narrative and does not report a total corpus size; where
+topology appears, it is discussed only as a variable affecting
+reliability (e.g., sparse-topology debate models), not as the
+systematic mapping of execution topologies, coordination primitives,
+and adaptive-control mechanisms that RQ1--RQ3 provide here.
+
+In summary, existing work organizes the field with interesting
+conclusions from different perspectives, but a systematic count happens
+in a single instance with a specific domain (Silveira et al.). No prior
+study has produced a systematic, counted map of orchestration mechanisms
+that spans multiple application domains and sizes each mechanism cell by
+cell — the gap this study addresses.

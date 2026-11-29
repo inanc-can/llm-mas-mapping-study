@@ -1,0 +1,394 @@
+% =====================================================================
+%  SECTION 4 -- RESULTS
+% =====================================================================
+%  Petersen 2015 sec.5.3: "structure the section with respect to the
+%  mapping questions." This is the MAP -- DESCRIPTIVE only. Report what
+%  the map shows; interpretation goes in Discussion (Wallwork 16.10).
+%  Write AFTER Method, and after the "decide the paper's claim" step.
+%  READ BEFORE DRAFTING: Wallwork Ch.16.
+%
+%  All figures are regenerated at n=112 and live in report/figures/.
+% =====================================================================
+\section{Results}
+\label{sec:results}
+
+% ---------------------------------------------------------------------
+\subsection{Corpus Demographics}
+\label{sec:results:demographics}
+
+The corpus mostly includes publications from the last two years, with 8
+papers from 2024 and none earlier. The distribution between 2025 and
+2026 is roughly even; it is also worth noting that the 2026 publications
+are cut off after 7 July, the query date (see
+Figure~\ref{fig:year-distribution}).
+
+Most of the corpus comes from conference proceedings (81 of 112, 72\%),
+with a few journal articles and preprints (see
+Figure~\ref{fig:venue-type}). Research methods are mostly Simulation,
+comprising 82 out of 112 cases (73\%) (see
+Figure~\ref{fig:research-method}).
+
+Regarding research type, 87\% of the corpus is Validation Research
+according to Wieringa's framework, with Evaluation Research represented
+by only a single paper.
+
+% Per Petersen 2015 sec.5.1.4, bar plots are the standard means for
+% category counts. Form/color per facet's actual job (dataviz skill):
+%  - year x RQ: categorical (4-way identity) stacked over time
+%  - venue, research method: single-series magnitude -> one sequential hue
+%  - research type: 4 short rows, a table reads cleanly, no chart needed
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  ybar stacked,
+  width=0.85\linewidth,
+  height=4.5cm,
+  bar width=22pt,
+  ymin=0, ymax=60,
+  ylabel={Number of papers},
+  symbolic x coords={2024,2025,2026},
+  xtick=data,
+  x tick label style={font=\small},
+  tick label style={font=\small, text=chartmuted},
+  axis lines*=left,
+  ymajorgrids, grid style={chartgrid, line width=0.5pt},
+  major tick length=2pt,
+  legend style={
+    font=\small, draw=none, fill=none,
+    at={(0.02,0.98)}, anchor=north west,
+    /tikz/every even column/.append style={column sep=6pt},
+  },
+  legend columns=1,
+]
+\addplot[fill=chartblue, draw=none] coordinates {(2024,1) (2025,10) (2026,12)};
+\addlegendentry{RQ1}
+\addplot[fill=chartorange, draw=none] coordinates {(2024,4) (2025,8) (2026,11)};
+\addlegendentry{RQ2}
+\addplot[fill=chartaqua, draw=none] coordinates {(2024,3) (2025,21) (2026,21)};
+\addlegendentry{RQ3}
+\addplot[fill=chartyellow, draw=none] coordinates {(2024,0) (2025,11) (2026,10)};
+\addlegendentry{RQ4}
+\end{axis}
+\end{tikzpicture}
+\caption{RQ facet composition of the corpus by publication year (n=112).}
+\label{fig:year-distribution}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar,
+  width=0.85\linewidth,
+  height=4cm,
+  bar width=12pt,
+  xmin=0, xmax=90,
+  xlabel={Number of papers},
+  symbolic y coords={{Conf.\ proc.\ (PMLR)},{Preprint (arXiv)},{Journal article (refereed)},{Conference proceedings}},
+  ytick=data,
+  y tick label style={font=\small},
+  axis lines*=left,
+  enlarge y limits=0.25,
+  xmajorgrids, grid style={chartgrid, line width=0.5pt},
+  major tick length=2pt,
+  tick label style={font=\small, text=chartmuted},
+  nodes near coords, nodes near coords align={horizontal},
+  nodes near coords style={font=\small, text=black, xshift=2pt},
+]
+\addplot[fill=chartblue, draw=none] coordinates {
+  (81,{Conference proceedings}) (15,{Journal article (refereed)})
+  (13,{Preprint (arXiv)}) (3,{Conf.\ proc.\ (PMLR)})};
+\end{axis}
+\end{tikzpicture}
+\caption{Venue type distribution (n=112).}
+\label{fig:venue-type}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Research Type distribution (Wieringa classification; n=112).}
+\label{tab:research-type}
+\begin{tabular}{@{}l r@{}}
+\toprule
+\textbf{Research Type} & \textbf{n (\%)} \\
+\midrule
+Validation Research & 97 (87\%) \\
+Solution Proposal & 10 (9\%) \\
+Philosophical Paper & 4 (4\%) \\
+Evaluation Research & 1 (1\%) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar,
+  width=0.85\linewidth,
+  height=4.8cm,
+  bar width=10pt,
+  xmin=0, xmax=90,
+  xlabel={Number of papers},
+  symbolic y coords={{N/A (conceptual)},{Mathematical analysis},{Academic case study},{Prototyping},{Experiment},{Simulation}},
+  ytick=data,
+  y tick label style={font=\small},
+  axis lines*=left,
+  enlarge y limits=0.14,
+  xmajorgrids, grid style={chartgrid, line width=0.5pt},
+  major tick length=2pt,
+  tick label style={font=\small, text=chartmuted},
+  nodes near coords, nodes near coords align={horizontal},
+  nodes near coords style={font=\small, text=black, xshift=2pt},
+]
+\addplot[fill=chartblue, draw=none] coordinates {
+  (82,Simulation) (16,Experiment) (10,Prototyping)
+  (2,{Academic case study}) (1,{Mathematical analysis}) (1,{N/A (conceptual)})};
+\end{axis}
+\end{tikzpicture}
+\caption{Research Method distribution (n=112).}
+\label{fig:research-method}
+\end{figure}
+
+% ---------------------------------------------------------------------
+\subsection{Distribution Across Facets}
+\label{sec:results:facets}
+
+RQ3 is the largest facet, accounting for 45 of the 112 papers (40\%);
+RQ4 is the smallest, at 21 papers (19\%)
+(Figure~\ref{fig:rq-distribution}). RQ4's share was the smallest of
+the four facets at every stage of the corpus's growth, not only in the
+final count: it accounted for 14\% of the corpus at 93 papers, 17\% at
+121 papers, and 19\% in the final set of 112.
+
+% Emphasis form (one series is the finding, the rest are context): RQ3
+% in the accent hue, RQ1/RQ2/RQ4 in a validated neutral gray. A 4-way
+% categorical palette would imply four equally-weighted findings, which
+% is not the claim -- see chat log for the form/color reasoning.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar,
+  width=0.85\linewidth,
+  height=4.2cm,
+  bar width=14pt,
+  xmin=0, xmax=50,
+  xlabel={Number of papers},
+  symbolic y coords={RQ4,RQ3,RQ2,RQ1},
+  ytick={RQ4,RQ3,RQ2,RQ1},
+  y tick label style={font=\small},
+  axis lines*=left,
+  enlarge y limits=0.3,
+  xmajorgrids, grid style={chartgrid, line width=0.5pt},
+  major tick length=2pt,
+  tick label style={font=\small, text=chartmuted},
+  every axis plot/.append style={fill opacity=1},
+  nodes near coords, nodes near coords align={horizontal},
+  nodes near coords style={font=\small, text=black, xshift=2pt},
+]
+\addplot[fill=chartgray, draw=none, bar shift=0pt]
+  coordinates {(23,RQ1) (23,RQ2) (21,RQ4)};
+\addplot[fill=chartblue, draw=none, bar shift=0pt]
+  coordinates {(45,RQ3)};
+\end{axis}
+\end{tikzpicture}
+\caption{Distribution of the 112 included papers across the four RQ
+facets. RQ1 -- Execution topologies \& structural paradigms; RQ2 --
+Coordination, state-sharing \& modular memory; RQ3 -- Dynamic routing,
+adaptive control \& negotiation (highlighted, the largest facet); RQ4 --
+Governance, observability, verification \& recovery (the smallest).}
+\label{fig:rq-distribution}
+\end{figure}
+
+% ---------------------------------------------------------------------
+\subsection{The Systematic Map}
+\label{sec:results:map}
+% One paragraph per RQ. For EACH RQ: name its sub-categories with their
+% one-sentence definitions (verbatim from the Sub-Category Map sheet /
+% CLASSIFICATION_SUBCATEGORIES.md), the count per sub-category, 1-2
+% named landmark papers per notable cell, and flag any thin cell
+% factually. Two structural asides get their own short paragraphs (not
+% folded into an RQ paragraph): the RQ3 engineering/behavioural
+% two-wing split, and the RQ1 hand-designed/generated split + year
+% trend. Close on the single thinnest cell overall (RQ4-d, 2 papers),
+% named with its example papers.
+%
+% NOTE: the cross-cutting "adaptive/generated communication topology"
+% family (~15 papers spanning RQ1/RQ2/RQ3) does NOT go here -- it is an
+% interpretive observation about the taxonomy's boundaries, not a raw
+% map fact, and belongs in the Discussion (see chat).
+
+The complete mapping of the 112 papers against the classification scheme
+described in Section~\ref{sec:method:classification} is presented in
+Table~\ref{tab:subcategory-counts}, followed by a discussion of the four
+research-question facets.
+
+\textbf{RQ1 --- Execution Topologies and Structural Paradigms.} The largest
+cell in RQ1 is automatically generated architecture (RQ1-d, 8 papers), in
+which the communication topology is learned or synthesized rather than
+predetermined by the designer. For instance, G-Designer~\cite{gdesigner2025}
+employs a graph neural network to develop the communication topology for
+each task; SMoA (sparse mixture-of-agents)~\cite{smoa2025} minimizes dense
+pairwise interactions as the number of agents increases; AgentDropout
+~\cite{agentdropout2025} dynamically removes agents from the topology to
+conserve tokens; and OFA-MAS~\cite{ofamas2026} creates adaptive topologies
+using mixture-of-experts graph models. In contrast, the smaller
+hand-designed architecture cell (RQ1-a, 5 papers) fixes the topology at
+design time. Over time, the number of papers on automatically generated
+architectures has increased from 1 to 3 to 4 across successive years within
+the corpus, indicating a trend away from manually specified topologies as
+the field has advanced.
+
+\textbf{RQ2 --- Coordination, State-Sharing, and Modular Memory.} Two
+standout cells characterize this facet. Memory architectures (RQ2-a, 6
+papers) includes a four-tier hierarchical memory design used as a worked
+example in Section~\ref{sec:method:extraction} (active context through
+semantic memory), and LEGOMem~\cite{legomem2026}, which breaks down past
+task trajectories into reusable procedural memory units instead of merely
+storing raw interaction history. Reflection, alignment, and credit
+assignment (RQ2-e, 6 papers) features SagaLLM~\cite{sagallm2025}, which
+introduces transactional safeguards --- context validation and rollback ---
+to multi-agent planning, and ``Who Gets the Reward \& Who Gets the
+Blame?''~\cite{rewardblame2025}, which links system-level evaluation
+outcomes back to individual agent training signals.
+
+\textbf{RQ3 --- Dynamic Routing, Adaptive Control, and Negotiation.} RQ3 is
+the largest facet overall, comprising 45 papers (40\% of the corpus). It
+divides into an engineering-oriented wing (adaptive routing, selection,
+and coordination control: RQ3-a, RQ3-b, RQ3-c; 21 papers) and a
+behavioral wing (debate, negotiation, cooperation, and communication:
+RQ3-d, RQ3-e, RQ3-f, RQ3-g; 24 papers). The largest single cell across the entire map
+is learned and rule-guided coordination control (RQ3-c, 10 papers). For
+example, ProAgent~\cite{proagent2024} facilitates proactive cooperative
+planning for previously unseen teammates; Maestro~\cite{maestro2025}
+employs conditional listwise policy optimization to balance exploration
+and convergence during collaboration; and Orchestrator~\cite{orchestrator2025}
+uses active-inference-based coordination with a monitoring mechanism for
+agent-environment dynamics.
+
+\textbf{RQ4 --- Governance, Observability, Verification, and Failure
+Recovery.} RQ4 is the smallest facet, containing 21 papers (19\%). Trust,
+verification, and accountability infrastructure (RQ4-e, 5 papers) includes
+a study revealing that increasing inter-agent trust can heighten security
+exposure, termed a trust-vulnerability paradox~\cite{trustparadox2026},
+and a paper formalizing the definitions of inter-agent responsibility and
+relationships for governance purposes~\cite{accountabletactic2025}. The
+smallest cell in the entire mapping is failure attribution and
+self-correction (RQ4-d, 2 papers): Aegis~\cite{aegis2025} contributes an
+automated error-generation and attribution dataset addressing the lack of
+labeled failure data, and a paper on metacognitive self-correction
+(MASC)~\cite{masc2025} performs real-time, unsupervised step-level anomaly
+detection to prevent cascading errors.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Sub-category counts per RQ facet (n=112; 22 sub-categories total).}
+\label{tab:subcategory-counts}
+\begin{tabular}{@{}l >{\raggedright\arraybackslash}p{0.62\linewidth} r@{}}
+\toprule
+\textbf{ID} & \textbf{Sub-category} & \textbf{n} \\
+\midrule
+
+\multicolumn{2}{@{}l}{\textit{RQ1 -- Execution topologies \& structural paradigms (23)}} \\
+RQ1-a & Static / hand-designed architecture & 5 \\
+RQ1-b & Runtime-adaptive architecture & 6 \\
+RQ1-c & Reference architectures \& conceptual models & 4 \\
+RQ1-d & Automatically generated architecture & 8 \\
+\addlinespace
+
+\multicolumn{2}{@{}l}{\textit{RQ2 -- Coordination, state-sharing \& modular memory (23)}} \\
+RQ2-a & Memory architectures & 6 \\
+RQ2-b & Shared \& selective memory sharing & 3 \\
+RQ2-c & Structured \& formal communication protocols & 4 \\
+RQ2-d & Communication efficiency \& redundancy reduction & 4 \\
+RQ2-e & Reflection, alignment \& credit assignment & 6 \\
+\addlinespace
+
+\multicolumn{2}{@{}l}{\textit{RQ3 -- Dynamic routing, adaptive control \& negotiation (45)}} \\
+RQ3-a & Adaptive graph / topology routing & 5 \\
+RQ3-b & Expert / agent selection \& scheduling & 6 \\
+RQ3-c & Learned \& rule-guided coordination control & 10 \\
+RQ3-d & Debate dynamics \& failure modes & 8 \\
+RQ3-e & Negotiation \& bargaining & 5 \\
+RQ3-f & Cooperation emergence \& social norms & 7 \\
+RQ3-g & Communication \& language effects & 4 \\
+\addlinespace
+
+\multicolumn{2}{@{}l}{\textit{RQ4 -- Governance, observability, verification \& recovery (21)}} \\
+RQ4-a & Robustness \& resilience to faulty / malicious agents & 4 \\
+RQ4-b & Topology-based security: attack surface \& defense & 4 \\
+RQ4-c & Runtime threat detection \& adversarial defense & 3 \\
+RQ4-d & Failure attribution \& recovery & 2 \\
+RQ4-e & Trust, verification \& accountability infrastructure & 5 \\
+RQ4-f & Observability \& human oversight & 3 \\
+
+\bottomrule
+\end{tabular}
+\end{table}
+
+% 22 categories exceeds the ~7-8 ceiling for a single legible chart
+% (dataviz skill, choosing-a-form.md: "more than ~7 classes that all
+% carry meaning -> a table, or table + chart"). Table~\ref{tab:subcategory-counts}
+% above is the primary reference (every ID + definition); this figure's
+% narrower job is to make the RQ4-d thin-cell finding visible at a
+% glance. Small multiples (one panel per RQ facet) rather than one
+% 22-category axis, which pgfplots could not render with every
+% symbolic y-label showing -- see chat log.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\pgfplotsset{
+  subcat axis/.style={
+    xbar, width=0.46\linewidth, height=3.1cm, bar width=6pt,
+    xmin=0, xmax=11, ytick=data, y tick label style={font=\scriptsize},
+    axis lines*=left, enlarge y limits=0.25,
+    xmajorgrids, grid style={chartgrid, line width=0.5pt},
+    major tick length=2pt, x tick label style={font=\scriptsize, text=chartmuted},
+    nodes near coords, nodes near coords align={horizontal},
+    nodes near coords style={font=\scriptsize, text=black, xshift=1pt},
+    title style={font=\scriptsize\bfseries, text=chartmuted, yshift=-2pt},
+  }
+}
+\begin{axis}[subcat axis, name=p1, title={RQ1 (23)},
+  symbolic y coords={RQ1-d,RQ1-c,RQ1-b,RQ1-a}]
+\addplot[fill=chartblue, draw=none] coordinates {
+  (5,RQ1-a) (6,RQ1-b) (4,RQ1-c) (8,RQ1-d)};
+\end{axis}
+
+\begin{axis}[subcat axis, name=p2, at={(p1.north east)}, anchor=north west,
+  xshift=14mm, title={RQ2 (23)},
+  symbolic y coords={RQ2-e,RQ2-d,RQ2-c,RQ2-b,RQ2-a}]
+\addplot[fill=chartorange, draw=none] coordinates {
+  (6,RQ2-a) (3,RQ2-b) (4,RQ2-c) (4,RQ2-d) (6,RQ2-e)};
+\end{axis}
+
+\begin{axis}[subcat axis, name=p3, at={(p1.south west)}, anchor=north west,
+  yshift=-10mm, height=4.4cm, title={RQ3 (45)},
+  symbolic y coords={RQ3-g,RQ3-f,RQ3-e,RQ3-d,RQ3-c,RQ3-b,RQ3-a}]
+\addplot[fill=chartaqua, draw=none] coordinates {
+  (5,RQ3-a) (6,RQ3-b) (10,RQ3-c) (8,RQ3-d) (5,RQ3-e) (7,RQ3-f) (4,RQ3-g)};
+\end{axis}
+
+\begin{axis}[subcat axis, at={(p3.north east)}, anchor=north west,
+  xshift=14mm, height=4.4cm, title={RQ4 (21)},
+  symbolic y coords={RQ4-f,RQ4-e,RQ4-d,RQ4-c,RQ4-b,RQ4-a}]
+\addplot[fill=chartyellow, draw=none] coordinates {
+  (4,RQ4-a) (4,RQ4-b) (3,RQ4-c) (2,RQ4-d) (5,RQ4-e) (3,RQ4-f)};
+\end{axis}
+\end{tikzpicture}
+\caption{Paper counts for all 22 Level-2 sub-categories, as four
+small-multiple panels colored by RQ facet (n=112; blue = RQ1,
+orange = RQ2, aqua = RQ3, yellow = RQ4). The thinnest cell overall is
+RQ4-d, ``Failure attribution
+\& recovery'' (n=2). IDs and full sub-category definitions are given in
+Table~\ref{tab:subcategory-counts}.}
+\label{fig:subcategory-map}
+\end{figure}
+
+% Cross-reference the classification-schema table already built in
+% Method: Table~\ref{tab:classification-schema}.

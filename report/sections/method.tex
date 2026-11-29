@@ -1,0 +1,662 @@
+% =====================================================================
+%  SECTION 3 -- RESEARCH METHOD
+% =====================================================================
+%  This is the heart of an SMS and the largest section (~7 pp).
+%  Structure fixed by Petersen 2015 sec.5.3: six subsections, in this order.
+%  Write it FIRST (Wallwork sec.1.8) -- it is the most factual and builds
+%  momentum. Start with 3.3 (you know it cold), then 3.1, 3.2, 3.4.
+%
+%  READ BEFORE DRAFTING: Wallwork Ch.15 (Methods), skim Ch.5 (concision).
+%  Method-section prose points from Wallwork Ch.15:
+%    - past simple for what you did ("we searched", "the query returned")
+%    - do not let it read as a bulleted list -- connect the steps
+%    - state choices AND their justification (15.10)
+%    - name numbers as digits (15.14); be precise, avoid ambiguity (15.15)
+%
+%  PARAPHRASING PETERSEN (AI policy + Turnitin): read the passage, close
+%  the book, write what it means in your own words and structure, then
+%  check back for accuracy not wording. If it looks structurally like the
+%  original, rewrite.
+% =====================================================================
+\section{Research Method}
+\label{sec:method}
+
+To explore how LLM-based multi-agent systems are structured, a systematic
+mapping study was conducted following Petersen et al.\ \cite{petersen2008,petersen2015}.
+A mapping study was chosen because the goal is to explore the structure of
+a young and fast-growing research area---which topics are studied and
+which are not---rather than answering a specific question, as a systematic
+literature review does. The protocol was defined in advance; the following
+subsections describe each phase---search, study selection, data
+extraction, and classification---while Fig.~\ref{fig:funnel} summarises
+the screening flow.
+
+% ---------------------------------------------------------------------
+\subsection{Research Questions}
+\label{sec:method:rq}
+
+\begin{description}
+  \item[RQ1] What execution topologies and structural paradigms are used to
+             organise LLM-based multi-agent systems?
+  \item[RQ2] What coordination, state-sharing, and modular memory primitives
+             do LLM-based multi-agent systems employ?
+  \item[RQ3] How do LLM-based multi-agent systems perform dynamic routing,
+             adaptive control, and negotiation?
+  \item[RQ4] How do LLM-based multi-agent systems address governance,
+             observability, verification, and failure recovery?
+\end{description}
+The four questions are designed as mapping questions, each addressing a
+different aspect of the multi-agent orchestration problem. They focus on
+the mechanisms used in the field rather than assessing the effectiveness
+of specific methods. Petersen et al.\ note that when a suitable prior
+classification exists, adopting it as a baseline can enhance comparability
+across mapping studies (see Section~5.1.3) \cite{petersen2015}. RQ1--RQ3
+reflect the organizing dimensions identified in recent surveys of
+LLM-based multi-agent systems \cite{tran2025collab,guo2024survey} and
+align with the classical distinction among agent organization,
+communication, and coordination \cite{wooldridge2009}. RQ4 extends this to
+governance, verification, and failure recovery---issues that become
+particularly significant when the agents are stochastic language models
+that may hallucinate, silently drift off-task, or be manipulated
+adversarially; recent surveys have begun to treat these as a distinct
+dimension \cite{tran2025collab}. For each facet, the second-level
+sub-categories were derived by extracting keywords from the paper
+abstracts and clustering them (Section~\ref{sec:method:classification}).
+
+\subsection{Search}
+\label{sec:method:search}
+
+\subsubsection{Databases}
+
+Three databases were searched: IEEE Xplore, the ACM Digital Library, and
+Scopus. Petersen et al.\ (\S5.1.2) \cite{petersen2015} report that IEEE
+and ACM together with two further indexing databases (e.g., Inspec/
+Compendex and Scopus) are generally considered sufficient for
+computer-science literature; this study used IEEE, ACM, and Scopus but
+did not additionally query Inspec/Compendex, a partial departure from
+that guidance. A limitation of this selection is that all three
+under-indexed arXiv preprints and several ML-specific conference series
+(e.g.\ NeurIPS, ICLR); this limitation motivated the forward-snowballing
+step used to strengthen the search strategy
+(Section~\ref{sec:method:snowballing}).
+
+\subsubsection{Query Construction}
+\label{sec:query-construction}
+
+Each search string was developed following the PICO strategy outlined by
+Kitchenham and Charters~\cite{kitchenham2007} and adapted for systematic
+mapping in software engineering by Petersen et al.~\cite{petersen2015}
+(Section~3.2). The search string decomposes into three core conceptual
+facets: (i)~terms denoting large language models and foundation models;
+(ii)~terms denoting multi-agent systems and frameworks; and (iii)~terms
+denoting orchestration, coordination, or structural organization. Terms
+within each facet were joined using the Boolean \texttt{OR} operator, and
+the three facets were merged using \texttt{AND}:
+
+\begin{quote}
+\centering
+\texttt{(LLM Facet) AND (Multi-Agent Facet) AND (Orchestration Facet)}
+\end{quote}
+
+Search scoping was adapted to the technical syntax and field-indexing
+conventions of each digital library:
+\begin{itemize}
+  \item \textbf{ACM Digital Library:} Scoped to abstract fields for the
+    LLM and multi-agent facets, while the orchestration facet was queried
+    across all fields to balance precision and recall.
+  \item \textbf{IEEE Xplore:} Executed via command search over standard
+    metadata fields (\texttt{Abstract}, \texttt{Document Title}, and
+    \texttt{Indexing Terms}).
+  \item \textbf{Scopus:} Executed using the composite field code
+    \texttt{TITLE-ABS-KEY(...)}.
+\end{itemize}
+
+All searches were constrained to publications from 2023 onward (Inclusion
+Criterion IC4), reflecting that LLM-based multi-agent systems emerged as a
+distinct paradigm primarily after the broad availability of GPT-4 and
+related instruction-tuned models in early 2023. All queries were executed
+on 7 July 2026. Complete, reproducible query strings and yield counts are
+provided in Table~\ref{tab:search-strings}.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Database query specifications, execution dates, and initial yields.}
+\label{tab:search-strings}
+\begin{tabular}{lp{8.8cm}r}
+\hline
+\textbf{Database} & \textbf{Query String / Specification} & \textbf{Initial Yield} \\
+\hline
+\textbf{ACM DL} &
+\texttt{([[Abstract: "large language model"] OR [Abstract: "llm"] OR [Abstract: "foundation model"]] AND [[Abstract: "multi-agent"] OR [Abstract: "multiagent"] OR [Abstract: "multi-agent system"] OR [Abstract: "mas"] OR [Abstract: "multi-agent framework"]] AND [[All: "orchestration"] OR [All: "coordination"] OR [All: "delegation"] OR [All: hierarch*] OR [All: "role"] OR [All: "decision making"] OR [All: "topology"]])}
+& 460 \\
+\textbf{IEEE Xplore} &
+\texttt{("large language model" OR "LLM" OR "foundation model") AND ("multi-agent" OR "multiagent" OR "multi-agent system" OR "MAS" OR "multi-agent framework") AND ("orchestration" OR "coordination" OR "delegation" OR hierarch* OR "role" OR "decision making" OR "topology")}
+& 727 \\
+\textbf{Scopus} &
+\texttt{TITLE-ABS-KEY(("large language model" OR "LLM" OR "foundation model") AND ("multi-agent" OR "multiagent" OR "multi-agent system" OR "MAS" OR "multi-agent framework") AND ("orchestration" OR "coordination" OR "delegation" OR hierarch* OR "role" OR "decision making" OR "topology")) AND PUBYEAR > 2022 AND PUBYEAR < 2028}
+& 1,989 \\
+\hline
+\multicolumn{2}{l}{\textbf{Total Initial Yield (pre-deduplication)}} & \textbf{3,176} \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Study Selection}
+\label{sec:method:selection}
+% CHECKLIST (~2.5 pp -- the meatiest subsection; DRAFT THIS ONE FIRST)
+%  [ ] The 3-stage screening funnel: title -> abstract -> full text.
+%      Reference Fig.~\ref{fig:funnel}. Give the numbers:
+%        3,176 -> 2,487 (dedup) -> 1,354 (title) -> 192 entered full text
+%        (138 abstract-Include + 54 abstract-Maybe carried forward)
+%        -> 95 full-text Include -> +17 Tier-1 snowball -> -9 keywording-
+%        pass exclusions -> 112 final.
+%  [ ] "Inclusive when in doubt" policy (Petersen sec.3.3): the 54
+%      abstract-stage "Maybe" papers were all carried to full text.
+%  [ ] Inclusion criteria IC1-IC4 and exclusion criteria EC1-EC7.
+%      Full list -> Appendix C; here summarise and highlight the two
+%      hard boundary pairs:
+%        - IC2 / EC1: primary contribution is a GENERALIZABLE orchestration
+%          abstraction  vs  a vertical-domain application
+%        - IC3 / EC3: the LLM is the COORDINATOR  vs  the LLM is auxiliary
+%          to a classical (MA)RL algorithm that does the real coordination
+%      Both have WRITTEN DECISION RULES (state them).
+%  [ ] THE SE-ORIGIN RULE (finding 5 -- a methodological contribution).
+%      Many multi-agent papers come from software engineering (ChatDev,
+%      MetaGPT, AgileCoder). Three tests, ALL must pass to stay included:
+%        (i)  abstraction    -- primary named contribution is a
+%             domain-independent orchestration mechanism
+%        (ii) transferability -- argued or shown to work beyond the SE
+%             evaluation setting
+%        (iii) evaluation-embedding -- if the SE framing is removed, is
+%             there still a paper? If not, it is EC1.
+%      Worked outcome: ChatDev / MetaGPT pass; "TheBotCompany" fails
+%      (ii)+(iii) -- the closest call. Why the rule was needed: a
+%      meaningful fraction of these calls were reversed on individual
+%      review, i.e. the boundary was inconsistent without a written rule.
+%  [ ] Deduplication: Google Sheets SORTN exact-title match. A post-hoc
+%      audit found 13 near-duplicate pairs the method missed, all sharing
+%      a DOI but differing in title punctuation; none affected the final
+%      included set. (Recomputed 2026-09-20 directly against the live
+%      workbook -- corrected from an earlier "11 of 13 share a DOI"
+%      figure, which did not reproduce.)
+%  [ ] AI-ASSISTED SCREENING (required disclosure -- supervisor email):
+%        - the author read every paper and made every include/exclude
+%          decision himself; an AI assistant was consulted only on
+%          specific cases where the call was unclear (not a first-pass
+%          screening pipeline) -- matches the drafted prose below, an
+%          input to the Declaration of AI Use
+%  [ ] FORWARD SNOWBALLING (single bounded pass):
+%        - seeds: the 5 most-cited papers per RQ = 20 seeds (OpenAlex
+%          citation counts), chosen to represent all four facets
+%        - forward citations retrieved via Semantic Scholar:
+%          20 seeds -> 1,126 citing records -> 1,041 unique -> 1,010 new
+%          (corrected 2026-09-20: was "1,024" in earlier drafts/STATUS.md;
+%          the frozen JSON gives 948 + 62 = 1,010 exactly, verified via
+%          scripts/regenerate_snowballing.py --mode replay)
+%          candidates -> 62 flagged as surveys + ~948 primary
+%        - Tier 1 = cited by >=2 seeds (60 papers): ALL screened
+%          individually against the same IC/EC -> 17 included / 43 excluded
+%        - Tier 2 = single-seed (888 papers): NOT screened -- name this
+%          as a scoping limitation
+%        - backward snowballing deprioritised (2023+ corpus)
+%  [ ] Two recording-process slips surfaced and were corrected on manual
+%      review -- forward-reference to sec.3.6 (descriptive validity):
+%        - a spreadsheet fill-down error mis-tagged ~34 exclusion reasons,
+%          which had hidden 9 wrongly-excluded in-scope papers
+%        - a tooling script save silently reverted one manual edit
+%  SOURCES: STATUS.md; iteration_log.md (SE-origin rule, exclusions);
+%           screening/*; reports/snowballing_reproduction_report.md
+%  NOTE (2026-09-20): the Search-Recall Assessment subsection that used to
+%  follow Forward Snowballing was REMOVED -- the 20-paper test-set's
+%  construction (filtering 217 combined survey references down to 20) had
+%  no locatable audit trail, and the author decided to drop the recall
+%  claim entirely (Introduction, Conclusion, and this Databases
+%  subsection's \ref were all updated to match) rather than present an
+%  unaudited number. See report/notes/search_recall_task_brief.md for the
+%  full history if this is ever revisited.
+
+  \subsubsection{Eligibility Criteria}
+  % Scope, main exclusions, and the two difficult boundaries.
+  % Explain the SE-origin decision rule here.
+  % Refer to Appendix C for the complete criteria.
+
+  \begin{table}[htbp]
+  \centering
+  \small
+  \caption{Inclusion and exclusion criteria. IC3 identifies an eligible
+  class of approaches; reinforcement learning was not required for
+  inclusion.}
+  \label{tab:eligibility-criteria}
+  \begin{tabular}{@{}l >{\raggedright\arraybackslash}p{0.84\linewidth}@{}}
+  \toprule
+  \textbf{ID} & \textbf{Criterion} \\
+  \midrule
+
+  \multicolumn{2}{@{}l}{\textit{Inclusion criteria}} \\
+  \addlinespace
+
+  IC1 &
+  Studies presenting, extending, or analysing coordination across
+  multiple LLM-based agents. The control plane could be deterministic
+  or programmatic (e.g., DAGs, state machines, or SOPs), or LLM-driven. \\
+  \addlinespace
+
+  IC2 &
+  Studies whose primary contribution concerned general-purpose
+  orchestration abstractions, state management, workflow routing,
+  communication topologies, context memory, or delegation.
+  Computer-science testbeds were eligible when the core contribution
+  was the orchestration mechanism. \\
+  \addlinespace
+
+  IC3 &
+  Studies in which the LLM agent itself is the coordinating /
+  decision-making entity of the system, whether or not reinforcement
+  learning or decision-theoretic techniques are additionally used within
+  it (e.g., as a sub-policy the LLM invokes). Reinforcement learning was
+  not required for inclusion, and its presence alone does not determine
+  eligibility -- see EC3. \\
+  \addlinespace
+  % \todo{IC3/EC3 boundary confirmed against screening/APPENDIX_EXCLUDED_
+  % STUDIES.md (EC3 block, 7 exclusions, e.g.\ the LEHR / reward-shaping
+  % entry: "Fails IC3, which requires the LLM itself to be the
+  % coordinating/decision-making agent"). Rule as applied: the LLM must
+  % hold the top-level coordinating role; an RL sub-component the LLM
+  % invokes does not disqualify a paper. No included paper in the corpus
+  % specifically tests this hybrid (LLM-led + RL sub-module) case, so the
+  % boundary is confirmed on the exclusion side only -- consider noting
+  % this as an untested edge in Validity Evaluation (sec.3.6) rather than
+  % asserting the hybrid case is resolved by evidence.}
+
+  IC4 &
+  English-language conference or journal papers, arXiv preprints,
+  official framework documentation, or active open-source framework
+  repositories, published or updated from 2023 onward. \\
+  \addlinespace
+
+  \multicolumn{2}{@{}l}{\textit{Exclusion criteria}} \\
+  \addlinespace
+
+  EC1 &
+  Vertical-domain applications using standard or off-the-shelf
+  multi-agent concepts without proposing generalisable orchestration
+  primitives. \\
+  \addlinespace
+
+  EC2 &
+  Studies focused on physical robot manipulation, drone swarm path
+  planning, spatial trajectory navigation, or robotics hardware
+  interfaces. \\
+  \addlinespace
+
+  EC3 &
+  Studies in which a classical (non-LLM) reinforcement-learning or
+  game-theoretic algorithm performs the actual coordination, and the LLM
+  is auxiliary to it (e.g., reward shaping, expert-data generation, or a
+  sub-component benchmarked inside a classical MARL pipeline), even
+  though an LLM is technically present in the system. \\
+  \addlinespace
+
+  EC4 &
+  Single-agent architectures, isolated prompting strategies, or
+  Chain-of-Thought pipelines without multi-agent interaction. \\
+  \addlinespace
+
+  EC5 &
+  Non-primary record types, including proceedings reviews or indexes,
+  editorial prefaces, short correspondence, textbooks, and
+  non-technical marketing articles. \\
+  \addlinespace
+
+  EC6 &
+  Surveys, reviews, and mapping studies. These were excluded from
+  primary data extraction but retained for background, related work,
+  and search support. \\
+  \addlinespace
+
+  EC7 &
+  Duplicate records across databases or earlier preprints superseded
+  by peer-reviewed versions. \\
+
+  \bottomrule
+  \end{tabular}
+  \end{table}
+
+  A study was included only if it met all Inclusion Criteria (IC1, IC2, IC3,
+  IC4), not just one.
+
+  Exclusion Criteria (EC1--EC7) aim to eliminate papers that do not
+  contribute to the research questions, including vertical-domain
+  applications, robotics, non-LLM reinforcement learning, single-agent
+  systems, non-primary records, surveys, and duplicates. Both criteria sets
+  are summarized in Table~\ref{tab:eligibility-criteria}. Among them, the
+  EC1/IC2 boundary required the closest judgment.
+
+  Unlike robotics, code generation is not automatically domain-specific: a
+  paper can present a genuinely domain-independent mechanism while only ever
+  testing it on software-engineering tasks, which makes the
+  domain-independence judgment hard to read directly off the evaluation
+  section alone. The deciding question was therefore whether the
+  contribution was separable from its software-engineering evaluation, or
+  entangled with it. TheBotCompany was excluded on these grounds: its
+  mechanism --- a milestone-driven state machine with agents hired and retired
+  based on project needs --- was defined in software-engineering terms and
+  evaluated solely within the context of real-world software-engineering
+  projects. This left no clear way to separate its contributions from that
+  specific setting. In contrast, Croto~\cite{croto2024} was retained, as its
+  evaluation tested the mechanism outside of software engineering, focusing
+  on story-generation tasks and demonstrating ``a promising generalization
+  ability of our framework in other domains.'' This boundary will be
+  revisited in the discussion of overall screening reliability in
+  Section~\ref{sec:method:validity}.
+
+  \subsubsection{Screening Procedure}
+
+  Screening was conducted in four stages, reducing the initial 3,176
+  imported records to a final set of 93 studies before any later
+  corrections (Fig.~\ref{fig:funnel}).
+
+  \begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[
+    box/.style={draw, thick, rounded corners, minimum width=4.4cm,
+                minimum height=0.8cm, align=center, font=\small},
+    sidebox/.style={draw, thick, rounded corners, fill=gray!8,
+                    minimum width=4.6cm, minimum height=2.2cm,
+                    align=left, font=\scriptsize, text width=4.2cm},
+    stagelabel/.style={font=\scriptsize, text=chartmuted, align=left},
+  ]
+    \node[box] (n1) at (0, 10.0)  {Records imported: 3{,}176};
+    \node[box] (n2) at (0, 8.4)   {After deduplication: 2{,}487};
+    \node[box] (n3) at (0, 6.8)   {After title screening: 1{,}354};
+    \node[box] (n4) at (0, 5.2)   {After abstract screening: 192};
+    \node[box] (n5) at (0, 3.6)   {Full-text included: 93};
+    \node[box] (n6) at (0, 1.2)   {Final corpus: 112};
+
+    \draw[->, thick] (n1) -- (n2);
+    \draw[->, thick] (n2) -- (n3);
+    \draw[->, thick] (n3) -- (n4);
+    \draw[->, thick] (n4) -- (n5);
+    \draw[->, thick] (n5) -- (n6);
+
+    \node[stagelabel, anchor=west] at (2.4, 9.2)  {Deduplication\\(SORTN, exact-title)};
+    \node[stagelabel, anchor=west] at (2.4, 7.6)  {Title screening};
+    \node[stagelabel, anchor=west] at (2.4, 6.0)  {Abstract screening\\(138 Include + 54 Maybe)};
+    \node[stagelabel, anchor=west] at (2.4, 4.4)  {Full-text screening};
+
+    \node[sidebox] (side) at (6.3, 2.4) {
+      \textbf{Corrections applied to the 93\\full-text includes:}\\[2pt]
+      $-$8 \, keywording-pass re-read exclusions\\
+      $+$9 \, fill-down-error reinstatements\\
+      $+$16 \, forward-snowballing inclusions\\
+      $+$2 \, gap-check reclassifications\\[2pt]
+      $93 - 8 + 9 + 16 + 2 = 112$
+    };
+    \draw[->, thick, dashed] (n5.east) -- ++(0.5,0) |- (side.west);
+    \draw[->, thick, dashed] (side.south) |- ++(0,-1.0) -| (n6.east);
+  \end{tikzpicture}
+  \caption{Screening flow from the 3{,}176 imported records to the final
+  corpus of 112 studies. The main funnel (left) narrows monotonically to
+  93 full-text includes; the side panel (right) details the four
+  corrections -- three additive, one subtractive -- applied afterward to
+  reach the final count (Section~\ref{sec:method:selection}).}
+  \label{fig:funnel}
+  \end{figure}
+
+  \textbf{1. Deduplication.} The exact-title matching process (SORTN)
+  decreased the corpus from 3,176 to 2,487 records. A subsequent check
+  identified 13 near-duplicate pairs that this method missed, all
+  sharing a DOI but differing in title punctuation (e.g., curly versus
+  straight quotes, hyphen versus en-dash). None of these pairs affected
+  the final included set.
+
+  \textbf{2. Title Screening.} Titles were manually screened, further
+  reducing the set from 2,487 to 1,354 records.
+
+  \textbf{3. Abstract Screening.} Abstracts were manually screened, which
+  narrowed the set from 1,354 to 192 records that advanced to full-text
+  screening. This included 138 records labeled ``Include'' and 54 labeled
+  ``Maybe,'' following an inclusive policy when in doubt at this stage.
+
+  \textbf{4. Full-Text Screening.} The 192 records were further reduced to
+  93 through full-text screening, conducted primarily through the
+  author's own judgment. An AI assistant was consulted selectively for
+  specific, uncertain, or boundary cases, rather than being used as a
+  screening pipeline.
+
+  The final count of 112 studies included in the review was reached from
+  the 93 first-pass includes through four further corrections: a
+  keywording-pass re-read excluded 8 studies that did not meet IC2 on
+  closer reading; a fill-down-error re-check reinstated 9
+  wrongly-excluded studies; forward snowballing added 16 studies
+  (described in the next subsection); and a gap-check reclassified 2
+  further studies. Together, $93 - 8 + 9 + 16 + 2 = 112$; the
+  keywording-pass exclusions and the fill-down error are both discussed
+  further as descriptive-validity threats in
+  Section~\ref{sec:method:validity}.
+
+  \subsubsection{Forward Snowballing}
+  \label{sec:method:snowballing}
+
+  Forward snowballing was employed to complement the database search and
+  recover relevant studies published in venues under-indexed by IEEE
+  Xplore, the ACM Digital Library, and Scopus (see
+  Section~\ref{sec:method:search}).
+
+  \textbf{Seed Selection.} Twenty seed papers were selected, consisting of
+  the five most-cited papers according to OpenAlex citation counts for
+  each of the four research questions, chosen to ensure balanced
+  representation across all four facets.
+
+  \textbf{Retrieval.} Forward citations for the 20 seed papers were
+  retrieved via Semantic Scholar, yielding 1,126 citing records. Of
+  these, 1,041 were unique and 1,010 were new candidates not already in
+  the corpus. A further 62 papers were identified as surveys and
+  excluded, leaving 948 candidates for primary studies.
+
+  \textbf{Tiering.} The candidates were organized into tiers based on the
+  number of seed papers that cited them. Tier 1 includes 60 papers cited
+  by two or more seed papers, which were screened individually according
+  to the same inclusion and exclusion criteria used in the database search
+  (Section~\ref{sec:method:selection}). Tier 2 encompasses the remaining
+  888 papers, each cited by only a single seed paper; these were
+  intentionally not screened. This choice was a deliberate limitation on
+  the scope, reflecting the diminishing marginal relevance of single-seed
+  citations relative to the effort required for screening.
+
+  \textbf{Outcome.} Screening of the 60 Tier-1 candidates yielded 17
+  inclusions and 43 exclusions under the same criteria applied throughout
+  the review. One of the 17 -- TheBotCompany -- was subsequently excluded
+  during the later keywording-pass re-read (Section~\ref{sec:method:selection}),
+  leaving 16 of the 60 Tier-1 candidates in the final corpus.
+
+  \textbf{Backward Snowballing.} Backward snowballing was deprioritized.
+  The corpus is restricted to studies published from 2023 onward (IC4),
+  and most citations of eligible papers point to earlier publications that
+  fall outside this timeframe. This limitation reduces the expected
+  benefit of pursuing this direction relative to the effort required.
+
+% ---------------------------------------------------------------------
+\subsection{Data Extraction}
+\label{sec:method:extraction}
+
+Each of the 112 included papers was coded using a standardized extraction
+schema consisting of four fields: Venue, Research Type, Research
+Method, and the corresponding Research Question. Petersen et
+al.~\cite{petersen2015} (\S5.1.3) recommend venue, research type, and
+research method as the most commonly applied, topic-independent
+classification facets; Research Question is this study's own
+topic-specific facet, fixed a priori (Section~\ref{sec:method:rq}).
+
+Three of the four fields had relatively straightforward coding rules.
+Research Type required more careful judgment and was assigned based on
+explicit decision rules rather than informal coding. This is motivated by
+Wohlin et al.'s finding, reported by Petersen et
+al.~\cite{petersen2015,wohlin2013}, that two independent teams applying
+Wieringa's classification of the same set of articles agreed on Research
+Type in only 33\% of cases -- a low-reliability finding revisited in the
+discussion of classification reliability in
+Section~\ref{sec:method:validity}.
+
+Papers were classified as follows: a paper was categorized as
+\emph{Validation} if it reported an empirical evaluation of the proposed
+system; as \emph{Solution Proposal} if it presented a new architecture or
+vision without an evaluation; as \emph{Philosophical} if its main claim
+was a formal or conceptual framework rather than a system or evaluation;
+and as \emph{Evaluation} if it assessed a system in practical use, rather
+than in a controlled experimental setting.
+
+Data extraction was conducted for every paper that passed full-text
+screening. Consequently, all 112 entries in the post-screening record
+correspond to a row in the extraction record.
+
+
+% ---------------------------------------------------------------------
+\subsection{Analysis and Classification}
+\label{sec:method:classification}
+
+The first-level facets (RQ1--RQ4) were predetermined as outlined in
+Section~\ref{sec:method:rq} and were not derived through keywording; only
+the second-level Topic Sub-Category facet was based on the corpus itself.
+
+Open coding was conducted on the corpus using the keywording method
+originally proposed by Petersen et al.~\cite{petersen2008} (\S2.4, itself
+described there in two broad steps -- open-coding abstracts for keywords,
+then clustering those keywords into categories) and later reiterated in
+the SMS guidelines~\cite{petersen2015} (\S5.1.3). For this study, the
+method was applied as a five-step procedure. First, each paper's
+abstract was open-coded; when the abstract was insufficient to identify
+the paper's contribution, the full text was consulted, which was
+necessary for 10 papers (approximately 9\% of the corpus).
+Second, 2--4 keywords describing the paper's contribution or mechanism
+were extracted for each paper. Third, keywords were pooled separately
+within each of the four RQ facets. Fourth, the pooled keywords were
+clustered into candidate sub-categories, with every merge, split, and
+renaming of candidate clusters logged. Fifth, the resulting scheme was
+finalized, and each paper was assigned to a single sub-category, after
+which sub-category counts were calculated. An AI assistant was used as a
+brainstorming tool during this coding process, suggesting candidate
+keyword clusters and naming conventions for the author to accept, reject,
+or revise, rather than conducting an independent coding pass.
+
+Clustering was constrained along one dimension only, the paper's
+mechanism, to keep sub-categories comparable across RQs. Each RQ facet was
+required to resolve into between 4 and 8 sub-categories; no sub-category
+was permitted to contain more than approximately one-third of its
+facet's papers, and small sub-categories were retained only where they
+were judged genuinely mechanistically distinct from neighbouring clusters,
+rather than merged for size alone.
+
+This procedure yielded 22 sub-categories across the four facets (4, 5, 7,
+and 6 sub-categories for RQ1--RQ4 respectively), summarised in
+Table~\ref{tab:classification-schema}.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{The two-level classification schema: each RQ facet (Level 1,
+fixed a priori), a worked example paper, one illustrative Level-2
+sub-category, and the paper count per facet (n=112).}
+\label{tab:classification-schema}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.26\linewidth} >{\raggedright\arraybackslash}p{0.24\linewidth} >{\raggedright\arraybackslash}p{0.32\linewidth} r@{}}
+\toprule
+\textbf{RQ facet} & \textbf{Example Level-2 sub-category} & \textbf{Example paper} & \textbf{n (\%)} \\
+\midrule
+
+RQ1 -- Execution topologies \& structural paradigms &
+Static / hand-designed architecture &
+A Large Language Model-Enabled Multi-Agent Collaboration Method for
+Complex Task Solving &
+23 (21\%) \\
+\addlinespace
+
+RQ2 -- Coordination, state-sharing \& modular memory &
+Memory architectures &
+A Hybrid, Multi-Layered Memory Architecture for Collaborative Reasoning
+in Multi-Agent Systems &
+23 (21\%) \\
+\addlinespace
+
+RQ3 -- Dynamic routing, adaptive control \& negotiation &
+Debate dynamics \& failure modes &
+``Tipping the Balance'': Human Intervention in Large Language Model
+Multi-Agent Debate &
+45 (40\%) \\
+\addlinespace
+
+RQ4 -- Governance, observability, verification \& recovery &
+Trust, verification \& accountability infrastructure &
+A Trustworthy Agentic Multi-LLM Network: Challenges, Solutions, and a
+Use Case &
+21 (19\%) \\
+
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+{\footnotesize Each facet resolves into 4--8 Level-2 sub-categories (22
+total: RQ1~4, RQ2~5, RQ3~7, RQ4~6); the sub-category shown per facet here
+is illustrative, not exhaustive. Validation Research accounts for 87\% of
+the full corpus (n=112).}
+\end{table}
+
+The complete keywording log --- including all merge, split, and rename
+decisions --- is provided as supplementary material to support
+auditability.
+
+
+% ---------------------------------------------------------------------
+\subsection{Validity Evaluation}
+\label{sec:method:validity}
+
+To assess the validity of this study, Petersen et al.'s four-part
+validity typology for mapping studies (\S3.6) \cite{petersen2015} has
+been used, and the results are documented here.
+
+Descriptive Validity -- if the data was recorded accurately -- A uniform
+coding scheme was conducted by a single screener on 112 papers. The main
+threat here was a spreadsheet fill-down error that mis-tagged
+approximately 34 exclusion reasons and hid 9 wrongly-excluded papers
+(Section~\ref{sec:method:selection}); this was caught by a manual
+reconciliation pass, which is evidence that the review's checks were
+effective. A second correction of the same kind surfaced during the
+keywording pass: re-reading abstracts (and full text where unclear)
+found that 8 studies did not, on closer reading, meet IC2, and they
+were removed from the corpus accordingly.
+
+Theoretical Validity -- if the method measures what it aims to measure --
+This is mainly threatened by the single-screener process: one reviewer
+performed all screening and Research Type coding, a facet on which two
+independent teams applying the same classification scheme were found, in
+a separate replication study, to agree with each other only 33\% of the
+time \cite{petersen2015,wohlin2013} -- an external benchmark on
+inter-team reliability, not a measurement of this study's own screening.
+Also, snowballing missed the Tier-2 papers, which were left unscreened by
+deliberate choice (Section~\ref{sec:method:snowballing}). The written
+IC3/EC3 decision rule (Section~\ref{sec:method:selection}) was confirmed
+against the exclusion side only: no included paper in the final corpus
+specifically tests the hybrid case of an LLM-led coordinator invoking a
+reinforcement-learning sub-policy, so this boundary remains an untested
+edge of the rule rather than one validated by a positive example.
+
+Generalizability -- if the findings extend beyond the sample -- This is
+limited by papers skewing towards 2025--2026, as mentioned in the results
+and discussion. Coverage is restricted since papers are collected only
+from IEEE Xplore, the ACM Digital Library, and Scopus. Separately, IC2
+deliberately scoped the review to papers contributing a generalizable
+orchestration mechanism, rather than vertical applications.
+
+Interpretive validity -- if the conclusions are reasonable given the
+results -- RQ4's share changed during the screening process and showed an
+incremental increase (14, 17, then 19\%, per the Discussion); in
+contrast, the sub-category RQ4-d stayed constant at 2 papers throughout,
+which is why it is treated as the more robust claim. The RQ facets
+themselves, by contrast, were fixed a priori (Section~\ref{sec:method:rq}).
+
+This assessment was conducted with Petersen et al.'s own rigor rubric
+(\S5.4), fulfilled 8 of 11 criteria, and applied 14 of 26 documented
+actions (54\%) against the 31\% Petersen et al. report for their own
+study \cite{petersen2015}. The shortfall in validity is mainly caused by
+a lack of an independent reviewer and expert validation, which a
+single-author study cannot structurally satisfy.

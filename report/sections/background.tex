@@ -1,0 +1,90 @@
+% =====================================================================
+%  SECTION 2 -- BACKGROUND
+% =====================================================================
+\section{Background}
+\label{sec:background}
+
+In this paper, an LLM-based agent is a large language model assigned a
+specific role or persona and, optionally, equipped with tools and memory,
+that produces and consumes messages within a shared channel. A multi-agent
+system (MAS) consists of multiple such agents working collaboratively
+towards a common goal, exchanging information and tasks~\cite{wooldridge2009}.
+Orchestration is the machinery that brings agents together to work as a
+coherent unit by deciding: who talks to whom (\emph{topology}), what is
+saved and shared across agents (\emph{state and memory}), who is the
+decision maker (\emph{control and routing}), and what happens when
+something goes wrong (\emph{governance}).
+
+These four questions map directly onto this study's research questions:
+topology onto RQ1, state and memory onto RQ2, control and routing onto
+RQ3, and governance onto RQ4.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  >={Stealth[length=2mm]},
+  agent/.style={draw, thick, rounded corners, minimum width=1.7cm, minimum height=0.9cm, align=center, font=\small},
+  ctrl/.style={draw, thick, diamond, minimum width=1.6cm, minimum height=1.1cm, align=center, font=\scriptsize, inner sep=1pt},
+  state/.style={draw, thick, dashed, rounded corners, minimum width=3cm, minimum height=0.8cm, align=center, font=\small},
+  gov/.style={draw, thick, rounded corners, fill=gray!12, minimum width=3cm, minimum height=0.7cm, align=center, font=\scriptsize, text width=2.8cm},
+  tag/.style={font=\bfseries\scriptsize, draw, rounded corners, fill=white, inner sep=1.5pt},
+]
+  \node[agent] (a1) at (0, 3)   {Agent A};
+  \node[agent] (a2) at (4, 3)   {Agent B};
+  \node[agent] (a3) at (2, 1.3) {Agent C};
+  \node[ctrl] (c) at (2, 4.6) {Control};
+  \node[state] (s) at (2, -0.3) {Shared state / memory};
+  \node[gov] (g) at (2, -1.9) {Governance: monitor $\cdot$ detect $\cdot$ recover};
+
+  \draw[<->] (a1) -- (a2);
+  \draw[<->] (a1) -- (a3);
+  \draw[<->] (a3) -- (a2);
+  \draw[->] (c) -- (a1);
+  \draw[->] (c) -- (a2);
+  \draw[<->, dashed] (a1) -- (s);
+  \draw[<->, dashed] (a2) -- (s);
+  \draw[<->, dashed] (a3) -- (s);
+  \draw[->] (g) -- (s);
+
+  \node[tag, fill=blue!8]    at (6.6, 2.2)  {RQ1: topology};
+  \node[tag, fill=orange!12] at (5.6, 4.6)  {RQ3: control / routing};
+  \node[tag, fill=green!12]  at (5.9, -0.3) {RQ2: state / memory};
+  \node[tag, fill=red!10]    at (5.6, -1.9) {RQ4: governance};
+
+  \draw[dotted] (6.0,2.2)  -- ($(a3)!0.75!(a2)$);
+  \draw[dotted] (5.0,4.6)  -- (2.8,4.6);
+  \draw[dotted] (5.1,-0.3) -- (3.5,-0.3);
+  \draw[dotted] (5.0,-1.9) -- (3.5,-1.9);
+\end{tikzpicture}
+\caption{A generic multi-agent pipeline, annotated with the four
+orchestration facets structuring this review: message topology (RQ1;
+the bidirectional edges among agents are illustrative only and are not
+intended to depict a specific topology class), control and routing
+(RQ3, the diamond control node), shared state and memory (RQ2, dashed
+edges into the shared store), and governance (RQ4, the monitoring layer
+watching shared state).}
+\label{fig:background-schematic}
+\end{figure}
+
+A single LLM agent handling a complex task that requires multi-step
+reasoning faces several difficulties: its context window can become a
+bottleneck as the task grows longer, errors made early in the process can
+compound rather than self-correct as reasoning continues, and a single
+agent cannot divide a task into sub-tasks handled in parallel by
+differently specialised roles.
+
+Multi-agent systems address these limitations directly: specialised
+agents optimised for a narrower context can work in parallel rather than
+sequentially, and agents working in parallel can additionally cross-check
+and grade each other's outputs.
+
+Several frameworks now implement these orchestration ideas in practice.
+Beyond AutoGen, CrewAI, LangGraph, and MetaGPT, already noted in
+Section~\ref{sec:intro} for their industrial adoption, CAMEL~\cite{camel2023}
+and ChatDev~\cite{chatdev2023} illustrate two further points in the same
+design space: CAMEL structures agent-to-agent dialogue through
+inception-prompted role-playing, while ChatDev governs communication
+across an SE task's phases through a structured ``chat chain'' among
+specialised agents. The remainder of this review classifies work in
+this space along the four facets introduced above, not by which
+framework or application domain it targets.
