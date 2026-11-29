@@ -548,6 +548,18 @@ facet's papers, and small sub-categories were retained only where they
 were judged genuinely mechanistically distinct from neighbouring clusters,
 rather than merged for size alone.
 
+One boundary needed an explicit rule. Both RQ2-e (reflection, alignment,
+and credit assignment) and RQ4-d (failure attribution and recovery)
+involve assigning responsibility and correcting outputs. A paper is coded
+RQ4-d when its primary contribution is to diagnose a failure --- to
+locate the agent or step that caused it, during or after execution ---
+or to detect and correct an error at run time. A paper is coded RQ2-e
+when responsibility assignment or output verification is a built-in part
+of the collaboration protocol or of the training signal, without a
+failure diagnosis as its output. Under this rule, SagaLLM's transactional
+rollback~\cite{sagallm2025} and the credit and blame signals of Yang et
+al.~\cite{rewardblame2025} are coded RQ2-e.
+
 This procedure yielded 22 sub-categories across the four facets (4, 5, 7,
 and 6 sub-categories for RQ1--RQ4 respectively), summarised in
 Table~\ref{tab:classification-schema}.
@@ -652,9 +664,12 @@ orchestration mechanism, rather than vertical applications.
 
 Interpretive validity -- if the conclusions are reasonable given the
 results -- RQ4's share changed during the screening process and showed an
-incremental increase (14, 17, then 19\%, per the Discussion); in
-contrast, the sub-category RQ4-d stayed constant at 2 papers throughout,
-which is why it is treated as the more robust claim. The RQ facets
+incremental increase (14, 17, then 19\%, per the Discussion), so facet
+shares depend on how far the search is pushed. The same applies to the
+RQ4-d count of 2 papers: it is a lower bound produced by the search
+string and the screening decisions, since the unscreened Tier-2 pool
+contains at least 15 further candidate titles on failure attribution or
+recovery. The RQ facets
 themselves, by contrast, were fixed a priori (Section~\ref{sec:method:rq}).
 
 This assessment was conducted with Petersen et al.'s own rigor rubric

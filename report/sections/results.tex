@@ -278,12 +278,18 @@ a study revealing that increasing inter-agent trust can heighten security
 exposure, termed a trust-vulnerability paradox~\cite{trustparadox2026},
 and a paper formalizing the definitions of inter-agent responsibility and
 relationships for governance purposes~\cite{accountabletactic2025}. The
-smallest cell in the entire mapping is failure attribution and
-self-correction (RQ4-d, 2 papers): Aegis~\cite{aegis2025} contributes an
+smallest cell in the screened corpus is failure attribution and recovery
+(RQ4-d, 2 papers): Aegis~\cite{aegis2025} contributes an
 automated error-generation and attribution dataset addressing the lack of
 labeled failure data, and a paper on metacognitive self-correction
 (MASC)~\cite{masc2025} performs real-time, unsupervised step-level anomaly
-detection to prevent cascading errors.
+detection to prevent cascading errors. This count is a lower bound
+rather than a measure of the field: the unscreened Tier-2 snowball pool
+contains at least 15 further candidate titles on failure attribution,
+fault injection, fault tolerance, or recovery in LLM agent systems, 10
+of them dated 2026, and two neighbouring mechanisms --- blame assignment
+and transactional rollback --- are coded under RQ2-e by the boundary rule
+in Section~\ref{sec:method:classification}.
 
 \begin{table}[htbp]
 \centering
@@ -384,9 +390,9 @@ RQ4-f & Observability \& human oversight & 3 \\
 \end{tikzpicture}
 \caption{Paper counts for all 22 Level-2 sub-categories, as four
 small-multiple panels colored by RQ facet (n=112; blue = RQ1,
-orange = RQ2, aqua = RQ3, yellow = RQ4). The thinnest cell overall is
-RQ4-d, ``Failure attribution
-\& recovery'' (n=2). IDs and full sub-category definitions are given in
+orange = RQ2, aqua = RQ3, yellow = RQ4). The smallest cell in the
+screened corpus is RQ4-d, ``Failure attribution \& recovery'' (n=2), a
+lower bound (see text). IDs and full sub-category definitions are given in
 Table~\ref{tab:subcategory-counts}.}
 \label{fig:subcategory-map}
 \end{figure}

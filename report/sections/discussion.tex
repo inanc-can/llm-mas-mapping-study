@@ -12,7 +12,8 @@ corpus's growth --- 14\% when the corpus stood at 93 papers, 17\% at
 review why RQ4 is less studied than others.
 
 Recent surveys of multi-agent systems that use large language models
-(LLMs) show a clear gap in research. Tran et al.~\cite{tran2025collab}
+(LLMs) treat governance and failure recovery as open problems rather
+than as an organizing category. Tran et al.~\cite{tran2025collab}
 talk about governance in a section called ``Unified Governance.'' They
 stress the need for robust methods to identify and recover from
 failures in these systems, but they cite no studies that address this
@@ -32,13 +33,27 @@ RQ4's 21 papers are divided into six sub-categories: robustness (RQ4-a,
 (RQ4-c, 3 papers), failure attribution (RQ4-d, 2 papers), trust
 infrastructure (RQ4-e, 5 papers), and observability (RQ4-f, 3 papers).
 
-The sub-category failure attribution and recovery (RQ4-d) stands out as
-an unexplored area, with only two papers: Aegis, an automated
-error-generation and attribution dataset, and MASC, a metacognitive
-self-correction method using step-level anomaly detection. Both first
+The sub-category failure attribution and recovery (RQ4-d) holds two
+papers in the screened corpus: Aegis, an automated error-generation and
+attribution dataset, and MASC, a metacognitive self-correction method
+using step-level anomaly detection. Both first
 appeared as preprints in 2025 and were published in 2026 (ICLR and
 Findings of ACL, respectively). The rest of RQ4 grew from zero papers in
 2024 to 9 in 2025 and 10 in 2026.
+
+The count of two should be read as a lower bound, not as a measure of
+the field. The unscreened Tier-2 snowball pool contains at least 15
+further candidate titles on failure attribution, fault injection, fault
+tolerance, or recovery in LLM agent systems, 10 of them dated 2026. Two
+benchmark papers that frame automated failure attribution as a research
+area --- the Who\&When benchmark~\cite{zhang2025whichagent}, on which
+MASC is evaluated, and the study of why multi-agent LLM systems fail by
+Cemri et al.~\cite{cemri2025whyfail} --- are not among the 3,176 records
+the database search returned, most likely because the search string has
+no failure or recovery terms. Blame assignment and transactional rollback, which sit
+next to RQ4-d, are coded under RQ2-e (Section~\ref{sec:method:classification}).
+Screening these candidates is the most direct next step for this
+sub-area.
 
 It is possible that the overall thinness of RQ4, compared to RQ1--RQ3,
 reflects a developmental lag rather than neglect. RQ4's earliest paper
@@ -52,7 +67,7 @@ new area, is that RQ4 is not regarded as important as other facets.
 This small increase might not continue as a future trend, since this
 study examines a limited timeframe.
 
-First, once RQ4 (excluding RQ4-d) becomes part of the corpus, its
+First, once RQ4 becomes part of the corpus, its
 growth is rapid: it increases from zero papers in 2024 to 9 in 2025 and
 10 in 2026, among the most significant relative jumps of any sub-group
 examined in this study. Second, RQ4 is not significantly less rigorous
@@ -64,9 +79,10 @@ not just RQ4, remains in an early, lab-bound stage of evaluation. Data
 over a longer period should be tracked to enable a more concrete
 analysis.
 
-RQ4-d is too small for this kind of trend reading: its two papers both
-date from 2026, so the corpus cannot show whether it is growing or
-static.
+RQ4-d is too small for this kind of trend reading within the screened
+corpus: its two papers both date from 2026. The unscreened candidates
+above, most of which are also from 2026, suggest a sub-area that is
+growing rather than static.
 
 It is important to note that the same underlying technical
 object---the communication graph or topology connecting agents---

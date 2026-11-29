@@ -14,7 +14,7 @@ holds the exact diffs; this file is the human-readable summary.
 ### Must fix
 | Item | Task | Status |
 |---|---|---|
-| P1 | Rewrite the failure-attribution (RQ4-d) finding as a lower bound / rescreen | ☐ |
+| P1 | Rewrite the failure-attribution (RQ4-d) finding as a lower bound / rescreen | ☑ minimum fix (rescreen not done) |
 | P2 | Remove the four priority claims; cite da Silva & Avelino and "Beyond Individual Intelligence" | ☑ (review wording) |
 | P3 | Correct statements about own materials (S1–S112 list, full logs) | ☑ (iteration log needs cleanup before public release) |
 | P4 | One rule for publication years (version of record); regenerate Fig. 3 | ☑ |
@@ -77,3 +77,16 @@ unfilled step-3/step-4 template, stale counts, and seq/P-numbers that differ fro
 AI assistance (AI-proposed keywords for seq 59–120, RQ3/RQ4 scheme built by reviewing an AI-derived scheme, an
 AI-subagent blind re-classification), which the Declaration of AI Use must match. Lines ~301–303 and ~382 bear
 directly on P1 (RQ4-d).
+
+### 2026-11-29 — P1: RQ4-d as a lower bound (minimum fix)
+
+- Verified the checklist's numbers from `snowballing_candidates_full.json`: 15 Tier-2 titles on failure attribution,
+  fault injection, fault tolerance or recovery, 10 dated 2026. List in `reports/rq4d_tier2_candidates.md`.
+- Confirmed by title search that Who&When (ICML 2025) and "Why Do Multi-Agent LLM Systems Fail?" (NeurIPS 2025)
+  are not in Raw Search Results or Title & Abstract Screening; both now cited (`zhang2025whichagent`, `cemri2025whyfail`).
+- Reworded as a lower bound in the Abstract, contribution 3, Related Work, Results (RQ4 paragraph and Fig. caption),
+  validity section, Discussion and Conclusion. Removed "unexplored area", "clear gap", "thinnest", "how little work",
+  "treated as the more robust claim" and the RQ4-d trend claims.
+- Added the RQ2-e / RQ4-d boundary rule to Sec. 4.x (classification) and to both rows of the Classification Scheme sheet;
+  deleted the "Deliberately kept as a small cell" note.
+- Not done: the better fix (screen lists 1–3 against IC1–IC4 and report the new count per year).
