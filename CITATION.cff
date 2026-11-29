@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite it as below."
+title: "Replication package: A Systematic Mapping Study of LLM-Based Multi-Agent Orchestration: Topologies, Coordination, Control, and Governance"
+authors:
+  - family-names: "Can"
+    given-names: "İnanç"
+    affiliation: "Technical University of Munich"
+version: "1.0.0"
+date-released: "2026-12-03"
+license:
+  - MIT
+  - CC-BY-4.0
+type: dataset

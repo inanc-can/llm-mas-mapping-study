@@ -31,7 +31,7 @@ holds the exact diffs; this file is the human-readable summary.
 | S4 | Move corpus history out of abstract, results, conclusion | ☑ |
 | S5 | Clean the references | ☑ (Tran et al. re-check is yours) |
 | S6 | Fix the small errors | ☑ (P001 research type is yours) |
-| S7 | Build the replication package (licence, README, DOI) | ☐ |
+| S7 | Build the replication package (licence, README, DOI) | ◐ licences, README, CITATION done; Zenodo DOI is yours |
 
 ## Log
 
@@ -162,3 +162,14 @@ directly on P1 (RQ4-d).
 - P068 (AAMAS 2026) recoded Other -> Conference Paper. Fig. 4 and Sec. 5.1: conference 85 (76%), journal 15,
   preprint 8, PMLR 4. `apply_version_of_record.py` no longer counts "Other" as a journal.
 - P001 (only Evaluation Research, method Simulation): left for the author (AUTHOR_REVIEW.md).
+
+### 2026-11-29 — S7 replication package
+
+- `LICENSE` (MIT, copied from the main project) for scripts; `LICENSE-DATA.md` (CC BY 4.0) for text, data and records.
+- README rewritten as a replication-package README: lists only files that exist, all scripts and how to run them,
+  how to build the report; seminar framing and pointers to the main project folder removed.
+- `CITATION.cff` added (no DOI yet).
+- Publisher abstracts removed from the Keywording Log (Sample) sheet (the full log CSV already omits them);
+  no other sheet holds abstracts.
+- Conclusion: "Data availability" paragraph with a `\todo{Zenodo DOI}` placeholder.
+- Not done: Zenodo deposit and DOI (needs the repo public; listed in AUTHOR_REVIEW.md).

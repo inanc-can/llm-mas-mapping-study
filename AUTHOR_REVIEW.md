@@ -39,4 +39,6 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
 
 ## Before the repo goes public
 - [ ] Clean up `data/iteration_log.md` (open TODOs, empty step-3/4 templates, stale counts, old seq/P numbers).
-- [ ] Decide the licence holder line in `LICENSE` files (S7) and make the GitHub repo public only after the above.
+- [ ] Check the licence files (S7): `LICENSE` (MIT, scripts) and `LICENSE-DATA.md` (CC BY 4.0), both "Copyright (c) 2026 İnanç Can".
+- [ ] **Deposit on Zenodo (S7)** once the above is done: make the repo public, link it to Zenodo, create a release,
+  then put the DOI in `report/sections/conclusion.tex` (`\todo{Zenodo DOI}`), `README.md` and `CITATION.cff`.
