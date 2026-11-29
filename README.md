@@ -17,7 +17,8 @@ requirements.txt             Python dependency (openpyxl)
 
 report/
   MAS_SMS_report.pdf         seminar version of the report (before the revisions in CHANGELOG.md)
-  main.tex, sections/*.tex   LaTeX source (Springer LNCS; needs llncs.cls and splncs04.bst)
+  main.tex, sections/*.tex   LaTeX source (Springer LNCS)
+  llncs.cls, splncs04.bst    Springer LNCS class v2.26 and BibTeX style (from CTAN, CC BY 4.0)
   references.bib             bibliography
   sections/included_studies.tex   Appendix A list S1-S112, generated from the workbook
 
@@ -64,8 +65,8 @@ retrieval; it returns more records than the frozen file because the citation gra
 
 ## Building the report
 
-Compile `report/main.tex` with pdfLaTeX and BibTeX (pdflatex, bibtex, pdflatex, pdflatex), with
-`llncs.cls` and `splncs04.bst` from Springer's LNCS template in `report/`.
+From `report/`: `pdflatex main && bibtex main && pdflatex main && pdflatex main`. The Springer class
+and style files are included (llncs v2.26, https://ctan.org/pkg/llncs, CC BY 4.0, Springer-Verlag).
 
 ## Licence
 

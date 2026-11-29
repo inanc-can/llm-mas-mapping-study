@@ -18,7 +18,7 @@ holds the exact diffs; this file is the human-readable summary.
 | P2 | Remove the four priority claims; cite da Silva & Avelino and "Beyond Individual Intelligence" | ☑ (review wording) |
 | P3 | Correct statements about own materials (S1–S112 list, full logs) | ☑ (iteration log needs cleanup before public release) |
 | P4 | One rule for publication years (version of record); regenerate Fig. 3 | ☑ |
-| P5 | Rebuild PDF from real source; strip TODOs and comments; add llncs.cls / splncs04.bst | ◐ comments stripped, metadata set; class files + build + author TODOs open |
+| P5 | Rebuild PDF from real source; strip TODOs and comments; add llncs.cls / splncs04.bst | ◐ comments stripped, metadata set, class files added; build + author TODOs open |
 | P6 | Front matter: tum.de address, ORCID, remove seminar framing | ◐ slots added; needs e-mail + ORCID |
 | P7 | (not specified in checklist) | — |
 
@@ -173,3 +173,9 @@ directly on P1 (RQ4-d).
   no other sheet holds abstracts.
 - Conclusion: "Data availability" paragraph with a `\todo{Zenodo DOI}` placeholder.
 - Not done: Zenodo deposit and DOI (needs the repo public; listed in AUTHOR_REVIEW.md).
+
+### 2026-11-29 — P5 class files
+
+- Added `report/llncs.cls` (v2.26, 2025-02-25) and `report/splncs04.bst` from CTAN's `llncs.zip` (CC BY 4.0, Springer-Verlag).
+  The class defines `\orcidID`, which the front matter now uses. README build instructions updated.
+- Still not compiled here (no TeX installation).
