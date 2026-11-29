@@ -16,7 +16,7 @@ holds the exact diffs; this file is the human-readable summary.
 |---|---|---|
 | P1 | Rewrite the failure-attribution (RQ4-d) finding as a lower bound / rescreen | ☐ |
 | P2 | Remove the four priority claims; cite da Silva & Avelino and "Beyond Individual Intelligence" | ☑ (review wording) |
-| P3 | Correct statements about own materials (S1–S112 list, full logs) | ◐ list done; full logs not available |
+| P3 | Correct statements about own materials (S1–S112 list, full logs) | ☑ (iteration log needs cleanup before public release) |
 | P4 | One rule for publication years (version of record); regenerate Fig. 3 | ☑ |
 | P5 | Rebuild PDF from real source; strip TODOs and comments; add llncs.cls / splncs04.bst | ☐ |
 | P6 | Front matter: tum.de address, ORCID, remove seminar framing | ☐ |
@@ -62,3 +62,18 @@ holds the exact diffs; this file is the human-readable summary.
 - The full keywording log, the merge/split/rename decisions and the iteration log are not in this folder. Introduction, Sec. 4.5 and Conclusion now describe what ships (keywording sample, classification scheme, per-paper coding). If the full logs exist in the main project folder, add them and restore the stronger wording.
 
 Not verified: the LaTeX has not been compiled (no TeX installation on this machine).
+
+### 2026-11-29 — P3: full logs added
+
+- `data/keywording_log_full.csv`: all 121 rows of the "Keywording Log" sheet from the main project workbook
+  (`~/Desktop/Research/Seminar MAS Systematic Mapping/data/Seminar MAS Papers - Draft Extraction.xlsx`),
+  abstract column removed (S7). Years and IDs are as at keywording time (seq numbers, pre-P4 years).
+- `data/iteration_log.md`: copied unchanged from `classification/keywording/iteration_log.md` in the main project.
+- Introduction, Sec. 4.5 and Conclusion restored to "complete keyword log and iteration log released";
+  the workbook's Keywording Log (Sample) note now points to the two files.
+
+**Before the repo goes public, clean up `data/iteration_log.md`:** it is a raw working log with open TODOs, an
+unfilled step-3/step-4 template, stale counts, and seq/P-numbers that differ from the final IDs. It also records
+AI assistance (AI-proposed keywords for seq 59–120, RQ3/RQ4 scheme built by reviewing an AI-derived scheme, an
+AI-subagent blind re-classification), which the Declaration of AI Use must match. Lines ~301–303 and ~382 bear
+directly on P1 (RQ4-d).
