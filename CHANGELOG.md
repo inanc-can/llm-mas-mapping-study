@@ -14,7 +14,7 @@ holds the exact diffs; this file is the human-readable summary.
 ### Must fix
 | Item | Task | Status |
 |---|---|---|
-| P1 | Rewrite the failure-attribution (RQ4-d) finding as a lower bound / rescreen | ☑ minimum fix (rescreen not done) |
+| P1 | Rewrite the failure-attribution (RQ4-d) finding as a lower bound / rescreen | ☑ minimum fix; ◐ rescreen proposed, awaiting author decisions |
 | P2 | Remove the four priority claims; cite da Silva & Avelino and "Beyond Individual Intelligence" | ☑ (review wording) |
 | P3 | Correct statements about own materials (S1–S112 list, full logs) | ☑ (iteration log needs cleanup before public release) |
 | P4 | One rule for publication years (version of record); regenerate Fig. 3 | ☑ |
@@ -90,3 +90,13 @@ directly on P1 (RQ4-d).
 - Added the RQ2-e / RQ4-d boundary rule to Sec. 4.x (classification) and to both rows of the Classification Scheme sheet;
   deleted the "Deliberately kept as a small cell" note.
 - Not done: the better fix (screen lists 1–3 against IC1–IC4 and report the new count per year).
+
+### 2026-11-29 — P1: targeted RQ4-d rescreen (proposed)
+
+- `screening/rq4d_rescreen.csv` + `screening/RQ4D_RESCREEN.md`: 28 records from checklist lists 1–3, abstracts
+  from arXiv/Crossref/web, each with an AI-proposed decision, criterion, sub-category and reason. Author columns empty.
+- Proposed: 14 include, 7 borderline, 4 exclude, 3 uncertain. RQ4-d would go from 2 to 7 (2025: 1, 2026: 6),
+  up to 12–13 if the borderline/uncertain rows are included.
+- Paper text and workbook counts NOT changed: waiting for author decisions and a choice on how to report
+  (separate targeted rescreen recommended, to avoid biasing the 112-paper map toward RQ4).
+- Found DOI mix-ups in Excluded Studies Tier-1 rows (S1).
