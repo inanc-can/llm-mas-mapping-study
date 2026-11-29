@@ -95,7 +95,7 @@ def main(dry_run):
             else:
                 ws.cell(r, cols["Criterion Label"]).value = LABELS[new]
         doi = ws.cell(r, cols["DOI"]).value
-        if doi and doi_count[doi] > 1:
+        if doi and (doi_count[doi] > 1 or any(title.startswith(k) for k in KNOWN_DOIS)):
             fixed = tier1.get(title.strip()) or next(
                 (v for k, v in KNOWN_DOIS.items() if title.startswith(k)), None)
             if fixed and fixed != doi:
