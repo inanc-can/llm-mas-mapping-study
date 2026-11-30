@@ -54,7 +54,7 @@ def main():
     studies.sort(key=lambda r: r[cols["ID"]])
 
     lines = [
-        "\\begingroup\\small",
+        "\\begingroup\\small\\sloppy",
         "\\begin{description}\\setlength{\\itemsep}{1pt}",
     ]
     for n, r in enumerate(studies, start=1):

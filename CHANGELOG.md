@@ -18,7 +18,7 @@ holds the exact diffs; this file is the human-readable summary.
 | P2 | Remove the four priority claims; cite da Silva & Avelino and "Beyond Individual Intelligence" | ☑ (review wording) |
 | P3 | Correct statements about own materials (S1–S112 list, full logs) | ☑ (iteration log needs cleanup before public release) |
 | P4 | One rule for publication years (version of record); regenerate Fig. 3 | ☑ |
-| P5 | Rebuild PDF from real source; strip TODOs and comments; add llncs.cls / splncs04.bst | ◐ comments stripped, metadata set, class files added; build + author TODOs open |
+| P5 | Rebuild PDF from real source; strip TODOs and comments; add llncs.cls / splncs04.bst | ◐ builds cleanly (36 pp.); author TODOs open |
 | P6 | Front matter: tum.de address, ORCID, remove seminar framing | ◐ slots added; needs e-mail + ORCID |
 | P7 | (not specified in checklist) | — |
 
@@ -179,3 +179,11 @@ directly on P1 (RQ4-d).
 - Added `report/llncs.cls` (v2.26, 2025-02-25) and `report/splncs04.bst` from CTAN's `llncs.zip` (CC BY 4.0, Springer-Verlag).
   The class defines `\orcidID`, which the front matter now uses. README build instructions updated.
 - Still not compiled here (no TeX installation).
+
+### 2026-11-30 — first clean build
+
+- Built locally with TeX Live 2026 (BasicTeX): 36 pages, no errors, no undefined citations or references.
+- Fixed: BibTeX volume/number clash in `keydecision2026`; duplicate PDF link targets between Sections 1–2 and
+  Appendices A–B (`\theHsection` in the appendix); long DOIs in Appendix A (`\sloppy`). Overfull lines 21 -> 7 (minor).
+- Remaining red markers are the author TODOs (ORCID, e-mail, rescreen X/Y/Z, AI declaration, Zenodo DOI).
+- `report/main.pdf` is git-ignored until the TODOs are resolved.
