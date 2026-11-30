@@ -37,11 +37,9 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
 - [ ] **"Widely used" frameworks (S5).** The Introduction no longer claims "active industrial use" (no source);
   it now says the frameworks are widely used, citing the papers/repos. Add an adoption source if you want the stronger claim.
 
-- [ ] **Smaller points from the read-through (your call):** (b) Sec. 4.5 says full text was needed for 10 papers (~9%), the iteration log says ~11; (c) Sec. 4.2 says
-  all searches were limited to 2023 onward, but the raw results hold 3 pre-2023 and 4 "2027" records.
-
 ## Before the repo goes public
-- [ ] Clean up `data/iteration_log.md` (open TODOs, empty step-3/4 templates, stale counts, old seq/P numbers).
+- [ ] Clean up `data/iteration_log.md` (open TODOs, empty step-3/4 templates, stale counts, old seq/P numbers; its
+  "~11 papers needed full text" includes seq 33, which the per-paper log codes as abstract-only, so the paper's 10 stands).
 - [ ] Check the licence files (S7): `LICENSE` (MIT, scripts) and `LICENSE-DATA.md` (CC BY 4.0), both "Copyright (c) 2026 İnanç Can".
 - [ ] **Deposit on Zenodo (S7)** once the above is done: make the repo public, link it to Zenodo, create a release,
   then put the DOI in `report/sections/conclusion.tex` (`\todo{Zenodo DOI}`), `README.md` and `CITATION.cff`.

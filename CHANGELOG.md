@@ -208,3 +208,12 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 - RQ4 lag discussion reordered: hypothesis -> "Two observations support this reading. First … Second …" ->
   the alternative reading and the limited-timeframe caveat. "This small increase" changed to "the growth seen here"
   (the paragraph before calls it rapid); "Data over a longer period…" moved to the caveat. Rebuilt, 36 pages, no errors.
+
+### 2026-11-30 — last two read-through points
+
+- Full-text count: the per-paper keywording log marks exactly 10 of 112 papers `+full_text`, so Sec. 4.5's
+  "10 papers (approximately 9%)" is correct and unchanged. The iteration log's "~11" also lists seq 33, which the
+  per-paper log codes as abstract-only; noted for the iteration-log cleanup.
+- Sec. 4.2 date range: no longer says all searches were limited to 2023 onward. Only the Scopus string has a year
+  filter (2023–2027); IEEE and ACM had none and IC4 was applied in screening. 3 IEEE records dated before 2023 and
+  4 Scopus records dated 2027 are in the raw results; none is in the final corpus (checked by title).
