@@ -37,9 +37,7 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
 - [ ] **"Widely used" frameworks (S5).** The Introduction no longer claims "active industrial use" (no source);
   it now says the frameworks are widely used, citing the papers/repos. Add an adoption source if you want the stronger claim.
 
-- [ ] **Smaller points from the read-through (your call):** (a) Discussion order: "Another way to read this
-  situation…" comes before the "First, … Second, …" arguments for the lag reading, which makes the paragraph hard
-  to follow; (b) Sec. 4.5 says full text was needed for 10 papers (~9%), the iteration log says ~11; (c) Sec. 4.2 says
+- [ ] **Smaller points from the read-through (your call):** (b) Sec. 4.5 says full text was needed for 10 papers (~9%), the iteration log says ~11; (c) Sec. 4.2 says
   all searches were limited to 2023 onward, but the raw results hold 3 pre-2023 and 4 "2027" records.
 
 ## Before the repo goes public

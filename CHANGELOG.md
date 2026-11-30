@@ -202,3 +202,9 @@ Fixed:
 - References: Wieringa et al. is a Requirements Engineering 11(1) article, not a tech report; restored capitals in
   "Evaluation-Aligned … Multi-LLM" and "On Automated Failure Attribution".
 Rebuilt: 36 pages, no errors, no undefined citations or references.
+
+### 2026-11-30 — Discussion order
+
+- RQ4 lag discussion reordered: hypothesis -> "Two observations support this reading. First … Second …" ->
+  the alternative reading and the limited-timeframe caveat. "This small increase" changed to "the growth seen here"
+  (the paragraph before calls it rapid); "Data over a longer period…" moved to the caveat. Rebuilt, 36 pages, no errors.
