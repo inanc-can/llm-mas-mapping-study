@@ -187,3 +187,18 @@ directly on P1 (RQ4-d).
   Appendices A–B (`\theHsection` in the appendix); long DOIs in Appendix A (`\sloppy`). Overfull lines 21 -> 7 (minor).
 - Remaining red markers are the author TODOs (ORCID, e-mail, rescreen X/Y/Z, AI declaration, Zenodo DOI).
 - `report/main.pdf` is git-ignored until the TODOs are resolved.
+
+### 2026-11-30 — full read-through of the compiled PDF
+
+Fixed:
+- Discussion: RQ4 growth said "9 in 2025 and 10 in 2026"; after the P4 recoding RQ4 is 0/9/12 (the 10 was RQ4 without RQ4-d).
+- Sec. 4.3 and 4.6: the 8 keywording-pass exclusions were described as all failing IC2; one was a duplicate journal
+  version (EC7). Now "seven that did not meet IC2 and one duplicate journal version (EC7)", matching the iteration log.
+- Discussion: Cemri et al. was called a "benchmark paper"; it is a failure-analysis study. Reworded.
+- Sec. 4.6: the sentence "The RQ facets themselves, by contrast, were fixed a priori" had been left dangling after the
+  rescreen paragraph; moved next to the facet-share sentence it contrasts with.
+- Sec. 4.1: "(see Section 5.1.3)" pointed to Petersen et al.'s section but read as this paper's; now "§5.1.3 of [22]".
+- Sec. 5.1 year sentence reordered; Fig. 2 "gap-check" -> "gap check" to match the text.
+- References: Wieringa et al. is a Requirements Engineering 11(1) article, not a tech report; restored capitals in
+  "Evaluation-Aligned … Multi-LLM" and "On Automated Failure Attribution".
+Rebuilt: 36 pages, no errors, no undefined citations or references.
