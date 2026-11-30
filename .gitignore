@@ -24,3 +24,4 @@ __pycache__/
 
 # Draft build output (commit the final PDF deliberately)
 report/main.pdf
+report/changes.pdf

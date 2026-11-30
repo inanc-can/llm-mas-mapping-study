@@ -47,6 +47,7 @@ scripts/
   recode_exclusions.py          assigns each exclusion the criterion its written reason states
   generate_included_list.py     writes Appendix A (S1-S112) from the workbook
   summarize_rescreen.py         counts the targeted RQ4-d rescreen from the author decisions
+  make_changes_pdf.sh           builds report/changes.pdf with changes since a commit marked (latexdiff)
   strip_latex_comments.py       removes working-note comments from the LaTeX source
   _paths.py                     shared paths
 ```
