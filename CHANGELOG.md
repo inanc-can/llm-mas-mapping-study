@@ -19,7 +19,7 @@ holds the exact diffs; this file is the human-readable summary.
 | P3 | Correct statements about own materials (S1–S112 list, full logs) | ☑ (iteration log needs cleanup before public release) |
 | P4 | One rule for publication years (version of record); regenerate Fig. 3 | ☑ |
 | P5 | Rebuild PDF from real source; strip TODOs and comments; add llncs.cls / splncs04.bst | ◐ builds cleanly (36 pp.); author TODOs open |
-| P6 | Front matter: tum.de address, ORCID, remove seminar framing | ◐ slots added; needs e-mail + ORCID |
+| P6 | Front matter: tum.de address, ORCID, remove seminar framing | ☑ |
 | P7 | (not specified in checklist) | — |
 
 ### Should fix
@@ -226,3 +226,8 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 - Text now says this explicitly (Sec. 4.3 funnel, Sec. 4.5 log description, Sec. 4.6 descriptive validity), and the
   breakdown matches the recoded Excluded Studies sheet: IC2 4, IC1 1, EC1 2, EC7 1 (was "seven that did not meet IC2").
 - Screening Funnel sheet: note on the −8 row updated to the same breakdown. Rebuilt: 36 pages, no errors.
+
+### 2026-12-02 — P6 done
+
+- Front matter: `\orcidID{0009-0002-8476-4384}` and `\email{inanc.can@tum.de}` (was the mytum.de address in the seminar PDF).
+  Same ORCID and e-mail added to `CITATION.cff`.

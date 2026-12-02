@@ -5,6 +5,8 @@ authors:
   - family-names: "Can"
     given-names: "İnanç"
     affiliation: "Technical University of Munich"
+    orcid: "https://orcid.org/0009-0002-8476-4384"
+    email: "inanc.can@tum.de"
 version: "1.0.0"
 date-released: "2026-12-03"
 license:

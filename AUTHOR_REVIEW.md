@@ -9,7 +9,6 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
   `python3 scripts/summarize_rescreen.py` and put X, Y, Z into the `\todo{}` markers in Sec. 4 validity,
   Sec. 5 (RQ4) and the Discussion. Recode the five Tier-1 rows excluded as "doesn't cleanly fit RQ4 … as scoped".
 - [ ] **Abstract / Conclusion:** decide whether they mention the rescreen result.
-- [ ] **TUM e-mail and ORCID (P6).** Send them to me, or put them in `report/main.tex` (`\email{}` and `\orcidID{}`).
 - [ ] **Real LaTeX source (P5).** The source in this repo is not exactly what built the submitted PDF
   (the abstract, keywords, AI declaration and one validity sentence differed; `CAN_Submission/…_Latex` on the
   Desktop is empty). If the original is in Overleaf, download it so we can check nothing else differs.
