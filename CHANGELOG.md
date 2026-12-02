@@ -217,3 +217,12 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 - Sec. 4.2 date range: no longer says all searches were limited to 2023 onward. Only the Scopus string has a year
   filter (2023–2027); IEEE and ACM had none and IC4 was applied in screening. 3 IEEE records dated before 2023 and
   4 Scopus records dated 2027 are in the raw results; none is in the final corpus (checked by title).
+
+### 2026-12-02 — keywording-pass exclusions: 8 vs 9
+
+- The keywording log has 121 rows and the corpus 112: 9 papers left at the keywording pass, while Sec. 4.3/4.6 said 8.
+  Both were true: 8 database-search studies plus TheBotCompany, a Tier-1 snowball inclusion already netted in
+  "16 snowball studies" (17 − 1). The funnel arithmetic 93 − 8 + 9 + 16 + 2 = 112 is correct.
+- Text now says this explicitly (Sec. 4.3 funnel, Sec. 4.5 log description, Sec. 4.6 descriptive validity), and the
+  breakdown matches the recoded Excluded Studies sheet: IC2 4, IC1 1, EC1 2, EC7 1 (was "seven that did not meet IC2").
+- Screening Funnel sheet: note on the −8 row updated to the same breakdown. Rebuilt: 36 pages, no errors.
