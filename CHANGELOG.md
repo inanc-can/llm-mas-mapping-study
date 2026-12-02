@@ -236,3 +236,10 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 
 - Sec. 4.2 (after the criteria table): years and venues are coded by the version of record as of 29 Nov 2026;
   studies without a peer-reviewed version by then are coded as preprints. Previously only Appendix A stated the rule.
+
+### 2026-12-02 — S1 independent check
+
+- A separate agent, blind to the script's rules and results, re-coded the 48 originally-EC7 rows from their reason
+  text alone: 47 of 48 agree with `recode_exclusions.py`. The disagreement is CompeteAI ("Title-only call; user excluded
+  on reconsideration"): coded IC2 by the script, "no criterion stated" by the check. Listed in AUTHOR_REVIEW.md.
+- All 37 DOIs in these rows resolve (Crossref / DataCite) to the row's own title, including the 4 repaired ones; 11 rows have no DOI.
