@@ -231,3 +231,8 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 
 - Front matter: `\orcidID{0009-0002-8476-4384}` and `\email{inanc.can@tum.de}` (was the mytum.de address in the seminar PDF).
   Same ORCID and e-mail added to `CITATION.cff`.
+
+### 2026-12-02 — P4: rule stated in Method
+
+- Sec. 4.2 (after the criteria table): years and venues are coded by the version of record as of 29 Nov 2026;
+  studies without a peer-reviewed version by then are coded as preprints. Previously only Appendix A stated the rule.
