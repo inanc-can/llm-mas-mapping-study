@@ -29,7 +29,7 @@ holds the exact diffs; this file is the human-readable summary.
 | S2 | Complete snowball arithmetic in Sec. 4.3 | ☑ |
 | S3 | Add four missing limitations to Sec. 4.6 | ☑ (review wording) |
 | S4 | Move corpus history out of abstract, results, conclusion | ☑ |
-| S5 | Clean the references | ☑ (Tran et al. re-check is yours) |
+| S5 | Clean the references | ☑ |
 | S6 | Fix the small errors | ☑ |
 | S7 | Build the replication package (licence, README, DOI) | ◐ licences, README, CITATION done; Zenodo DOI is yours |
 
@@ -266,3 +266,12 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
   Author decision: EC1, computational social-science simulation, consistent with Unicoon. Year/venue corrected to the
   version of record (ICML 2024, PMLR 235). Totals: EC1 61 -> 62, IC2 not met 19 -> 18 (General Info updated).
   Every full-text exclusion now has a reason that names a criterion (5 rows remain PENDING the rescreen).
+
+### 2026-12-10 — S5: Tran et al. claims checked
+
+- Read Tran et al. (arXiv 2501.06322v1, the only version). Their "Unified Governance" paragraph (Sec. 6.1) calls failure
+  detection/recovery mechanisms vital and cites nothing; elsewhere failures appear only as a design consideration
+  (citing MetaGPT for failure modes) and in system descriptions (Magentic-One re-planning, via a blog link).
+- Discussion now scopes the claim to that paragraph. Removed the sentence that their ethics points "lack citations":
+  false, their Sec. 6.3 cites Zhang et al. 2024c, Zhou et al. 2024b and others.
+- Related Work: straight quotes around their section titles replaced with LaTeX quotes. Rebuilt with no errors.

@@ -44,7 +44,7 @@ you need to make it. File references are `path:line` from the repository root.
   https://pypistats.org/packages/metagpt
 - **Options:** keep "widely used" (fine as is), or add "(e.g., N GitHub stars as of <date>)" with a footnote.
 
-## 4. Tran et al. "cite no studies" (S5)
+## 4. Tran et al. "cite no studies" (S5): DONE 2026-12-10
 
 - **Paper:** Tran et al., *Multi-Agent Collaboration Mechanisms: A Survey of LLMs*, arXiv 2501.06322.
 - **Link:** https://arxiv.org/abs/2501.06322 (read the section "Unified Governance").
