@@ -2,7 +2,10 @@
 
 **Status: PROPOSED, waiting for author decisions.** The decisions in `rq4d_rescreen.csv` were drafted
 by an AI assistant (Claude) from abstracts on 2026-11-29. Fill in `author_decision`,
-`author_subcategory` and `author_reason` for every row; only author decisions count. Record this
+`author_subcategory` and `author_reason` for every row; only author decisions count.
+
+**Update 2026-12-10:** full texts were read where reachable and the proposals revised; see
+`RQ4D_FULLTEXT_NOTES.md` (GraphTracer R27 is withdrawn by its authors; R03, R07, R13, R17, R23 need TUM access). Record this
 step in the Declaration of AI Use.
 
 ## What was screened (28 records)

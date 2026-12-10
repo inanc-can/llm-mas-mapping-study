@@ -5,7 +5,8 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
 
 ## Decisions and data
 - [ ] **RQ4-d rescreen (P1).** Fill `author_decision`, `author_subcategory`, `author_reason` for all 28 rows
-  in `screening/rq4d_rescreen.csv` (see `screening/RQ4D_RESCREEN.md`). Then run
+  in `screening/rq4d_rescreen.csv` (see `screening/RQ4D_RESCREEN.md` and the full-text notes in
+  `screening/RQ4D_FULLTEXT_NOTES.md`; R03, R07, R13, R17, R23 need your TUM access). Then run
   `python3 scripts/summarize_rescreen.py` and put X, Y, Z into the `\todo{}` markers in Sec. 4 validity,
   Sec. 5 (RQ4) and the Discussion. Recode the five Tier-1 rows excluded as "doesn't cleanly fit RQ4 … as scoped".
 - [ ] **Abstract / Conclusion:** decide whether they mention the rescreen result.

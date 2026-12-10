@@ -243,3 +243,12 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
   text alone: 47 of 48 agree with `recode_exclusions.py`. The disagreement is CompeteAI ("Title-only call; user excluded
   on reconsideration"): coded IC2 by the script, "no criterion stated" by the check. Listed in AUTHOR_REVIEW.md.
 - All 37 DOIs in these rows resolve (Crossref / DataCite) to the row's own title, including the 4 repaired ones; 11 rows have no DOI.
+
+### 2026-12-10 — P1: full-text pass over the 28 rescreen candidates
+
+- Full texts read where reachable (arXiv, AAMAS, conference pages, Crossref); notes per paper in
+  `screening/RQ4D_FULLTEXT_NOTES.md`, access level in a new `fulltext_access` column. Author columns untouched.
+- Proposals revised for 10 rows. GraphTracer (R27) is withdrawn by its authors (methodological error) -> proposed Exclude.
+  AgentFixer (R08) -> Include RQ4-d; RAC (R10) and DART (R28) -> Exclude EC4; XAgen (R18), Mosaic (R23),
+  Adaptive Coopetition (R20) -> Exclude EC5; AgentChaos (R06) -> Include RQ4-a.
+- Preview (proposed, not for the paper): RQ4-d 2 -> 7, all five additions dated 2026; R03 and R17 (likely RQ4-d) need TUM access.
