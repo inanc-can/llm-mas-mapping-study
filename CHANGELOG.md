@@ -259,3 +259,10 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
   describes 100 simulated debate runs per condition on court decisions, a lab/simulation study, not use in practice.
 - Table 2: 98 (88%) / 10 / 4 / 0. Results now state that no study is Evaluation Research; Discussion RQ3 share
   40/45 (88.9%); Table 1 note 88%. Rebuilt with no errors.
+
+### 2026-12-10 — S1: CompeteAI reason recorded
+
+- Excluded Studies row 115 (CompeteAI): reason was "Title-only call; user excluded on reconsideration." (no criterion).
+  Author decision: EC1, computational social-science simulation, consistent with Unicoon. Year/venue corrected to the
+  version of record (ICML 2024, PMLR 235). Totals: EC1 61 -> 62, IC2 not met 19 -> 18 (General Info updated).
+  Every full-text exclusion now has a reason that names a criterion (5 rows remain PENDING the rescreen).

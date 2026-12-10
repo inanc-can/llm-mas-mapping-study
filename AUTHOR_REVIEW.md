@@ -20,9 +20,6 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
   (the abstract, keywords, AI declaration and one validity sentence differed; `CAN_Submission/…_Latex` on the
   Desktop is empty). If the original is in Overleaf, download it so we can check nothing else differs.
 
-- [ ] **CompeteAI exclusion reason (S1).** Excluded Studies row "CompeteAI: Understanding the Competition Behaviors…"
-  has the reason "Title-only call; user excluded on reconsideration." It is coded IC2 not met, but the reason states no
-  criterion (flagged by the independent re-coding check). Write the real reason and confirm the code.
 
 ## Text to read and put in your own words
 - [ ] **Declaration of AI Use.** The submitted version (now in `report/sections/ai_declaration.tex`) says

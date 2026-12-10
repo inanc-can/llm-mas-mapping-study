@@ -5,7 +5,7 @@ you need to make it. File references are `path:line` from the repository root.
 
 ---
 
-## 1. P001 research type (S6)
+## 1. P001 research type (S6): DONE 2026-12-10 (Validation Research)
 
 - **Paper:** "Tipping the Balance": Human Intervention in Large Language Model Multi-Agent Debate,
   Triem H.; Ding Y., *Proceedings of the Association for Information Science and Technology*, 2024.
@@ -18,7 +18,7 @@ you need to make it. File references are `path:line` from the repository root.
 - **If you recode to Validation Research:** Table 2 becomes 98 / 10 / 4 / 0, and the "single paper"
   sentences in Sec. 5.1 and the Discussion go. Tell me and I make the edits.
 
-## 2. CompeteAI exclusion reason (S1)
+## 2. CompeteAI exclusion reason (S1): DONE 2026-12-10 (EC1)
 
 - **Paper:** CompeteAI: Understanding the Competition Behaviors in Large Language Model-based Agents
   (arXiv 2023; also appears to have a peer-reviewed version at ICML 2024: check).
