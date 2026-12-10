@@ -57,3 +57,8 @@ which supports the checklist's point that the out-of-protocol exclusions removed
 4. **Data errors found on the way (S1):** in the Excluded Studies sheet several Tier-1 rows carry
    another paper's DOI (e.g. "Don't Trust Your Upstream" shows 10.48550/arXiv.2601.07978, which is the
    long-term-memory paper; "When Agents Go Rogue" shows the "Lord of the Flies" DOI).
+
+## Screening rules decided by the author (2026-12-10)
+
+- **R1 Short formats.** CHI Extended Abstracts and AAAI student abstracts are not excluded for their format alone;
+  they are screened on content like full papers. (Affects R18 XAgen, R20 Adaptive Coopetition, R23 Mosaic.)
