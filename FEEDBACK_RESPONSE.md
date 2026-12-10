@@ -209,8 +209,9 @@ field.
 
 **Done.** "Smallest at every stage … 14%, 17%, 19%" and "121 papers" removed from the Abstract, Results,
 Discussion and Conclusion. Sec. 4.6 now says that between the 93-paper stage and the final corpus RQ4 grew from
-13 to 21 and RQ3 from 31 to 45 while RQ1 stayed at 23, so facet shares depend on how far the search is pushed.
-*Note:* the project's status file gives RQ3 = 31 at the 93-paper stage; your checklist says 32. To confirm.
+13 to 21 and RQ3 from 32 to 45 while RQ1 stayed at 23, so facet shares depend on how far the search is pushed.
+RQ3 = 32 is confirmed: the earliest saved workbooks give 23/25/32/13 for the 93 database-search papers (sum 93);
+the project's status file had 31, a typo (its four counts summed to 92).
 
 ## S5. Clean the references
 
@@ -267,6 +268,5 @@ Discussion and Conclusion. Sec. 4.6 now says that between the 93-paper stage and
 2. **How to report lists 2/3 and Tier 2** (P1): your view needed.
 3. **Declaration of AI Use and Sec. 4.5**: they understate the AI assistance recorded in the iteration log and
    used in this revision; to be rewritten once the AI policy (and the Tier-2 approach) is settled.
-4. **RQ3 at the 93-paper stage**: 31 or 32 (S4).
-5. **P7**: what it was meant to be.
-6. **Stage 1 date**: the 3 December target has passed.
+4. **P7**: what it was meant to be.
+5. **Stage 1 date**: the 3 December target has passed.
