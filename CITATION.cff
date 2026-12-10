@@ -7,8 +7,9 @@ authors:
     affiliation: "Technical University of Munich"
     orcid: "https://orcid.org/0009-0002-8476-4384"
     email: "inanc.can@tum.de"
-version: "1.0.0"
-date-released: "2026-12-03"
+version: "1.1.2"
+date-released: "2026-12-10"
+doi: "10.5281/zenodo.25068636"
 license:
   - MIT
   - CC-BY-4.0

@@ -39,5 +39,4 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
 ## Before the repo goes public
 - [x] Clean up `data/iteration_log.md` (done 2026-12-10; see CHANGELOG).
 - [x] Check the licence files (S7) (done 2026-12-10; LNCS template files excluded from CC BY).
-- [ ] **Deposit on Zenodo (S7)** once the above is done: make the repo public, link it to Zenodo, create a release,
-  then put the DOI in `report/sections/conclusion.tex` (`\todo{Zenodo DOI}`), `README.md` and `CITATION.cff`.
+- [x] **Deposit on Zenodo (S7)** done 2026-12-10: concept DOI 10.5281/zenodo.25068636 (v1.1.2 = 10.5281/zenodo.25068637).

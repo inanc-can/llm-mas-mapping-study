@@ -312,3 +312,4 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 - `LICENSE-DATA.md`: Springer LNCS template files (`llncs.cls`, `splncs04.bst`) excluded from CC BY 4.0.
 - Repository made public on 2026-12-10 (author decision); history scanned beforehand for private data and credentials (none found). Zenodo deposit not yet made.
 - Zenodo archiving of releases v1.1.0/v1.1.1 failed (webhook accepted, processing failed). Added .zenodo.json with a single licence (cc-by-4.0); CITATION.cff lists two licences, which Zenodo cannot map.
+- Zenodo: release v1.1.2 archived as 10.5281/zenodo.25068637; concept DOI (all versions) 10.5281/zenodo.25068636 used in the Conclusion's data-availability statement, CITATION.cff (version 1.1.2) and a README badge.
