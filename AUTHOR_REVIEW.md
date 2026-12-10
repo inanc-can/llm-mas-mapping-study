@@ -23,9 +23,6 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
 - [ ] **CompeteAI exclusion reason (S1).** Excluded Studies row "CompeteAI: Understanding the Competition Behaviors…"
   has the reason "Title-only call; user excluded on reconsideration." It is coded IC2 not met, but the reason states no
   criterion (flagged by the independent re-coding check). Write the real reason and confirm the code.
-- [ ] **P001 research type (S6).** P001 ("Tipping the Balance") is the only Evaluation Research paper but its method
-  is Simulation; Evaluation Research means a technique assessed in practical use. If you recode it to Validation
-  Research, Table 2 becomes 98 / 10 / 4 / 0 and the "single paper" sentences in Sec. 5.1 and the Discussion change.
 
 ## Text to read and put in your own words
 - [ ] **Declaration of AI Use.** The submitted version (now in `report/sections/ai_declaration.tex`) says

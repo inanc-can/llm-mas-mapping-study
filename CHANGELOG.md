@@ -30,7 +30,7 @@ holds the exact diffs; this file is the human-readable summary.
 | S3 | Add four missing limitations to Sec. 4.6 | ☑ (review wording) |
 | S4 | Move corpus history out of abstract, results, conclusion | ☑ |
 | S5 | Clean the references | ☑ (Tran et al. re-check is yours) |
-| S6 | Fix the small errors | ☑ (P001 research type is yours) |
+| S6 | Fix the small errors | ☑ |
 | S7 | Build the replication package (licence, README, DOI) | ◐ licences, README, CITATION done; Zenodo DOI is yours |
 
 ## Log
@@ -252,3 +252,10 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
   AgentFixer (R08) -> Include RQ4-d; RAC (R10) and DART (R28) -> Exclude EC4; XAgen (R18), Mosaic (R23),
   Adaptive Coopetition (R20) -> Exclude EC5; AgentChaos (R06) -> Include RQ4-a.
 - Preview (proposed, not for the paper): RQ4-d 2 -> 7, all five additions dated 2026; R03 and R17 (likely RQ4-d) need TUM access.
+
+### 2026-12-10 — S6: P001 recoded
+
+- P001 ("Tipping the Balance") recoded Evaluation Research -> Validation Research (author decision): its abstract
+  describes 100 simulated debate runs per condition on court decisions, a lab/simulation study, not use in practice.
+- Table 2: 98 (88%) / 10 / 4 / 0. Results now state that no study is Evaluation Research; Discussion RQ3 share
+  40/45 (88.9%); Table 1 note 88%. Rebuilt with no errors.
