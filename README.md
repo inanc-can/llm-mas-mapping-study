@@ -24,7 +24,7 @@ report/
 
 data/
   Supplementary_Materials.xlsx    search results (3,176 records), title/abstract screening, screening funnel,
-                                  included studies (112) with coding, excluded studies (140) with reasons,
+                                  included studies (112) with coding, excluded studies (139) with reasons,
                                   classification scheme (22 sub-categories), keywording-log sample,
                                   rigor self-assessment
   keywording_log_full.csv         complete per-paper keywording log (121 rows; publisher abstracts omitted)

@@ -290,3 +290,14 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 - Introduction: footnote with GitHub stars as of 10 Dec 2026 (AutoGen 61,986; CrewAI 61,701; LangGraph 46,113;
   MetaGPT 71,614, all via the GitHub API). PyPI downloads not used: uneven (MetaGPT ~2.5k/month) and inflated by
   dependencies (LangGraph).
+
+### 2026-12-10 — Data fixes (author decisions)
+
+- Mosaic was listed twice in Excluded Studies (database-search EC5 row and a Tier-1 snowball PENDING row, same DOI).
+  Snowball row removed; database row notes the duplicate; funnel note explains it. Excluded total 140 -> 139
+  (Appendix B, README, Summary, General Info); PENDING 5 -> 4. Rescreen R23 marked Duplicate; open: under rule R1
+  the database row should rest on content (IC2) rather than format (EC5).
+- Research Method: Simulation (82) and Experiment (16) merged into "Experiment/Simulation" (98). The 16 Experiment
+  codes were all in P086-P103 (last coding batch), so the split was not applied consistently. Method Sec. 4.4 explains
+  the merge; Results text and Fig. research method updated.
+- Document Type: "Conference paper" (41 rows) unified to "Conference Paper".

@@ -5,7 +5,7 @@ plus coding drafted by Claude (AI assistant) on 2026-12-10. The author has not d
 (`author_*` columns are empty). Nothing in the workbook, the CSV or the report has been changed.
 Per-row coding, workbook locations and flags: `screening/list23_corrections.csv`.
 
-**Update 2026-12-10:** since this preview, P001 was recoded to Validation Research (research types now
+**Update 2026-12-10:** Simulation and Experiment are now merged (Experiment/Simulation 98 before corrections), and Excluded Studies has 139 rows after removing the duplicate Mosaic row. Also since this preview, P001 was recoded to Validation Research (research types now
 98/10/4/0 before corrections, 104/10/4/0 with them) and CompeteAI was recoded IC2 -> EC1 (base EC1 62, IC2 18).
 
 Scope: rescreen rows R16–R28 only (list 2: abstract-stage exclusions; list 3: Tier-1 exclusions).

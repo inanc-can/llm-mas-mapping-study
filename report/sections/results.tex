@@ -13,9 +13,9 @@ Figure~\ref{fig:year-distribution}).
 
 Most of the corpus comes from conference proceedings (85 of 112, 76\%),
 with a few journal articles and preprints (see
-Figure~\ref{fig:venue-type}). Research methods are mostly Simulation,
-comprising 82 out of 112 cases (73\%) (see
-Figure~\ref{fig:research-method}).
+Figure~\ref{fig:venue-type}). Most studies evaluate their contribution by
+running it, in benchmark experiments or simulated settings (98 of 112,
+88\%; see Figure~\ref{fig:research-method}).
 
 Regarding research type, 88\% of the corpus is Validation Research
 according to Wieringa et al.'s classification~\cite{wieringa2006}, and no
@@ -115,9 +115,9 @@ Evaluation Research & 0 (0\%) \\
   width=0.85\linewidth,
   height=4.8cm,
   bar width=10pt,
-  xmin=0, xmax=90,
+  xmin=0, xmax=110,
   xlabel={Number of papers},
-  symbolic y coords={{N/A (conceptual)},{Mathematical analysis},{Academic case study},{Prototyping},{Experiment},{Simulation}},
+  symbolic y coords={{N/A (conceptual)},{Mathematical analysis},{Academic case study},{Prototyping},{Experiment/Simulation}},
   ytick=data,
   y tick label style={font=\small},
   axis lines*=left,
@@ -129,7 +129,7 @@ Evaluation Research & 0 (0\%) \\
   nodes near coords style={font=\small, text=black, xshift=2pt},
 ]
 \addplot[fill=chartblue, draw=none] coordinates {
-  (82,Simulation) (16,Experiment) (10,Prototyping)
+  (98,{Experiment/Simulation}) (10,Prototyping)
   (2,{Academic case study}) (1,{Mathematical analysis}) (1,{N/A (conceptual)})};
 \end{axis}
 \end{tikzpicture}
