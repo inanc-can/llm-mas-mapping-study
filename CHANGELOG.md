@@ -283,3 +283,4 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
   or journal papers", matching the two workshop papers already in the corpus (P070, P079).
 - R3: IC3 applies to the analysed system, not the analysis technique (failure-attribution papers). Clarifying sentence
   added to IC3 in Table 1.
+- R4: papers withdrawn by their authors are excluded under EC5 (R27 GraphTracer).

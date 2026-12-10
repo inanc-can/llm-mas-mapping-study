@@ -68,3 +68,5 @@ which supports the checklist's point that the out-of-protocol exclusions removed
 - **R3 IC3 scope.** For studies that analyse LLM multi-agent systems (e.g. failure attribution), IC3 applies to the
   system being analysed, not to the analysis technique. Consistent with P093 Aegis. IC3 wording updated.
   (Affects R01 StepFinder, R02 VerifyMAS, R16 FAMAS.)
+- **R4 Withdrawn papers.** A paper withdrawn by its authors is excluded under EC5 (not a valid primary record), with
+  the withdrawal date and stated reason in the exclusion note. (Affects R27 GraphTracer.)
