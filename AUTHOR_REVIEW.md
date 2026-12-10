@@ -10,6 +10,12 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
   `python3 scripts/summarize_rescreen.py` and put X, Y, Z into the `\todo{}` markers in Sec. 4 validity,
   Sec. 5 (RQ4) and the Discussion. Recode the five Tier-1 rows excluded as "doesn't cleanly fit RQ4 … as scoped".
 - [ ] **Abstract / Conclusion:** decide whether they mention the rescreen result.
+- [ ] **OPEN TOPIC: how to report the rescreen lists (P1).** Lists 2 and 3 (abstract-stage and Tier-1 exclusions)
+  are corrections of in-scope screening, so their includes arguably enter the 112-paper map (like the gap check);
+  a preview is being prepared (`screening/list23_corrections.csv`, `reports/list23_impact_preview.md`).
+  List 1 (15 Tier-2 titles, picked by title keywords + by hand) is not systematic. Options: A) report it as a
+  labelled targeted check; B) also screen a random sample of ~100 of the 888 Tier-2 records (~1–1.5 days, gives a
+  per-facet estimate; recommended before EASE); C) screen all 888; D) keyword filter for all facets. Discuss with Habtom.
 - [ ] **Real LaTeX source (P5).** The source in this repo is not exactly what built the submitted PDF
   (the abstract, keywords, AI declaration and one validity sentence differed; `CAN_Submission/…_Latex` on the
   Desktop is empty). If the original is in Overleaf, download it so we can check nothing else differs.
