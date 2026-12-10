@@ -284,3 +284,9 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 - R3: IC3 applies to the analysed system, not the analysis technique (failure-attribution papers). Clarifying sentence
   added to IC3 in Table 1.
 - R4: papers withdrawn by their authors are excluded under EC5 (R27 GraphTracer).
+
+### 2026-12-10 — S5: "widely used" frameworks sourced
+
+- Introduction: footnote with GitHub stars as of 10 Dec 2026 (AutoGen 61,986; CrewAI 61,701; LangGraph 46,113;
+  MetaGPT 71,614, all via the GitHub API). PyPI downloads not used: uneven (MetaGPT ~2.5k/month) and inflated by
+  dependencies (LangGraph).

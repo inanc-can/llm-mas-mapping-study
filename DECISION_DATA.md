@@ -31,7 +31,7 @@ you need to make it. File references are `path:line` from the repository root.
   (no primary orchestration contribution). If on reading you think it should be included, say so: it would
   be a correction like the List 2/3 papers.
 
-## 3. "Widely used" frameworks (S5)
+## 3. "Widely used" frameworks (S5): DONE 2026-12-10 (stars footnote)
 
 - **Text:** `report/sections/introduction.tex:7` (AutoGen, CrewAI, LangGraph, MetaGPT "are widely used").
 - **Repositories** (stars give a citable, dated adoption figure):
