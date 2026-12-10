@@ -31,7 +31,7 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
   conducting an independent coding pass". `data/iteration_log.md` records AI-proposed keywords for seq 59–120,
   an RQ3/RQ4 scheme built by reviewing an AI-derived scheme, and an AI-subagent blind re-classification (98%
   agreement). Make the two agree.
-- [ ] **Paragraphs Claude drafted:** full list with file:line in `AI_DRAFTED_PASSAGES.md`. Earlier summary: Related Work "Two recent studies are closest…";
+- [ ] **Paragraphs Claude drafted** (review wording): Related Work "Two recent studies are closest…";
   the RQ4-d lower-bound sentences (Abstract, Intro contribution 3, Results, Discussion, Conclusion);
   the RQ2-e/RQ4-d boundary rule (Sec. 4); the rescreen paragraph (Sec. 4 validity); limitations added under S3.
 
