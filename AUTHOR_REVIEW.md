@@ -1,6 +1,6 @@
 # Waiting for you
 
-Items only you can decide or supply. Tick them off here; details are in `CHANGELOG.md`.
+Items only you can decide or supply. Tick them off here; details are in `CHANGELOG.md`. Links and data for each: `DECISION_DATA.md`.
 Red `[TODO: …]` markers in the PDF show every placeholder still open in the paper.
 
 ## Decisions and data
