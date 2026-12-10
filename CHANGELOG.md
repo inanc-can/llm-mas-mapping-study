@@ -18,7 +18,7 @@ holds the exact diffs; this file is the human-readable summary.
 | P2 | Remove the four priority claims; cite da Silva & Avelino and "Beyond Individual Intelligence" | ☑ (review wording) |
 | P3 | Correct statements about own materials (S1–S112 list, full logs) | ☑ (iteration log needs cleanup before public release) |
 | P4 | One rule for publication years (version of record); regenerate Fig. 3 | ☑ |
-| P5 | Rebuild PDF from real source; strip TODOs and comments; add llncs.cls / splncs04.bst | ◐ builds cleanly (36 pp.); author TODOs open |
+| P5 | Rebuild PDF from real source; strip TODOs and comments; add llncs.cls / splncs04.bst | ◐ clean build, no warnings (36 pp.); open: rescreen/AI TODOs, Overleaf comparison |
 | P6 | Front matter: tum.de address, ORCID, remove seminar framing | ☑ |
 | P7 | (not specified in checklist) | — |
 
@@ -313,3 +313,12 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 - Repository made public on 2026-12-10 (author decision); history scanned beforehand for private data and credentials (none found). Zenodo deposit not yet made.
 - Zenodo archiving of releases v1.1.0/v1.1.1 failed (webhook accepted, processing failed). Added .zenodo.json with a single licence (cc-by-4.0); CITATION.cff lists two licences, which Zenodo cannot map.
 - Zenodo: release v1.1.2 archived as 10.5281/zenodo.25068637; concept DOI (all versions) 10.5281/zenodo.25068636 used in the Conclusion's data-availability statement, CITATION.cff (version 1.1.2) and a README badge.
+
+### 2026-12-10 — P5 tidy-up (no final version built)
+
+- Build is clean: no undefined references or citations, no "??", BibTeX without warnings, all 44 bib entries cited,
+  no comment lines in the source, no build artefacts tracked; PDF metadata (title, author, keywords) set.
+- All 7 overfull lines removed: venue and research-method figures narrowed; search-string table (Table, Sec. 4.2)
+  narrowed with header "Yield"; `microtype` added for the small text overflows. Back to 36 pages.
+- Still open by design: TODO markers for the rescreen (X/Y/Z) and the AI declaration; changes.pdf not regenerated;
+  Overleaf source comparison needs the author's download.
