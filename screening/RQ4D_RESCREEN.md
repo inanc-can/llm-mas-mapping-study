@@ -62,3 +62,6 @@ which supports the checklist's point that the out-of-protocol exclusions removed
 
 - **R1 Short formats.** CHI Extended Abstracts and AAAI student abstracts are not excluded for their format alone;
   they are screened on content like full papers. (Affects R18 XAgen, R20 Adaptive Coopetition, R23 Mosaic.)
+- **R2 Workshop papers.** Full peer-reviewed workshop papers count as primary studies (Petersen et al. 2015 count
+  peer-reviewed workshops as peer-reviewed venues; the corpus already includes P070 SALLMA and P079 TALM). IC4 wording
+  updated to say so. (Affects R08 AgentFixer.)

@@ -275,3 +275,9 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 - Discussion now scopes the claim to that paragraph. Removed the sentence that their ethics points "lack citations":
   false, their Sec. 6.3 cites Zhang et al. 2024c, Zhou et al. 2024b and others.
 - Related Work: straight quotes around their section titles replaced with LaTeX quotes. Rebuilt with no errors.
+
+### 2026-12-10 — Rescreen rules R1, R2 (author)
+
+- R1: short formats (CHI Extended Abstracts, AAAI student abstracts) screened on content, not excluded for format.
+- R2: peer-reviewed workshop papers are primary studies. IC4 now reads "conference (including peer-reviewed workshop)
+  or journal papers", matching the two workshop papers already in the corpus (P070, P079).
