@@ -310,3 +310,4 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
   IDs -> published P001-P112 or excluded) appended. No historical entry rewritten; the human second-coder check is
   recorded as not carried out.
 - `LICENSE-DATA.md`: Springer LNCS template files (`llncs.cls`, `splncs04.bst`) excluded from CC BY 4.0.
+- Repository made public on 2026-12-10 (author decision); history scanned beforehand for private data and credentials (none found). Zenodo deposit not yet made.
