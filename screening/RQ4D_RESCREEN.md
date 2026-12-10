@@ -65,3 +65,6 @@ which supports the checklist's point that the out-of-protocol exclusions removed
 - **R2 Workshop papers.** Full peer-reviewed workshop papers count as primary studies (Petersen et al. 2015 count
   peer-reviewed workshops as peer-reviewed venues; the corpus already includes P070 SALLMA and P079 TALM). IC4 wording
   updated to say so. (Affects R08 AgentFixer.)
+- **R3 IC3 scope.** For studies that analyse LLM multi-agent systems (e.g. failure attribution), IC3 applies to the
+  system being analysed, not to the analysis technique. Consistent with P093 Aegis. IC3 wording updated.
+  (Affects R01 StepFinder, R02 VerifyMAS, R16 FAMAS.)
