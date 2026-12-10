@@ -37,8 +37,7 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
 
 
 ## Before the repo goes public
-- [ ] Clean up `data/iteration_log.md` (open TODOs, empty step-3/4 templates, stale counts, old seq/P numbers; its
-  "~11 papers needed full text" includes seq 33, which the per-paper log codes as abstract-only, so the paper's 10 stands).
-- [ ] Check the licence files (S7): `LICENSE` (MIT, scripts) and `LICENSE-DATA.md` (CC BY 4.0), both "Copyright (c) 2026 İnanç Can".
+- [x] Clean up `data/iteration_log.md` (done 2026-12-10; see CHANGELOG).
+- [x] Check the licence files (S7) (done 2026-12-10; LNCS template files excluded from CC BY).
 - [ ] **Deposit on Zenodo (S7)** once the above is done: make the repo public, link it to Zenodo, create a release,
   then put the DOI in `report/sections/conclusion.tex` (`\todo{Zenodo DOI}`), `README.md` and `CITATION.cff`.

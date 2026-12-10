@@ -5,6 +5,33 @@ classification scheme. Required by Petersen (2015) SS5.2: *"record the
 information at all stages of the process ... the process is iterative and may
 require revisions."* Each entry: date, what changed, why.
 
+> **Status at release (2026-12-10).** This is the working log as kept during
+> keywording (September 2026). Entries are left as written; where an item was
+> open at the time, a dated *Resolved* note now records what happened.
+>
+> - **IDs.** `seq N` and the `P0NN` numbers in this log are the *working IDs*
+>   of the 121-paper set (`data/keywording_log_full.csv`, columns `seq` /
+>   `paper_id`). The published corpus renumbers the 112 retained papers
+>   P001-P112. The table at the end of this file maps every working ID to its
+>   published ID.
+> - **Counts.** Counts are as of the date of each entry. Final published
+>   figures: 112 papers, RQ1 23 / RQ2 23 / RQ3 45 / RQ4 21, 22 sub-categories.
+>   Later changes are in `CHANGELOG.md` (e.g. research type 98/10/4/0 after the
+>   P001 recode; 139 full-text exclusions after a duplicate row was removed).
+> - **Files named here but not in this repository** (working files of the
+>   author's private project folder): `STATUS.md`, `KEYWORDING_PROCESS.md`,
+>   `CLASSIFICATION_AUDIT_PROMPT.md`, `RQ_OVERVIEW.md`,
+>   `CLASSIFICATION_SUBCATEGORIES.md`, `APPENDIX_EXCLUDED_STUDIES.md`,
+>   `prior_scheme_for_comparison.csv`, `scratchpad/fork_scheme.md`, and the
+>   working-workbook sheets `Data Extraction`, `After Screening`, `Overview`,
+>   `KW Suggestions (AI)`, `Keywording Clusters`, `Sub-Category Map`. Their
+>   released counterparts are the sheets of `data/Supplementary_Materials.xlsx`
+>   and `data/keywording_log_full.csv`.
+> - **AI involvement** recorded in this log (AI-proposed keywords for seq
+>   59-120, the AI-derived prior scheme used for RQ3/RQ4, Audit 2's blind
+>   re-classification) is kept unchanged as the record the Declaration of AI
+>   Use must match.
+
 Decision verbs: **create** / **split** / **merge** / **rename** / **move
 paper** / **drop keyword**. This log also records **corpus** and **RQ-facet**
 changes made during the keywording pass, since re-reading abstracts and full
@@ -51,6 +78,8 @@ recorded here and propagated to `Data Extraction` (cols J/L/P/Q),
 `After Screening`: 112 Include / 140 Exclude, reconciled 1:1 with
 `Data Extraction` (112 non-excluded rows). All 9 to be added to
 `APPENDIX_EXCLUDED_STUDIES.md` [TO DO -- 131 -> 140 exclusions].
+*Resolved:* all exclusions are in the `Excluded Studies` sheet of
+`Supplementary_Materials.xlsx` (Appendix B of the report).
 
 **Note (descriptive validity):** P019's exclusion had to be re-applied on
 2026-09-08 after an earlier write was silently reverted -- `make_keywording_template.py
@@ -106,9 +135,13 @@ changes on 2026-09-09 during clustering:
 Research Type: Validation ~98 / Solution Proposal ~10 / Philosophical 4 /
 Evaluation 1 (minus P039 which was Solution Proposal -> Validation ~97 /
 Solution Proposal ~9; recompute at the propagation batch).
+*Resolved:* recomputed as Validation 97 / Solution Proposal 10 / Philosophical
+4 / Evaluation 1; after the 2026-12-10 recode of P001 to Validation Research:
+98 / 10 / 4 / 0.
 
 **Figures, STATUS.md, `Overview` sheet, `APPENDIX_EXCLUDED_STUDIES.md` are
 all still at n=121 -- regenerate / update in a batch [TO DO].**
+*Resolved:* the report figures and the released workbook are at n=112.
 
 ---
 
@@ -217,6 +250,7 @@ All flagged RQ questions resolved:
 
 **Screening + RQ coding is now frozen at 112 papers / RQ1 23 · RQ2 23 ·
 RQ3 44 · RQ4 21. Proceed to step 3 (clustering).**
+*(RQ3 44 was written before the P099 move; final RQ3 = 45, see above.)*
 
 ---
 
@@ -231,7 +265,9 @@ RQ3 44 · RQ4 21. Proceed to step 3 (clustering).**
   these rows the keyword *extraction* was AI-proposed / author-verified, not
   author-originated -- state this precisely (see
   `KEYWORDING_PROCESS.md` SS6, route 2).
-- [ ] All 112 (post-exclusion) abstracts read; 2-4 keywords each recorded.
+- [x] All 112 (post-exclusion) abstracts read; 2-4 keywords each recorded.
+  *(Checked 2026-12-10 in `keywording_log_full.csv`: every retained row has
+  keywords; the only rows without are excluded seq 19, 32, 93.)*
 - [x] `coding_source` recorded for every seq 60-120 row (`abstract`, or
   `+full_text` where the abstract was unclear).
 - **Papers coded with `coding_source = +full_text`** (abstract insufficient
@@ -246,41 +282,38 @@ RQ3 44 · RQ4 21. Proceed to step 3 (clustering).**
   topical, do not capture the human-in-the-loop contribution (revise); seq 56
   had a keyword in `sub_category_new` (move to `keyword_4`); `coding_source`
   blank for seq 1-58 (batch-fill `abstract`, mark any that needed more).
+  *Resolved (checked 2026-12-10 in `keywording_log_full.csv`):* seq 1 keywords
+  revised 2026-09-08 (see its note); seq 56 `sub_category_new` holds its
+  sub-category; `coding_source` is filled for all 121 rows; seq 32 was
+  excluded, so its placeholder keyword is not used.
 
 ## 2026-09-07 -- step 3: clustering  (author)
 
-Record per RQ as you cluster. Example entry shape:
-
-> **RQ1 -- merge.** Candidate categories "executable-MAS code generation" and
-> "graph-structure generation" merged into *Learned / generated topology* --
-> both produce the agent topology as the output artefact; the
-> code-vs-graph distinction is representational, not mechanistic.
-
-> **RQ3 -- rename.** *RL / policy-learned coordination* -> *Learned &
-> rule-guided coordination control*, so it also covers papers that explicitly
-> contrast their method with RL (symbolic guidance, policy-parameterised
-> prompts).
-
-- (add entries here)
+*Resolved:* the clustering decisions (merges, splits, renames, moves) are
+recorded in the 2026-09-09 entry below ("Deviations from the prior AI
+scheme").
 
 ## 2026-09-07 -- step 4: comparison to prior scheme
 
-- [ ] Author-derived scheme compared against `prior_scheme_for_comparison.csv`.
-- Categories that match: ...
-- Categories that differ (author version adopted, reason): ...
-- Papers assigned differently, with reason: ...
-- Final count of sub-categories: RQ1 __ / RQ2 __ / RQ3 __ / RQ4 __ = __ total.
-- [ ] Per-category counts reconcile with `Data Extraction` col M after col M
+*Resolved:* the comparison was done in Audit 1, check F (2026-09-09 entry
+below: 74% semantic agreement, with the differences listed); final count RQ1 4
+/ RQ2 5 / RQ3 7 / RQ4 6 = 22. Per-category counts reconcile with the
+`Classification Scheme` sheet of the released workbook. The original checklist
+follows for the record.
+
+- [x] Author-derived scheme compared against `prior_scheme_for_comparison.csv`.
+- [x] Per-category counts reconcile with `Data Extraction` col M after col M
   is updated to the author-derived scheme.
-- [ ] `prior_scheme_for_comparison.csv` is stale (built at n=121) -- the 8
+- [x] `prior_scheme_for_comparison.csv` is stale (built at n=121) -- the 8
   excluded papers and the 7 RQ moves are NOT reflected in it. Regenerate it
   (read-only, safe) before the step-4 comparison, OR compare against the
   pre-exclusion version and note the 8 removed rows by hand.
   Excluded col-M values that no longer count: P019 RQ1-e, Unicoon RQ1-d,
   HMFS (seq35) RQ3-*, GMAgent (seq43) RQ1-*, DynTaskMAS-journal (seq90)
   RQ1-d, seq32 RQ1-*, seq36 RQ2-*, TheBotCompany (seq97) RQ1-b.
-- [ ] Figures regenerated (`generate_map_visualizations.py`,
-  `generate_classification_schema_graphic.py`).
+- [x] Figures regenerated (`generate_map_visualizations.py`,
+  `generate_classification_schema_graphic.py`). *(The report's figures are
+  now drawn in LaTeX from the n=112 counts.)*
 
 ---
 
@@ -298,7 +331,8 @@ per-RQ clustering later:
   wrong for some?
 - **Sycophancy / debate failure modes** -- P013, P014, P023, P100, P101, P107,
   P112.
-- **RQ4-c Failure attribution & recovery** (the prior scheme's thinnest cell,
+- **RQ4-c Failure attribution & recovery** *(prior-scheme label; RQ4-d in the
+  final scheme)* (the prior scheme's thinnest cell,
   2 papers): P102 (Aegis) + P103 (MASC) both fit here -- would take it to 4,
   materially softening the "thinnest cell" map finding. Check at step 3.
 - **"Trust"** appears in ~6 distinct mechanism-roles -- do NOT collapse:
@@ -427,3 +461,134 @@ SS2.2 concern that classification is unreliable across coders.
 inter-coder reliability check (`SECONDCODER_*`, gap #4) on the sub-category
 scheme -- the one reliability action Petersen SS5.4 requires that is still
 outstanding.
+*Status 2026-12-10:* both files were superseded by the `Classification
+Scheme` sheet of the released workbook. A human second-coder check has not
+been carried out.
+
+---
+
+## ID mapping: working IDs -> published IDs (added 2026-12-10)
+
+| seq | working ID | published ID | title |
+|---|---|---|---|
+| 1 | P001 | P001 | “Tipping the Balance”: Human Intervention in Large Language Model M... |
+| 2 | P002 | P002 | (P)rior(D)yna(F)low: A Priori Dynamic Workflow Construction via Mul... |
+| 3 | P003 | P003 | A Hybrid, Multi-Layered Memory Architecture for Collaborative Reaso... |
+| 4 | P004 | P004 | A Large Language Model-Enabled Framework for Simulating Multi-Agent... |
+| 5 | P005 | P005 | A Large Language Model-Enabled Multi-Agent Collaboration Method for... |
+| 6 | P006 | P006 | A Software Synapse for a Multi-Agent System Based on Large Language... |
+| 7 | P007 | P007 | A Trustworthy Agentic Multi-LLM Network: Challenges, Solutions, and... |
+| 8 | P008 | P008 | ACT: Knowledgeable Agents to Design and Perform Complex Tasks |
+| 9 | P009 | P009 | Adaptive Goal Negotiation Network : From Role Emergence to Executio... |
+| 10 | P010 | P010 | Adaptive Graph Pruning for Multi-Agent Communication |
+| 11 | P011 | P011 | Adaptive Semantic Gates for Reliable Multi-Agent LLMs |
+| 12 | P012 | P012 | Agent-as-a-Graph: Knowledge Graph-Based Tool and Agent Retrieval fo... |
+| 13 | P013 | P013 | AgentCDM: Enhancing Multi-Agent Collaborative Decision-Making via A... |
+| 14 | P014 | P014 | An Empirical Study of Group Conformity in Multi-Agent Systems |
+| 15 | P015 | P015 | AnyMAC: Cascading Flexible Multi-Agent Collaboration via Next-Agent... |
+| 16 | P016 | P016 | APOLLO: An Open Platform for LLM-Based Multi-agent Interaction Rese... |
+| 17 | P017 | P017 | Architecting Multi-Model Agentic AI Systems: A Taxonomy and Referen... |
+| 18 | P018 | P018 | Assemble Your Crew: Automatic Multi-agent Communication Topology De... |
+| 19 | P019 | excluded | Assessing Agentic AI & AI Agents Concepts and Platforms Through the... |
+| 20 | P020 | P019 | AutoAgents: A Framework for Automatic Agent Generation |
+| 21 | P021 | P020 | Cognitive Grounding for Perspective Integration in Multi-LLM Systems |
+| 22 | P022 | P021 | ConfidenceCal: Enhancing LLMs Reliability through Confidence Calibr... |
+| 23 | P023 | P022 | CONSENSAGENT: Towards Efficient and Effective Consensus in Multi-Ag... |
+| 24 | P024 | P023 | Controlled Benchmarking of Memory Topologies in LLM-Based Multi-Age... |
+| 25 | P025 | P024 | Cooperation, Competition, and Maliciousness: LLM-Stakeholders Inter... |
+| 26 | P026 | P025 | Cooperative Scheduling and Hierarchical Memory Model for Multi-Agen... |
+| 27 | P027 | P026 | CUT THE CRAP: AN ECONOMICAL COMMUNICATION PIPELINE FOR LLM-BASED MU... |
+| 28 | P028 | P027 | DAGP: Difficulty-Aware Graph Pruning for LLM-Based Multi-Agent System |
+| 29 | P029 | P028 | Decentralized adaptive task allocation for dynamic multi-agent systems |
+| 30 | P030 | P029 | Decentralized Multi-Agent System with Trust-Aware Communication |
+| 31 | P031 | P030 | Dynamic Consensus Communication Mechanism for Large Language Model-... |
+| 32 | P032 | excluded | Dynamic, Efficient, and Generalizable Multi-Agent Communication for... |
+| 33 | P033 | P031 | DynTaskMAS: A Dynamic Task Graph-driven Framework for Asynchronous ... |
+| 34 | P034 | P032 | EMSP: Enhancing Multi-Agent Service Performance Based on Historical... |
+| 35 | P035 | excluded | Enabling Fairness Across Multi-modal and Multi-agent Applications |
+| 36 | P036 | excluded | Enabling Synergistic Knowledge Sharing and Reasoning in Large Langu... |
+| 37 | P037 | P033 | Facilitating Trustworthy Human-Agent Collaboration in LLM-based Mul... |
+| 38 | P038 | P034 | FEDOT.MAS: Generating Multi-Agent Systems for Complex Tasks with Mu... |
+| 39 | P039 | excluded | FlowForge: Guiding the Creation of Multi-Agent Workflows with Desig... |
+| 40 | P040 | P035 | G-Designer: Architecting Multi-agent Communication Topologies via G... |
+| 41 | P041 | P036 | G-Safeguard: A Topology-Guided Security Lens and Treatment on LLM-b... |
+| 42 | P042 | P037 | G2CP: A Graph-Grounded Communication Protocol for Verifiable and Ef... |
+| 43 | P043 | excluded | GMAgent: A Graph-oriented Multi-agent Collaboration Framework for T... |
+| 44 | P044 | P038 | GroupDebate: Enhancing the Efficiency of Multi-Agent Debate Using G... |
+| 45 | P045 | P039 | How to Steer Your Multi-Agent System: Human-LLM Collaborative Planning |
+| 46 | P046 | P040 | I Want to Break Free! Persuasion and Anti-Social Behavior of LLMs i... |
+| 47 | P047 | P041 | Impact of Communication Masking on Problem Solving in LLM Agent Net... |
+| 48 | P048 | P042 | Influencing LLM Multi-Agent Dialogue via Policy-Parameterized Prompts |
+| 49 | P049 | P043 | KABB: Knowledge-Aware Bayesian Bandits for Dynamic Expert Coordinat... |
+| 50 | P050 | P044 | Large Model-Driven Multi-Agent Task Orchestration and Collaboration... |
+| 51 | P051 | P045 | Learning Collaborative Reasoning Strategies Through Trust-Weighted ... |
+| 52 | P052 | P046 | LLM-Driven Social Influence for Cooperative Behavior in Multi-Agent... |
+| 53 | P053 | P047 | LLM-Guided Multi-Agent Collaboration for Complex Task Automation |
+| 54 | P054 | P048 | LLM-Powered Multi-Agent Systems: A Technical Framework for Collabor... |
+| 55 | P055 | P049 | MAMA: A Decentralized Multi-Agent Model AI Framework for Dynamic Kn... |
+| 56 | P056 | P050 | Many Minds, One Path: LLM-Augmented Consensus Decision for Distribu... |
+| 57 | P057 | P051 | MASTER: Multi-Agent Security Through Exploration of Roles and Topol... |
+| 58 | P058 | P052 | Mediators: An Interactive Human-AI Negotiation System for Collectiv... |
+| 59 | P059 | P053 | MIN-Trust: A Minimum Necessary Information Trust Orchestration Fram... |
+| 60 | P060 | P054 | MiTa: A Hierarchical Multi-Agent Collaboration Framework with Memor... |
+| 61 | P061 | P055 | Modular Task Decomposition and Dynamic Collaboration in Multi-Agent... |
+| 62 | P062 | P056 | Multi-Agent Collaboration via Cross-Team Orchestration |
+| 63 | P063 | P057 | NetSafe: Exploring the Topological Safety of Multi-agent System |
+| 64 | P064 | P058 | OFA-MAS: One-for-All Multi-Agent System Topology Design based on Mi... |
+| 65 | P065 | P059 | On the Resilience of LLM-Based Multi-Agent Collaboration with Fault... |
+| 66 | P066 | P060 | OSC: Cognitive Orchestration through Dynamic Knowledge Alignment in... |
+| 67 | P067 | P061 | Peeking Under the Hood of Multi-Agent Systems |
+| 68 | P068 | P062 | ProAgent: Building Proactive Cooperative Agents with Large Language... |
+| 69 | P069 | P063 | Reflective Multi-Agent Collaboration based on Large Language Models |
+| 70 | P070 | P064 | Reputation as a Solution to Cooperation Collapse in LLM-based MASs |
+| 71 | P071 | P065 | ResMAS: Resilience Optimization in LLM-based Multi-agent Systems |
+| 72 | P072 | P066 | Rethinking the Reliability of Multi-agent Systems: A Perspective fr... |
+| 73 | P073 | P067 | Revolutionizing Multi-agent Systems: The Role of Agentic RAG in Dyn... |
+| 74 | P074 | P068 | RUMAD: Reinforcement-Unifying Multi-Agent Debate |
+| 75 | P075 | P069 | SagaLLM: Context Management, Validation, and Transaction Guarantees... |
+| 76 | P076 | P070 | SALLMA: A Software Architecture for LLM-Based Multi-Agent Systems |
+| 77 | P077 | P071 | Selective Memory Sharing in Multi-Agent LLM Teams via AgentGym-RL |
+| 78 | P078 | P072 | SentinelNet: Safeguarding Multi-Agent Collaboration Through Credit-... |
+| 79 | P079 | P073 | SMoA: Improving Multi-agent Large Language Models with Sparse Mixtu... |
+| 80 | P080 | P074 | Strategic Communication and Language Bias in Multi-agent LLM Coordi... |
+| 81 | P081 | P075 | Strategic Learning Under Linguistic and Contextual Constraints: A T... |
+| 82 | P082 | P076 | Symbolic Guidance for LLM Agents in Distributed Multiagent Coordina... |
+| 83 | P083 | P077 | Synergetic Adaptive Orchestration and Governance: A Unified Framewo... |
+| 84 | P084 | P078 | Talk Structurally, Act Hierarchically: A Collaborative Refinement F... |
+| 85 | P085 | P079 | TALM: Dynamic Tree-Structured Multi-Agent Framework with Long-Term ... |
+| 86 | P086 | P080 | The Hidden Strength of Disagreement: Unraveling the Consensus-Diver... |
+| 87 | P087 | P081 | The Moderator Mechanism: A Novel Design in Distributed Multi-Agent ... |
+| 88 | P088 | P082 | The Power of Stories: Narrative Priming in Networked Multi-Agent LL... |
+| 89 | P089 | P083 | The Role of Social Learning and Collective Norm Formation in Foster... |
+| 90 | P090 | excluded | Toward Scalable LLM-Based Multi-Agent Collaboration: A Dynamic Task... |
+| 91 | P091 | P084 | Towards Engineering LLM-Enhanced Multi-agent Systems: A Critical Ex... |
+| 92 | P092 | P085 | Towards higher quality and fewer hallucinations: A multi-agent coll... |
+| 93 | P093 | excluded | Unicoon: Hypergraph-based Multi-Agent Simulation of Information Coc... |
+| 94 | P094 | P086 | NeuralFSM: Adaptive Multi-Agent Coordination via Learning Finite-St... |
+| 95 | P095 | P087 | Small Model as Master Orchestrator: Learning Unified Agent-Tool Orc... |
+| 96 | P096 | P088 | Evolutionary Generation of Multi-Agent Systems |
+| 97 | P097 | excluded | TheBotCompany: Self-Organizing Multi-agent Systems for Continuous S... |
+| 98 | P098 | P089 | Experience as a Compass: Multi-agent RAG with Evolving Orchestratio... |
+| 99 | P099 | P090 | Collaborative QA using Interacting LLMs. Impact of Network Structur... |
+| 100 | P100 | P091 | When Identity Skews Debate: Anonymization for Bias-Reduced Multi-Ag... |
+| 101 | P101 | P092 | Peacemaker or Troublemaker: How Sycophancy Shapes Multi-Agent Debate |
+| 102 | P102 | P093 | Aegis: Automated Error Generation and Attribution for Multi-Agent S... |
+| 103 | P103 | P094 | Metacognitive Self-Correction for Multi-Agent System via Prototype-... |
+| 104 | P104 | P095 | Maestro: Learning to Collaborate via Conditional Listwise Policy Op... |
+| 105 | P105 | P096 | MA-RAG: Multi-Agent Retrieval-Augmented Generation via Collaborativ... |
+| 106 | P106 | P097 | Orchestrator: Active Inference for Multi-Agent Systems in Long-Hori... |
+| 107 | P107 | P098 | Unlocking the Power of Multi-Agent LLM for Reasoning: From Lazy Age... |
+| 108 | P108 | P099 | You Only Align Once: Propagating Cooperative Behaviors in Multi-Age... |
+| 109 | P109 | P100 | Adaptive Collaboration with Humans: Metacognitive Policy Optimizati... |
+| 110 | P110 | P101 | Who Gets the Reward&Who Gets the Blame? Evaluation-Aligned Training... |
+| 111 | P111 | P102 | Strategic Tradeoffs Between Humans and AI in Multi-Agent Bargaining |
+| 112 | P112 | P103 | The Cost of Consensus: Isolated Self-Correction Prevails Over Ungui... |
+| 113 | P113 | P104 | AgentDropout: Dynamic Agent Elimination for Token-Efficient and Hig... |
+| 114 | P114 | P105 | An Accountability-Based Architectural Tactic for Agent Cooperation ... |
+| 115 | P115 | P106 | Beyond Single-Framework Architectures: A Systematic Evaluation and ... |
+| 116 | P116 | P107 | Can an Individual Manipulate the Collective Decisions of Multi-Agents? |
+| 117 | P117 | P108 | Designing Generative Multi-Agent Systems for Resilience |
+| 118 | P118 | P109 | LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for ... |
+| 119 | P119 | P110 | Symmetry-based authority allocation for enhanced multi-agent decisi... |
+| 120 | P120 | P111 | The Trust Paradox in LLM-Based Multi-Agent Systems: When Collaborat... |
+| 121 | P121 | P112 | Topology Linearization for Multi-Agent Systems Security: Mitigating... |

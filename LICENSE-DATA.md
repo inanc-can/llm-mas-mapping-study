@@ -11,5 +11,9 @@ licence, and indicate if changes were made.
 
 Scripts in `scripts/` are licensed separately under the MIT licence (`LICENSE`).
 
+The LaTeX template files `report/llncs.cls` and `report/splncs04.bst` are third-party files from
+Springer's LNCS author kit and remain under their own terms (`splncs04.bst`: LaTeX Project Public
+License); they are not covered by CC BY 4.0.
+
 Bibliographic metadata of third-party publications (titles, author names, venues, DOIs) is included for
 identification only; the publications themselves remain under their publishers' terms.

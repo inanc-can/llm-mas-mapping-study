@@ -301,3 +301,12 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
   codes were all in P086-P103 (last coding batch), so the split was not applied consistently. Method Sec. 4.4 explains
   the merge; Results text and Fig. research method updated.
 - Document Type: "Conference paper" (41 rows) unified to "Conference Paper".
+
+### 2026-12-10 — S7: release preparation
+
+- `data/iteration_log.md`: status-at-release note (working vs published IDs, counts as of each entry, files not in
+  this repo, AI records kept unchanged); every open TODO/checkbox given a dated resolution checked against the data;
+  empty step-3/step-4 templates replaced by pointers to where the work is recorded; ID mapping table (121 working
+  IDs -> published P001-P112 or excluded) appended. No historical entry rewritten; the human second-coder check is
+  recorded as not carried out.
+- `LICENSE-DATA.md`: Springer LNCS template files (`llncs.cls`, `splncs04.bst`) excluded from CC BY 4.0.
