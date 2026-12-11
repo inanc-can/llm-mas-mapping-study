@@ -170,3 +170,10 @@ earlier, more lenient pass. Judge it again, more critically. These rules overrid
  S-e Use Maybe only when the abstract genuinely cannot settle S-a to S-d (e.g. no abstract).
      When the contribution is clear but weak or generic, decide Include or Exclude.
 ```
+
+## v3 result (11 Dec 2026)
+
+v3 re-screened the 294 v2 Include/Maybe records (`ai_labels_v3_stage2.csv`): Include 166, Maybe 16, Exclude 112.
+On the calibration sample v3 kept 4 of the author's 5 Include/Maybe records (it excluded T587 MAD-Fact as
+evaluation-focused), so recall is 4/5 = 80%, below the 95% threshold. It still flags 14 of the 21 records the
+author excluded and v2 flagged. v3 is therefore **not** adopted as a filter; v2 remains the screening basis.
