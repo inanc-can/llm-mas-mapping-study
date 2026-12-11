@@ -118,3 +118,8 @@ Additional rules (v2). Apply them before falling back to Maybe:
      study human society, markets or social phenomena are EC1.
  R-e If still uncertain after R-a to R-d, answer Maybe.
 ```
+
+- **11 Dec 2026 (v2).** Amended prompt v2 applied to all 815 records by the same model, same 8 batches.
+  Result: Include 181, Maybe 113, Exclude 521. Files: `ai_labels.csv` (non-sample, with
+  abstracts), `ai_labels_calibration_SEALED.csv` (sealed), `ai_review_include_maybe.xlsx` (268 non-sample
+  Include/Maybe records for the author). v1 files kept with the suffix `_v1`.
