@@ -137,3 +137,36 @@ Only then were the sealed AI labels opened.
 
 Recall is 100% for both versions, which meets the ≥95% rule, but it rests on only 5 positives (exact 95% CI
 lower bound about 48%). v2 is used for the review set.
+
+## Amendment v3: stage-2 critical pass (11 Dec 2026)
+
+**Why.** After the calibration the author judged the v2 pass rate (294 of 815 Include/Maybe) too high
+compared with the author's own screening, and asked for a more critical pass focused on whether a paper
+proposes a novel, domain-general contribution to multi-agent systems.
+
+**Change.** Rules S-a to S-e (below) are added to v2; they override R-d and R-e. v3 is applied only to the
+294 records v2 labelled Include or Maybe (v2 Excludes stay excluded). Records are re-screened from title and
+abstract, in 3 batches. SHA-256 prefix of the v3 prompt: `bf5544f8620c266a`.
+
+**Caveat.** v3 was written after the author had seen the calibration results, so the calibration sample is no
+longer an independent test of v3. Its recall on the calibration sample is reported, but a fresh blind
+sample is needed to validate v3.
+
+```
+Stage-2 critical pass (v3). Every record below was already labelled Include or Maybe by an
+earlier, more lenient pass. Judge it again, more critically. These rules override R-d and R-e:
+ S-a Include only if the abstract claims a NOVEL contribution to LLM multi-agent systems:
+     a new mechanism, architecture, framework, algorithm, protocol, attack or defence, or a new
+     evaluation framework/benchmark built for multi-agent coordination.
+ S-b The contribution must be domain-general. Exclude (EC1) if it is designed for, or only
+     framed around, one vertical (medicine, finance, law, education, science, software
+     engineering tasks, a specific game or app, robotics, manufacturing, ...), unless the
+     abstract explicitly claims a general multi-agent mechanism evaluated beyond that domain.
+ S-c Exclude (IC2) studies that only observe or measure behaviour of existing agents
+     (conformity, cooperation, negotiation dynamics, scaling effects) without proposing a new
+     artefact; reproductions; position papers; surveys; tutorials.
+ S-d Exclude (IC1) if the "agents" are really models in an ensemble, router or pipeline,
+     or a single agent.
+ S-e Use Maybe only when the abstract genuinely cannot settle S-a to S-d (e.g. no abstract).
+     When the contribution is clear but weak or generic, decide Include or Exclude.
+```
