@@ -78,3 +78,36 @@ for n, r in enumerate([r for r in todo if r["t2_id"] not in res], 1):
     time.sleep(0.15)
 save()
 print(f"{len(todo)} to screen; abstracts found: {len(res)}; missing: {len(todo) - len(res)}")
+
+# 4. arXiv API for rows still missing: arXiv DOIs by id list, other rows by exact-title search
+import xml.etree.ElementTree as ET
+NS = {"a": "http://www.w3.org/2005/Atom"}
+def arxiv(url):
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                return ET.fromstring(r.read())
+        except Exception:
+            time.sleep(10 * (attempt + 1))
+    return None
+miss = [r for r in todo if r["t2_id"] not in res]
+ids = {r["doi"].split("arxiv.")[-1]: r for r in miss if r["doi"].startswith("10.48550/arxiv.")}
+keys = list(ids)
+for i in range(0, len(keys), 50):
+    root = arxiv("http://export.arxiv.org/api/query?max_results=50&id_list=" + ",".join(keys[i:i + 50]))
+    for e in (root.findall("a:entry", NS) if root is not None else []):
+        aid = e.find("a:id", NS).text.rsplit("/", 1)[-1].split("v")[0]
+        s_ = e.find("a:summary", NS)
+        if aid in ids and s_ is not None and s_.text: res[ids[aid]["t2_id"]] = (s_.text, "arxiv")
+    time.sleep(4)
+save()
+for r in [r for r in todo if r["t2_id"] not in res and not r["doi"]]:
+    t = re.sub(r"[^\w\s]", " ", r["title"]).split()
+    q = urllib.parse.quote("ti:\"" + " ".join(t[:12]) + "\"")
+    root = arxiv(f"http://export.arxiv.org/api/query?max_results=3&search_query={q}")
+    for e in (root.findall("a:entry", NS) if root is not None else []):
+        if norm(e.find("a:title", NS).text)[:50] == norm(r["title"])[:50]:
+            res[r["t2_id"]] = (e.find("a:summary", NS).text, "arxiv-title"); break
+    time.sleep(3.5)
+save()
+print(f"after arXiv: abstracts found: {len(res)}; missing: {len(todo) - len(res)}")

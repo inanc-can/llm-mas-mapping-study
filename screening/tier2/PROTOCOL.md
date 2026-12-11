@@ -3,6 +3,9 @@
 **Status:** approved and frozen by the author on 11 December 2026, before any AI label was produced. The AI run
 uses the prompt below unchanged (SHA-256 prefix of the prompt text: `07f0f980df4a0308`); any later change is logged here with a date.
 
+- 11 Dec 2026: an arXiv lookup stage was added to `fetch_tier2_abstracts.py` before the AI run (abstracts 621 -> 782
+  of 815); the calibration sample keeps the same 80 records with the fuller abstracts. Prompt unchanged.
+
 ## Why
 
 Forward snowballing produced 948 candidates. Tier 1 (60 papers cited by two or more seeds) was screened by hand.
@@ -14,14 +17,14 @@ procedure screens Tier 2 systematically, with an AI pre-screen as a **filter** a
 `tier2_candidates.csv`: all 888 Tier-2 records. 73 are flagged in `prior_status` and are not screened again:
 65 were already screened in the database search, 5 were already excluded at full text, 3 are already included.
 **815 records are screened.** Abstracts come from `scripts/fetch_tier2_abstracts.py` (OpenAlex, then Semantic
-Scholar). Result: 621 of 815 have an abstract (Semantic Scholar 361, OpenAlex by DOI 170, OpenAlex by title 90);
-194 have none. Records without an abstract are screened on title and venue and cannot be labelled Exclude by the AI
+Scholar). Result: 782 of 815 have an abstract (Semantic Scholar 431, OpenAlex 290, arXiv 61);
+33 have none (20 without a DOI, 13 paywalled). Records without an abstract are screened on title and venue and cannot be labelled Exclude by the AI
 unless the title alone settles it (e.g. clearly single-agent, clearly robotics).
 
 ## Steps
 
 1. **Calibration (author, blind).** The author screens the 80 records in `calibration_sample.xlsx` (also as `.csv`;
-   random sample of the 815, seed 20261211; 61 with an abstract) using the same criteria, before seeing any AI label.
+   random sample of the 815, seed 20261211; 78 with an abstract) using the same criteria, before seeing any AI label.
 2. **AI pre-screen.** The AI labels all 815 records with the prompt below. Labels for the calibration sample are
    kept in a separate file and not opened until step 1 is complete.
 3. **Agreement check.** Compare step 1 with step 2 on the 80 records. The key figure is **recall**: of the records
