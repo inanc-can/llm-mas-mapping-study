@@ -1,7 +1,7 @@
 # Tier-2 AI-assisted pre-screening: protocol
 
-**Status:** draft for the author's approval (branch `tier2-ai-screening`). Once approved, this file is frozen:
-the AI run uses the prompt below unchanged, and any later change is logged with a date.
+**Status:** approved and frozen by the author on 11 December 2026, before any AI label was produced. The AI run
+uses the prompt below unchanged (SHA-256 prefix of the prompt text: `07f0f980df4a0308`); any later change is logged here with a date.
 
 ## Why
 
@@ -45,7 +45,7 @@ unless the title alone settles it (e.g. clearly single-agent, clearly robotics).
 - Vision or position papers with no concrete mechanism: IC2 not met.
 - Inclusive when in doubt: an uncertain record is **Maybe**, never Exclude.
 
-## Prompt (frozen once approved)
+## Prompt (frozen 11 December 2026)
 
 ```
 You are pre-screening candidate papers for a systematic mapping study of LLM-based multi-agent
