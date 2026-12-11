@@ -83,3 +83,11 @@ rq_guess = RQ1 topologies/structure | RQ2 coordination, state, memory | RQ3 rout
            observability | - for Exclude
 reason = at most 20 words, from the title/abstract only
 ```
+
+## AI run log
+
+- **11 Dec 2026.** Frozen prompt applied to all 815 records by Claude Opus 5.5 (model ID ), as 8
+  independent instances of about 102 records each (batch number in the output), title and abstract only, no web
+  access. Result: Include 191, Maybe 208, Exclude 416. Labels for the 735 non-sample records are in
+  ; labels for the 80 calibration records are in , which the
+  author does not open until the calibration screening is complete.
