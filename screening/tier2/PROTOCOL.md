@@ -91,3 +91,30 @@ reason = at most 20 words, from the title/abstract only
   access. Result: Include 191, Maybe 208, Exclude 416. Labels for the 735 non-sample records are in
   `ai_labels.csv`; labels for the 80 calibration records are in `ai_labels_calibration_SEALED.csv`, which the
   author does not open until the calibration screening is complete.
+
+## Amendment v2 (11 December 2026)
+
+**Why.** Reviewing the v1 labels of the 735 non-calibration records, the author found systematic false
+positives: single-agent workflow optimisation and model ensembles sent to Maybe because "multi-agent unclear",
+single-domain applications, position papers and social/market simulations. The calibration screening had not
+started and the calibration labels were sealed, so the recall test is unaffected.
+
+**Change.** Rules R-a to R-e are added before the output instructions; everything else in v1 is unchanged.
+v2 is applied to all 815 records. v1 labels are kept (`ai_labels_v1.csv`, `ai_labels_v1_calibration_SEALED.csv`).
+v2 must pass the same 95% recall check on the calibration sample. SHA-256 prefix of the v2 prompt: `eed1b0f054310491`.
+
+```
+Additional rules (v2). Apply them before falling back to Maybe:
+ R-a Exclude (IC1) unless the abstract describes two or more LLM agents that interact.
+     Model ensembles, routing or voting between models, mixtures of experts, and optimising
+     a single agent's workflow or design do not count as multiple agents.
+ R-b Exclude (EC1) when the contribution is framed as solving one application domain's task
+     (e.g. a diagnosis, finance, mobile-app or industrial assistant), unless the abstract
+     claims and describes a domain-general coordination mechanism.
+ R-c Exclude position papers, research agendas, vision papers without a concrete mechanism
+     (IC2) and book chapters or textbooks (EC5).
+ R-d Behaviour studies of interacting LLM agents (conformity, cooperation, negotiation or
+     debate dynamics) are in scope (RQ3). Simulations that use LLM agents as a substrate to
+     study human society, markets or social phenomena are EC1.
+ R-e If still uncertain after R-a to R-d, answer Maybe.
+```
