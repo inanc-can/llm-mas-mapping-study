@@ -123,3 +123,17 @@ Additional rules (v2). Apply them before falling back to Maybe:
   Result: Include 181, Maybe 113, Exclude 521. Files: `ai_labels.csv` (non-sample, with
   abstracts), `ai_labels_calibration_SEALED.csv` (sealed), `ai_review_include_maybe.xlsx` (268 non-sample
   Include/Maybe records for the author). v1 files kept with the suffix `_v1`.
+
+## Calibration result (11 Dec 2026)
+
+The author screened all 80 calibration records blind (title and abstract, in the author's swipe app; export in
+`calibration_author_export.csv`, labels copied to `calibration_sample.csv`): Include 4, Maybe 1, Exclude 75.
+Only then were the sealed AI labels opened.
+
+| | AI v1 | AI v2 |
+|---|---|---|
+| Author Include/Maybe kept by AI (recall) | 5/5 | 5/5 |
+| AI Include/Maybe that the author kept (precision) | 5/40 | 5/26 |
+
+Recall is 100% for both versions, which meets the ≥95% rule, but it rests on only 5 positives (exact 95% CI
+lower bound about 48%). v2 is used for the review set.
