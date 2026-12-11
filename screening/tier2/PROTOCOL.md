@@ -1,0 +1,82 @@
+# Tier-2 AI-assisted pre-screening: protocol
+
+**Status:** draft for the author's approval (branch `tier2-ai-screening`). Once approved, this file is frozen:
+the AI run uses the prompt below unchanged, and any later change is logged with a date.
+
+## Why
+
+Forward snowballing produced 948 candidates. Tier 1 (60 papers cited by two or more seeds) was screened by hand.
+Tier 2 (888 papers cited by a single seed) was left unscreened, which the report names as a limitation. This
+procedure screens Tier 2 systematically, with an AI pre-screen as a **filter** and the author making every inclusion.
+
+## Pool
+
+`tier2_candidates.csv`: all 888 Tier-2 records. 73 are flagged in `prior_status` and are not screened again:
+65 were already screened in the database search, 5 were already excluded at full text, 3 are already included.
+**815 records are screened.** Abstracts come from `scripts/fetch_tier2_abstracts.py` (OpenAlex, then Semantic
+Scholar). Result: 621 of 815 have an abstract (Semantic Scholar 361, OpenAlex by DOI 170, OpenAlex by title 90);
+194 have none. Records without an abstract are screened on title and venue and cannot be labelled Exclude by the AI
+unless the title alone settles it (e.g. clearly single-agent, clearly robotics).
+
+## Steps
+
+1. **Calibration (author, blind).** The author screens the 80 records in `calibration_sample.xlsx` (also as `.csv`;
+   random sample of the 815, seed 20261211; 61 with an abstract) using the same criteria, before seeing any AI label.
+2. **AI pre-screen.** The AI labels all 815 records with the prompt below. Labels for the calibration sample are
+   kept in a separate file and not opened until step 1 is complete.
+3. **Agreement check.** Compare step 1 with step 2 on the 80 records. The key figure is **recall**: of the records
+   the author labels Include or Maybe, the share the AI also labels Include or Maybe. Proceed only if recall is at
+   least 95%; otherwise revise the prompt (logged) and repeat on a fresh sample.
+4. **Author screening.** The author reads every AI Include and Maybe (abstract, then full text) and decides.
+   The AI never includes a paper.
+5. **Exclusion spot-check.** The author checks a random 10% of AI Excludes; any paper the author would have kept
+   is reported, with the implied miss rate.
+6. **Reporting.** Method section: this procedure, model, recall and spot-check results. Repository: this
+   protocol, the prompt, all AI labels, the author's decisions. Declaration of AI Use: this stage.
+
+## Criteria applied (as in the report, Table 1, plus the author's recorded rules)
+
+- IC1-IC4 and EC1-EC7 as in the report.
+- R1: short formats are screened on content, not excluded for format. R2: peer-reviewed workshop papers are
+  primary studies. R3: IC3 applies to the analysed system, not the analysis technique. R4: withdrawn papers are EC5.
+- SE-origin rule (iteration log): an SE testbed is fine; a paper whose contribution is "a better way to do
+  software development with agents" is EC1.
+- Social-science or market simulations using LLM agents as a substrate (Unicoon, CompeteAI precedent): EC1.
+- Vision or position papers with no concrete mechanism: IC2 not met.
+- Inclusive when in doubt: an uncertain record is **Maybe**, never Exclude.
+
+## Prompt (frozen once approved)
+
+```
+You are pre-screening candidate papers for a systematic mapping study of LLM-based multi-agent
+orchestration. You do not decide inclusion; you flag which papers a human must read. When in doubt,
+answer Maybe. A wrong Exclude is much worse than a wrong Include.
+
+Include = plausibly meets all of:
+ IC1 coordination across multiple LLM-based agents (presented, extended or analysed);
+ IC2 primary contribution is a general-purpose orchestration mechanism: topology, coordination,
+     routing, state/memory sharing, delegation, negotiation, governance, robustness, security,
+     failure attribution or recovery, observability of multi-agent systems;
+ IC3 the LLM agents are the coordinating entities of the studied system (for analysis tools,
+     the analysed system counts);
+ IC4 English, 2023 or later, conference/workshop/journal paper or preprint.
+Exclude only if clearly one of:
+ EC1 vertical-domain application of standard multi-agent ideas (incl. "agents for software
+     development" whose contribution is SE-bound; social/market simulations using agents as a
+     substrate);
+ EC2 robotics manipulation, drone swarms, trajectory navigation, hardware;
+ EC3 classical RL/game-theoretic algorithm coordinates and the LLM is auxiliary;
+ EC4 single agent, prompting strategy or CoT pipeline without multi-agent interaction;
+ EC5 non-primary record (editorial, index, correspondence, textbook, marketing) or withdrawn;
+ EC6 survey, review or mapping study;
+ IC1/IC2 not met: not about multiple LLM agents, or a vision paper with no concrete mechanism.
+
+For each record output one CSV line:
+t2_id,label,criterion,rq_guess,reason
+label = Include | Maybe | Exclude
+criterion = the deciding IC/EC for Exclude, "IC1-IC4" for Include, the doubtful criterion for Maybe
+rq_guess = RQ1 topologies/structure | RQ2 coordination, state, memory | RQ3 routing, adaptive
+           control, negotiation, behaviour studies | RQ4 governance, robustness, security, failure,
+           observability | - for Exclude
+reason = at most 20 words, from the title/abstract only
+```
