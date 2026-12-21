@@ -17,3 +17,10 @@ The 164 non-sample records that the v3 stage-2 pass kept (148 Include, 16 Maybe;
 The AI badge shows the v3 label and reason. v3 was not adopted (calibration recall 4/5), so the
 104 records v2 flagged but v3 dropped still need a check (see PROTOCOL.md). Same format and
 workflow as review_for_app.csv.
+
+## tier2_all_815_for_app.csv
+
+All 815 Tier-2 records for full manual screening, title stage first, then abstract. No AI labels.
+The 80 calibration records come first with the author's decisions pre-filled (title "maybe",
+abstract as decided), so the app starts at record 81 and 735 remain. They must stay at the top:
+the app only skips decided records at the start of the file. An export can be reloaded to resume.
