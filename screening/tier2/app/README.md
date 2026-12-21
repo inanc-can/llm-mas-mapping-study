@@ -20,7 +20,7 @@ workflow as review_for_app.csv.
 
 ## tier2_all_815_for_app.csv
 
-All 815 Tier-2 records for full manual screening, title stage first, then abstract. No AI labels.
-The 80 calibration records come first with the author's decisions pre-filled (title "maybe",
-abstract as decided), so the app starts at record 81 and 735 remain. They must stay at the top:
-the app only skips decided records at the start of the file. An export can be reloaded to resume.
+All 815 Tier-2 records for full manual screening, title stage first, then abstract, in t2_id order.
+No AI labels and no earlier decisions: the author chose to start blank, so the 80 calibration records
+are screened a second time. The original calibration decisions stay in calibration_sample.csv.
+An export can be reloaded to resume.
