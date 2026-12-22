@@ -4,8 +4,12 @@ Items only you can decide or supply. Tick them off here; details are in `CHANGEL
 Red `[TODO: …]` markers in the PDF show every placeholder still open in the paper.
 
 ## 134-paper draft (branch `tier2-ai-screening`, 2026-12-22)
-- [ ] **IC2 wording** (TODO in Sec. 4.3): IC2 does not name governance, robustness, security or failure handling. Clarify it? Ask Habtom.
-- [ ] **Who&When Pro / AgentFixer out, Aegis / StepFinder / VerifyMAS in** (same TODO): one sentence that explains the difference.
+- [x] **IC2 wording:** clarified 2026-12-22 (Habtom agreed, reported by the author). It now names governance topics and requires that the
+  contribution concerns the multi-agent system itself. The wording was drafted by Claude: check it.
+- [x] **Who&When Pro / AgentFixer out, Aegis / StepFinder / VerifyMAS in:** explained in Sec. 4.3 from your recorded reasons.
+- [ ] **4 Tier-1 exclusions to recheck against the clarified IC2** (TODO in Sec. 4.6). All four were excluded as "doesn't cleanly fit as a
+  primary orchestration contribution": FlowSteer (planning-time attacks on multi-agent systems), IP Leakage Attacks Targeting LLM-Based
+  Multi-Agent Systems, PrivAct (privacy training of agents), Shadows in the Code (software-development agents; EC1 may apply).
 - [ ] **13 earlier exclusions, R16-R28** (TODO in Sec. 4.6): decide them in `screening/rq4d_rescreen.csv`. Any inclusion changes the counts.
 - [ ] **AI declaration** (2 TODOs): check each statement, put it in your own words, and say how you reviewed the AI-drafted text.
 - [ ] **Text drafted by Claude to reword:** abstract; Results Sec. 5.3 (new sentences, all of RQ4); Method: Tier-2 screening, AI trial,

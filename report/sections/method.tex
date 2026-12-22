@@ -155,7 +155,11 @@ provided in Table~\ref{tab:search-strings}.
   IC2 &
   Studies whose primary contribution concerned general-purpose
   orchestration abstractions, state management, workflow routing,
-  communication topologies, context memory, or delegation.
+  communication topologies, context memory, or delegation, or the
+  governance of multi-agent systems: robustness, security, verification,
+  accountability, observability, or failure attribution and recovery. The
+  contribution had to concern the multi-agent system itself, not single
+  prompts, the underlying model, or agents in general.
   Computer-science testbeds were eligible when the core contribution
   was the orchestration mechanism. \\
   \addlinespace
@@ -230,11 +234,15 @@ provided in Table~\ref{tab:search-strings}.
   A study was included only if it met all Inclusion Criteria (IC1, IC2, IC3,
   IC4), not just one.
 
-  \todo{Author and supervisor: IC2 does not name governance, robustness,
-  security, or failure handling, although RQ4 covers them and 32 included
-  papers are coded RQ4. Decide whether to clarify IC2. Also state why
-  Who\&When Pro and AgentFixer were excluded under IC2 while Aegis,
-  StepFinder, and VerifyMAS were included.}
+  The wording of IC2 was clarified after screening. The original version did
+  not name governance, robustness, security, or failure handling, although
+  RQ4 covers these topics and studies on them had been included from the
+  start. The clarified version names them and states that the contribution
+  must concern the multi-agent system itself. This condition separates
+  similar studies on failure. Aegis, StepFinder, and VerifyMAS were
+  included because they attribute failures in the joint runs of several
+  agents. Who\&When Pro was excluded because it covers agents in general,
+  and AgentFixer because it mostly checks single prompts and outputs.
 
   Exclusion Criteria (EC1--EC7) aim to eliminate papers that do not
   contribute to the research questions, including vertical-domain
@@ -729,11 +737,13 @@ the search string has no failure or recovery terms and because the full
 text of one further candidate on failure attribution could not be
 obtained.
 
-One check is still open. Thirteen earlier exclusions on governance,
+Two checks are still open. First, thirteen earlier exclusions on governance,
 failure attribution, or recovery (six at the abstract stage of the database
 search and seven in Tier 1) were listed for a second look
-(\texttt{screening/rq4d\_rescreen.csv}). \todo{Author: decide these 13
-records. Any inclusion changes the counts in this paper.}
+(\texttt{screening/rq4d\_rescreen.csv}). Second, four Tier-1 studies on
+security or privacy were excluded under the original wording of IC2 and
+have to be checked against the clarified one. \todo{Author: decide these
+17 records. Any inclusion changes the counts in this paper.}
 
 This assessment was conducted with Petersen et al.'s own rigor rubric
 (\S5.4), fulfilled 8 of 11 criteria, and applied 14 of 26 documented

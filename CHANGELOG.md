@@ -343,3 +343,10 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
   5 of 11 new RQ4 studies and 6 of 11 others have no orchestration term, so wording does not separate the facets.
 - `scripts/check_report_numbers.py` compares the report source with the workbook.
 - Open: see "134-paper draft" in AUTHOR_REVIEW.md.
+
+### 2026-12-22 — IC2 clarified (author, with supervisor's agreement)
+
+- IC2 names the RQ4 topics and requires a contribution about the multi-agent system itself (Table of criteria, General Info sheet).
+  Sec. 4.3 says that the wording was clarified after screening and why Who&When Pro and AgentFixer are out.
+- Checked the IC2 exclusions against it. No decision changed. BlockA2A also fails IC3; GAMA protects data from the cloud model, not a
+  multi-agent system. Four Tier-1 security or privacy papers need an author recheck (AUTHOR_REVIEW.md).

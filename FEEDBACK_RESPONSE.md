@@ -281,4 +281,5 @@ This replaces the P1 numbers and the "lower bound" wording above; the sections a
   exclusions rechecked; 40 at full text; **22 included**.
 - An AI pre-screen was tried and not used as a filter: it kept 76-91% of the papers the author approved, below the 95% target.
 - Facets RQ1/RQ2/RQ3/RQ4: 23/23/45/21 -> **25/26/51/32**. RQ4 is now the second largest facet. RQ4-d: 2 -> **5**.
-- Open for you: whether IC2 should name governance and failure handling; how to treat the 13 records in lists 2 and 3.
+- IC2 now names governance, robustness, security and failure handling, as agreed. Four Tier-1 exclusions have to be rechecked against it.
+- Open for you: how to treat the 13 records in lists 2 and 3.
