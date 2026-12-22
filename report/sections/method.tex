@@ -250,7 +250,13 @@ provided in Table~\ref{tab:search-strings}.
   behave, or a new measurement that leads to a conclusion. A tool that only
   combines known parts, or a measurement without a conclusion, does not meet
   it. The rule asks whether there is a contribution, not how large it is. It
-  was applied only to the 17 rechecked papers, not to the other studies.
+  was applied to the 17 rechecked papers and then checked against the 134
+  studies included before. An AI assistant did this check, mostly from
+  abstracts, and suggested which papers to look at again. The author has so
+  far excluded one of them after a full-text reading: APOLLO, a configurable
+  research platform built from existing components, without an evaluation or
+  a finding. \todo{Author: decide the other 16 papers flagged in
+  screening/R5\_CHECK\_134.md; any exclusion changes the counts.}
 
   Exclusion Criteria (EC1--EC7) aim to eliminate papers that do not
   contribute to the research questions, including vertical-domain
@@ -303,7 +309,7 @@ provided in Table~\ref{tab:search-strings}.
     \node[box] (n3) at (0, 6.8)   {After title screening: 1{,}354};
     \node[box] (n4) at (0, 5.2)   {After abstract screening: 192};
     \node[box] (n5) at (0, 3.6)   {Full-text included: 93};
-    \node[box] (n6) at (0, 1.2)   {Final corpus: 140};
+    \node[box] (n6) at (0, 1.2)   {Final corpus: 139};
 
     \draw[->, thick] (n1) -- (n2);
     \draw[->, thick] (n2) -- (n3);
@@ -323,16 +329,17 @@ provided in Table~\ref{tab:search-strings}.
       $+$16 \, Tier-1 snowballing inclusions\\
       $+$2 \, gap check reclassifications\\
       $+$22 \, Tier-2 snowballing inclusions\\
-      $+$6 \, recheck of earlier exclusions\\[2pt]
-      $93 - 8 + 9 + 16 + 2 + 22 + 6$\\$= 140$
+      $+$6 \, recheck of earlier exclusions\\
+      $-$1 \, check for a new contribution\\[2pt]
+      $93 - 8 + 9 + 16 + 2 + 22 + 6 - 1$\\$= 139$
     };
     \draw[->, thick, dashed] (n5.east) -- ++(0.5,0) |- (side.west);
     \draw[->, thick, dashed] (side.south) |- ++(0,-1.0) -| (n6.east);
   \end{tikzpicture}
   \caption{Screening flow from the 3{,}176 imported records to the final
-  corpus of 140 studies. The main funnel (left) narrows monotonically to
-  93 full-text includes; the side panel (right) details the six
-  corrections -- five additive, one subtractive -- applied afterward to
+  corpus of 139 studies. The main funnel (left) narrows monotonically to
+  93 full-text includes; the side panel (right) details the
+  seven corrections -- five additive, two subtractive -- applied afterward to
   reach the final count (Section~\ref{sec:method:selection}).}
   \label{fig:funnel}
   \end{figure}
@@ -358,8 +365,8 @@ provided in Table~\ref{tab:search-strings}.
   specific, uncertain, or boundary cases, rather than being used as a
   screening pipeline.
 
-  The final count of 140 studies included in the review was reached from
-  the 93 first-pass includes through six further corrections: a
+  The final count of 139 studies included in the review was reached from
+  the 93 first-pass includes through seven further corrections: a
   keywording-pass re-read excluded 8 database-search studies on closer
   reading (four that did not meet IC2, one that did not meet IC1, two
   vertical-domain applications under EC1, and one duplicate journal
@@ -367,13 +374,14 @@ provided in Table~\ref{tab:search-strings}.
   wrongly-excluded studies; Tier-1 forward snowballing added 16 studies,
   net of one snowball inclusion that the same keywording pass excluded; a
   gap check reclassified 2 further studies; Tier-2 forward snowballing
-  added 22 studies (both tiers are described in the next subsection); and a
+  added 22 studies (both tiers are described in the next subsection); a
   recheck of 17 earlier exclusions added 6
-  (Section~\ref{sec:method:recheck}). The gap check was a review of every full-text
+  (Section~\ref{sec:method:recheck}); and a check of the included studies for
+  a new contribution removed 1. The gap check was a review of every full-text
   exclusion that lacked a recorded reason: while the missing reasons were
   added, two papers originally coded Exclude or Maybe were found to meet
   the inclusion criteria and were reclassified as Include. Together,
-  $93 - 8 + 9 + 16 + 2 + 22 + 6 = 140$; the
+  $93 - 8 + 9 + 16 + 2 + 22 + 6 - 1 = 139$; the
   keywording-pass exclusions and the fill-down error are both discussed
   further as descriptive-validity threats in
   Section~\ref{sec:method:validity}.
@@ -504,7 +512,7 @@ provided in Table~\ref{tab:search-strings}.
 \subsection{Data Extraction}
 \label{sec:method:extraction}
 
-Each of the 140 included papers was coded using a standardized extraction
+Each of the 139 included papers was coded using a standardized extraction
 schema consisting of four fields: Venue, Research Type, Research
 Method, and the corresponding Research Question. Petersen et
 al.~\cite{petersen2015} (\S5.1.3) recommend venue, research type, and
@@ -548,7 +556,7 @@ were coded in the same way, and the author confirmed their drafts without
 changes.
 
 Data extraction was conducted for every paper that passed full-text
-screening. Consequently, all 140 entries in the post-screening record
+screening. Consequently, all 139 entries in the post-screening record
 correspond to a row in the extraction record.
 
 \subsection{Analysis and Classification}
@@ -621,7 +629,7 @@ Table~\ref{tab:classification-schema}.
 \small
 \caption{The two-level classification schema: each RQ facet (Level 1,
 fixed a priori), a worked example paper, one illustrative Level-2
-sub-category, and the paper count per facet (n=140).}
+sub-category, and the paper count per facet (n=139).}
 \label{tab:classification-schema}
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.26\linewidth} >{\raggedright\arraybackslash}p{0.24\linewidth} >{\raggedright\arraybackslash}p{0.32\linewidth} r@{}}
 \toprule
@@ -646,14 +654,14 @@ RQ3 -- Dynamic routing, adaptive control \& negotiation &
 Debate dynamics \& failure modes &
 ``Tipping the Balance'': Human Intervention in Large Language Model
 Multi-Agent Debate &
-52 (37\%) \\
+51 (37\%) \\
 \addlinespace
 
 RQ4 -- Governance, observability, verification \& recovery &
 Trust, verification \& accountability infrastructure &
 A Trustworthy Agentic Multi-LLM Network: Challenges, Solutions, and a
 Use Case &
-37 (26\%) \\
+37 (27\%) \\
 
 \bottomrule
 \end{tabular}
@@ -661,13 +669,13 @@ Use Case &
 \vspace{2pt}
 {\footnotesize Each facet resolves into 4--8 Level-2 sub-categories (22
 total: RQ1~4, RQ2~5, RQ3~7, RQ4~6); the sub-category shown per facet here
-is illustrative, not exhaustive. Validation Research accounts for 90\% of
-the full corpus (n=140).}
+is illustrative, not exhaustive. Validation Research accounts for 91\% of
+the full corpus (n=139).}
 \end{table}
 
 The complete keywording log (all 149 rows, including the nine papers
-excluded in the keywording pass: eight from the database search and one
-snowball inclusion; \texttt{keywording\_log\_full.csv}) and the iteration log
+excluded in the keywording pass, eight from the database search and one
+snowball inclusion, and the one paper excluded later; \texttt{keywording\_log\_full.csv}) and the iteration log
 recording every merge, split, and rename decision
 (\texttt{iteration\_log.md}) are provided as supplementary material to
 support auditability. Publisher abstracts are omitted from the released
@@ -681,7 +689,7 @@ validity typology for mapping studies (\S3.6) \cite{petersen2015} has
 been used, and the results are documented here.
 
 Descriptive Validity -- if the data was recorded accurately -- A uniform
-coding scheme was conducted by a single screener on 140 papers. The main
+coding scheme was conducted by a single screener on 139 papers. The main
 threat here was a spreadsheet fill-down error that mis-tagged
 approximately 34 exclusion reasons and hid 9 wrongly-excluded papers
 (Section~\ref{sec:method:selection}); this was caught by a manual
@@ -748,7 +756,7 @@ contribution.
 Interpretive validity -- if the conclusions are reasonable given the
 results -- facet shares depend on how far the search is pushed.
 Table~\ref{tab:facet-stages} shows the facet counts at four stages. RQ4
-grew from 13 to 37 papers and RQ3 from 32 to 52, while RQ1 and RQ2 hardly
+grew from 13 to 37 papers and RQ3 from 32 to 51, while RQ1 and RQ2 hardly
 changed. After the database search, RQ4 was the smallest facet; in the
 final corpus it is the second largest. The RQ facets themselves were fixed
 a priori (Section~\ref{sec:method:rq}); only their shares depend on the
@@ -767,7 +775,7 @@ includes the corrections in Fig.~\ref{fig:funnel}.}
 Database search & 23 (25\%) & 25 (27\%) & 32 (34\%) & 13 (14\%) & 93 \\
 After corrections and Tier 1 & 23 (21\%) & 23 (21\%) & 45 (40\%) & 21 (19\%) & 112 \\
 After Tier 2 & 25 (19\%) & 26 (19\%) & 51 (38\%) & 32 (24\%) & 134 \\
-After the recheck (final corpus) & 25 (18\%) & 26 (19\%) & 52 (37\%) & 37 (26\%) & 140 \\
+After the rechecks (final corpus) & 25 (18\%) & 26 (19\%) & 51 (37\%) & 37 (27\%) & 139 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -780,7 +788,7 @@ the 22 inclusions. Second, two rechecks looked mainly at RQ4 topics: the
 seven Tier-2 titles on failure and the 17 earlier exclusions. They added nine
 studies, eight of them in RQ4. Exclusions in the other facets did not get the
 same second look, so the final share of RQ4 is likely too high relative to
-them. Without these nine studies, RQ4 would hold 29 of 131 papers (22\%) and
+them. Without these nine studies, RQ4 would hold 29 of 130 papers (22\%) and
 would still be the second largest facet. The RQ4-d count of 6 papers remains
 sensitive to the search, because the search string has no failure or recovery
 terms and because the full text of one further candidate on failure

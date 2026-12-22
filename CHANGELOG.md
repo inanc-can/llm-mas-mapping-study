@@ -366,3 +366,10 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 
 - `screening/R5_CHECK_134.md` and `screening/r5_check_134.csv`: 117 keep, 7 lean exclude, 8 discuss, 2 with an EC3 question. Mostly from
   abstracts; parts of the full text for 8 papers. No data or paper change; the author columns are empty.
+
+### 2026-12-22 — APOLLO (P016) excluded: 140 -> 139 papers (author decision)
+
+- Reason: IC2 not met, a configurable research platform built from existing components without a new mechanism, evaluation or finding.
+  Same ground as FlowForge (excluded 2026-09-09) and XAgen. Workbook IDs keep a gap at P016; S-numbers after S15 move up by one.
+- Data (`scripts/apply_r5_exclusions.py`): Excluded 156 -> 157, IC2 26 -> 27, new funnel row. RQ3 52 -> 51, RQ3-e 5 -> 4.
+- Text: all counts; Sec. 4.3 describes the check of the 134 earlier studies, with a TODO for the 16 papers still open.

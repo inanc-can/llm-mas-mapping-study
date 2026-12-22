@@ -287,3 +287,5 @@ This replaces the P1 numbers and the "lower bound" wording above; the sections a
 **Later the same day: 140 papers.** 17 earlier exclusions on governance, failure, security or privacy were rechecked: 6 included, 9 excluded,
 2 waiting for their full text (MAStitch, Mosaic). Facets are now **25/26/52/37**, RQ4-d **6**. Because this recheck looked mostly at RQ4
 topics, the paper says that RQ4's final share is likely too high relative to the other facets.
+
+**Then 139 papers.** APOLLO, a research platform without a new contribution, was excluded. Facets **25/26/51/37**.

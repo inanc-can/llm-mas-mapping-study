@@ -1,6 +1,8 @@
 # Check of the 134 earlier included papers against rule R5 (2026-12-22)
 
-Suggestions by an AI assistant (Claude). Nothing has been changed in the data or the paper. Decide in `r5_check_134.csv`
+**Author decisions so far:** P016 APOLLO excluded (IC2, 2026-12-22); the corpus went from 140 to 139. The other flagged papers are open.
+
+Suggestions by an AI assistant (Claude), as written before these decisions. Decide in `r5_check_134.csv`
 (columns `author_decision`, `author_reason`), which also gives a one-line reason for every paper.
 
 **Rule R5:** a paper must add a new method or mechanism, new evidence on how multi-agent systems behave, or a new measurement that
