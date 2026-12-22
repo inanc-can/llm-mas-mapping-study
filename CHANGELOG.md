@@ -385,3 +385,8 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 - Reason: IC3 not met. Linear prediction models with SPSA-based consensus coordinate the system; LLMs only execute tasks. It passes rule R5.
 - Excluded 163 -> 164 (first row under IC3). RQ3 50 -> 49, RQ3-b 8 -> 7. Workbook group F and the funnel row renamed to "check of included studies".
 - 9 flagged papers still open.
+
+### 2026-12-22 — Check of the 134 earlier studies closed: corpus stays at 132 (author decision)
+
+- P004, P005, P007, P023, P046, P048, P055, P070, P084 confirmed as included. Of 17 flagged papers, 8 were excluded and 9 kept.
+- Sec. 4.3 states this and its TODO is removed. Open: research type of P070.

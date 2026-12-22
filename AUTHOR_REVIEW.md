@@ -16,9 +16,9 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
   found in NDSS's list of accepted papers. Correct year and venue if you know better.
 - [ ] **FAMAS (P135) and Adaptive Coopetition (P136):** the version of record is cited, but the arXiv version was read (the published
   Adaptive Coopetition record is a 3-page student abstract). Sec. 4.3 says so.
-- [ ] **Rule R5 on the 134 earlier papers (checked 2026-12-22, suggestions only):** 117 keep, 7 lean exclude (all excluded by you 2026-12-22, after reading them), 8 to discuss (P004, P005, P007, P023, P048, P055, P070, P084), 2 with an EC3 question (P028, P046). Read
-  `screening/R5_CHECK_134.md`, decide in `screening/r5_check_134.csv`. After deciding, run
-  `scripts/apply_r5_exclusions.py`, then update the counts. Sec. 4.3 has a TODO for the 9 open papers (P028 excluded under IC3 on 2026-12-22).
+- [x] **Rule R5 on the 134 earlier papers (2026-12-22):** 17 flagged, 8 excluded (P016, P033, P044, P047, P052, P067, P077 under IC2; P028 under IC3),
+  9 confirmed as included (P004, P005, P007, P023, P046, P048, P055, P070, P084). See `screening/R5_CHECK_134.md`.
+- [ ] **P070 SALLMA research type:** coded Validation Research; the check suggests Solution Proposal (the authors call their evidence anecdotal).
 - [x] **Independent AI review of the 17 papers:** `screening/independent_review/COMPARISON.md`; described in Sec. 4.3 and the AI declaration (draft).
 - [ ] **AI declaration, addition:** a paragraph on the recheck and the AI review was drafted by Claude. Check it and reword it.
 - [ ] **AI declaration** (2 TODOs): check each statement, put it in your own words, and say how you reviewed the AI-drafted text.
