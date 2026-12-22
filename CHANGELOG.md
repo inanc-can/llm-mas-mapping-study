@@ -322,3 +322,10 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
   narrowed with header "Yield"; `microtype` added for the small text overflows. Back to 36 pages.
 - Still open by design: TODO markers for the rescreen (X/Y/Z) and the AI declaration; changes.pdf not regenerated;
   Overleaf source comparison needs the author's download.
+
+### 2026-12-10 — S4: RQ3 at the 93-paper stage is 32
+
+- Recounted from the earliest saved project workbooks (BACKUP-2026-09-07, -before-P019-exclusion,
+  -before-suggestions-sheet, -before-kwlog-fill): the first 93 rows of Data Extraction (the database-search includes;
+  rows 94-121 are the 17 snowball, 2 gap-check and 9 fill-down additions) give RQ1 23 / RQ2 25 / RQ3 32 / RQ4 13 = 93.
+  STATUS.md's 31 was a typo (its counts summed to 92). Sec. 4.6 now says RQ3 grew from 32 to 45, as the checklist said.

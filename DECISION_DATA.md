@@ -114,7 +114,7 @@ Line numbers move as you edit; search for the first words if they do not match.
   https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content
 - **Then:** send me the DOI; it goes into `report/sections/conclusion.tex`, `README.md`, `CITATION.cff`.
 
-## 10. For Habtom: RQ3 at the 93-paper stage
+## 10. For Habtom: RQ3 at the 93-paper stage: DONE 2026-12-10 (32, recounted from the earliest workbooks; STATUS.md had a typo)
 
 - **Paper (Sec. 4.6) says 31**, from `~/Desktop/Research/Seminar MAS Systematic Mapping/STATUS.md:623`
   ("RQ3 … | 31 | 33%"). The checklist says 32. Ask which file he counted from.
