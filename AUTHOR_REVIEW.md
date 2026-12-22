@@ -16,9 +16,9 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
   found in NDSS's list of accepted papers. Correct year and venue if you know better.
 - [ ] **FAMAS (P135) and Adaptive Coopetition (P136):** the version of record is cited, but the arXiv version was read (the published
   Adaptive Coopetition record is a 3-page student abstract). Sec. 4.3 says so.
-- [ ] **Rule R5 (new contribution, 2026-12-22):** applied only to the 17 papers so far. Decide whether to check the 134
-  included papers against it (first candidates: P016, P033, P039, P052, P061, P077 and the other Solution Proposals). If it is used,
-  say so in Sec. 4.3, which now states that the rule was set after screening and applied only to the 17 papers.
+- [ ] **Rule R5 on the 134 earlier papers (checked 2026-12-22, suggestions only):** 117 keep, 7 lean exclude (P016, P033, P044, P047, P052,
+  P067, P077), 8 to discuss (P004, P005, P007, P023, P048, P055, P070, P084), 2 with an EC3 question (P028, P046). Read
+  `screening/R5_CHECK_134.md`, decide in `screening/r5_check_134.csv`. Sec. 4.3 says R5 was applied only to the 17 papers; change that sentence if you apply it.
 - [x] **Independent AI review of the 17 papers:** `screening/independent_review/COMPARISON.md`; described in Sec. 4.3 and the AI declaration (draft).
 - [ ] **AI declaration, addition:** a paragraph on the recheck and the AI review was drafted by Claude. Check it and reword it.
 - [ ] **AI declaration** (2 TODOs): check each statement, put it in your own words, and say how you reviewed the AI-drafted text.

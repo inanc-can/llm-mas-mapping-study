@@ -361,3 +361,8 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 - Text: all counts, tables and figures; new subsection "Recheck of Earlier Exclusions"; rule R5 with the note that it was set after screening;
   bias toward RQ4 stated (without both rechecks RQ4 would hold 29 of 131). The TODO in Sec. 4.6 is resolved. 6 new references.
 - Version of record: ACM (FAMAS), AAAI student abstract (Adaptive Coopetition), ICML 2026 (P139, P140), arXiv (P137, P138).
+
+### 2026-12-22 — Rule R5 checked against the 134 earlier papers (suggestions only)
+
+- `screening/R5_CHECK_134.md` and `screening/r5_check_134.csv`: 117 keep, 7 lean exclude, 8 discuss, 2 with an EC3 question. Mostly from
+  abstracts; parts of the full text for 8 papers. No data or paper change; the author columns are empty.
