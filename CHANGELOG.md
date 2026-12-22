@@ -373,3 +373,9 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
   Same ground as FlowForge (excluded 2026-09-09) and XAgen. Workbook IDs keep a gap at P016; S-numbers after S15 move up by one.
 - Data (`scripts/apply_r5_exclusions.py`): Excluded 156 -> 157, IC2 26 -> 27, new funnel row. RQ3 52 -> 51, RQ3-e 5 -> 4.
 - Text: all counts; Sec. 4.3 describes the check of the 134 earlier studies, with a TODO for the 16 papers still open.
+
+### 2026-12-22 — Six more papers excluded: 139 -> 133 (author decision)
+
+- P033, P044, P047, P052, P067, P077 excluded under IC2 (rule R5) after the author read their full texts. All were Solution Proposals.
+- Excluded 157 -> 163. Facets 25/26/51/37 -> 23/25/50/35; RQ1-a 5 -> 3, RQ2-a 6 -> 5, RQ3-e 4 -> 3, RQ4-e 5 -> 4, RQ4-f 4 -> 3. Smallest cell now 3.
+- Validation Research 91% -> 95%; Sec. 4.3 says that the rule lowers the share of papers without an evaluation. 10 flagged papers still open.

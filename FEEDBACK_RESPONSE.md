@@ -289,3 +289,5 @@ This replaces the P1 numbers and the "lower bound" wording above; the sections a
 topics, the paper says that RQ4's final share is likely too high relative to the other facets.
 
 **Then 139 papers.** APOLLO, a research platform without a new contribution, was excluded. Facets **25/26/51/37**.
+
+**Then 133 papers.** Six more papers without a new contribution were excluded. Facets **23/25/50/35**.

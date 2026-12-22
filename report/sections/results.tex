@@ -5,19 +5,19 @@
 \label{sec:results:demographics}
 
 The corpus mostly includes publications from the last two years, with 9
-papers from 2024, 52 from 2025, and 78 from 2026, and none earlier.
+papers from 2024, 48 from 2025, and 76 from 2026, and none earlier.
 Years are coded by the version of record (EC7), so a 2025 preprint
 published at a 2026 venue counts as 2026. The database query was run on
 7 July 2026, so papers that first appeared later in 2026 are largely
 missing (see Figure~\ref{fig:year-distribution}).
 
-Most of the corpus comes from conference proceedings (98 of 139, 71\%),
+Most of the corpus comes from conference proceedings (92 of 133, 69\%),
 with a few journal articles and preprints (see
 Figure~\ref{fig:venue-type}). Most studies evaluate their contribution by
-running it, in benchmark experiments or simulated settings (126 of 139,
-91\%; see Figure~\ref{fig:research-method}).
+running it, in benchmark experiments or simulated settings (126 of 133,
+95\%; see Figure~\ref{fig:research-method}).
 
-Regarding research type, 91\% of the corpus is Validation Research
+Regarding research type, 95\% of the corpus is Validation Research
 according to Wieringa et al.'s classification~\cite{wieringa2006}, and no
 study is Evaluation Research: none evaluates a technique in real practical
 use.
@@ -46,17 +46,17 @@ use.
   },
   legend columns=1,
 ]
-\addplot[fill=chartblue, draw=none] coordinates {(2024,1) (2025,11) (2026,13)};
+\addplot[fill=chartblue, draw=none] coordinates {(2024,1) (2025,9) (2026,13)};
 \addlegendentry{RQ1}
-\addplot[fill=chartorange, draw=none] coordinates {(2024,4) (2025,9) (2026,13)};
+\addplot[fill=chartorange, draw=none] coordinates {(2024,4) (2025,8) (2026,13)};
 \addlegendentry{RQ2}
-\addplot[fill=chartaqua, draw=none] coordinates {(2024,3) (2025,22) (2026,26)};
+\addplot[fill=chartaqua, draw=none] coordinates {(2024,3) (2025,22) (2026,25)};
 \addlegendentry{RQ3}
-\addplot[fill=chartyellow, draw=none] coordinates {(2024,1) (2025,10) (2026,26)};
+\addplot[fill=chartyellow, draw=none] coordinates {(2024,1) (2025,9) (2026,25)};
 \addlegendentry{RQ4}
 \end{axis}
 \end{tikzpicture}
-\caption{RQ facet composition of the corpus by publication year (n=139).}
+\caption{RQ facet composition of the corpus by publication year (n=133).}
 \label{fig:year-distribution}
 \end{figure}
 
@@ -82,25 +82,25 @@ use.
   nodes near coords style={font=\small, text=black, xshift=2pt},
 ]
 \addplot[fill=chartblue, draw=none] coordinates {
-  (98,{Conference proceedings}) (16,{Journal article (refereed)})
+  (92,{Conference proceedings}) (16,{Journal article (refereed)})
   (18,{Preprint (arXiv)}) (7,{Conf.\ proc.\ (PMLR)})};
 \end{axis}
 \end{tikzpicture}
-\caption{Venue type distribution (n=139).}
+\caption{Venue type distribution (n=133).}
 \label{fig:venue-type}
 \end{figure}
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Research Type distribution (Wieringa classification; n=139).}
+\caption{Research Type distribution (Wieringa classification; n=133).}
 \label{tab:research-type}
 \begin{tabular}{@{}l r@{}}
 \toprule
 \textbf{Research Type} & \textbf{n (\%)} \\
 \midrule
-Validation Research & 126 (91\%) \\
-Solution Proposal & 9 (6\%) \\
+Validation Research & 126 (95\%) \\
+Solution Proposal & 3 (2\%) \\
 Philosophical Paper & 4 (3\%) \\
 Evaluation Research & 0 (0\%) \\
 \bottomrule
@@ -129,20 +129,20 @@ Evaluation Research & 0 (0\%) \\
   nodes near coords style={font=\small, text=black, xshift=2pt},
 ]
 \addplot[fill=chartblue, draw=none] coordinates {
-  (126,{Experiment/Simulation}) (9,Prototyping)
+  (126,{Experiment/Simulation}) (3,Prototyping)
   (2,{Academic case study}) (1,{Mathematical analysis}) (1,{N/A (conceptual)})};
 \end{axis}
 \end{tikzpicture}
-\caption{Research Method distribution (n=139).}
+\caption{Research Method distribution (n=133).}
 \label{fig:research-method}
 \end{figure}
 
 \subsection{Distribution Across Facets}
 \label{sec:results:facets}
 
-RQ3 is the largest facet, accounting for 51 of the 139 papers (37\%).
-RQ4 is second with 37 papers (27\%), followed by RQ2 with 26 (19\%) and
-RQ1 with 25 (18\%)
+RQ3 is the largest facet, accounting for 50 of the 133 papers (38\%).
+RQ4 is second with 35 papers (26\%), followed by RQ2 with 25 (19\%) and
+RQ1 with 23 (17\%)
 (Figure~\ref{fig:rq-distribution}).
 
 \begin{figure}[htbp]
@@ -168,12 +168,12 @@ RQ1 with 25 (18\%)
   nodes near coords style={font=\small, text=black, xshift=2pt},
 ]
 \addplot[fill=chartgray, draw=none, bar shift=0pt]
-  coordinates {(25,RQ1) (26,RQ2) (37,RQ4)};
+  coordinates {(23,RQ1) (25,RQ2) (35,RQ4)};
 \addplot[fill=chartblue, draw=none, bar shift=0pt]
-  coordinates {(51,RQ3)};
+  coordinates {(50,RQ3)};
 \end{axis}
 \end{tikzpicture}
-\caption{Distribution of the 139 included papers across the four RQ
+\caption{Distribution of the 133 included papers across the four RQ
 facets. RQ1 -- Execution topologies \& structural paradigms; RQ2 --
 Coordination, state-sharing \& modular memory; RQ3 -- Dynamic routing,
 adaptive control \& negotiation (highlighted, the largest facet); RQ4 --
@@ -184,7 +184,7 @@ Governance, observability, verification \& recovery.}
 \subsection{The Systematic Map}
 \label{sec:results:map}
 
-The complete mapping of the 139 papers against the classification scheme
+The complete mapping of the 133 papers against the classification scheme
 described in Section~\ref{sec:method:classification} is presented in
 Table~\ref{tab:subcategory-counts}, followed by a discussion of the four
 research-question facets.
@@ -204,13 +204,13 @@ before execution starts. In runtime-adaptive architectures (RQ1-b, 7
 papers) the structure changes during execution; TIPEX~\cite{tipex2026},
 for instance, runs whole teams in parallel and schedules the agents inside
 a team by their dependencies. In contrast, the smaller hand-designed
-architecture cell (RQ1-a, 5 papers) fixes the topology at design time. One
+architecture cell (RQ1-a, 3 papers) fixes the topology at design time. One
 paper on automatically generated architectures dates from 2024, four from
 2025, and four from 2026. These numbers are too small to establish a
 trend.
 
 \textbf{RQ2 --- Coordination, State-Sharing, and Modular Memory.} Three
-cells of equal size characterize this facet. Memory architectures (RQ2-a, 6
+cells of similar size characterize this facet. Memory architectures (RQ2-a, 5
 papers) includes a four-tier hierarchical memory design, the RQ2 example
 paper in Table~\ref{tab:classification-schema} (active context through
 semantic memory), and LEGOMem~\cite{legomem2026}, which breaks down past
@@ -231,11 +231,11 @@ Memory~\cite{collabmemory2025} separates private from shared memory and
 controls access to both.
 
 \textbf{RQ3 --- Dynamic Routing, Adaptive Control, and Negotiation.} RQ3 is
-the largest facet overall, comprising 51 papers (37\% of the corpus). It
+the largest facet overall, comprising 50 papers (38\% of the corpus). It
 divides into an engineering-oriented wing (adaptive routing, selection,
 and coordination control: RQ3-a, RQ3-b, RQ3-c; 25 papers) and a
 behavioral wing (debate, negotiation, cooperation, and communication:
-RQ3-d, RQ3-e, RQ3-f, RQ3-g; 26 papers). The largest single cell across the entire map
+RQ3-d, RQ3-e, RQ3-f, RQ3-g; 25 papers). The largest single cell across the entire map
 is learned and rule-guided coordination control (RQ3-c, 12 papers). For
 example, ProAgent~\cite{proagent2024} facilitates proactive cooperative
 planning for previously unseen teammates; Maestro~\cite{maestro2025}
@@ -253,7 +253,7 @@ of debating judges that stops the debate once their agreement is
 stable~\cite{madjudges2025}.
 
 \textbf{RQ4 --- Governance, Observability, Verification, and Failure
-Recovery.} RQ4 is the second largest facet, containing 37 papers (27\%).
+Recovery.} RQ4 is the second largest facet, containing 35 papers (26\%).
 Its two largest cells concern faulty or hostile agents. Robustness and
 resilience (RQ4-a, 7 papers) measures or improves how well a system keeps
 working when agents fail or are attacked: MAS-FIRE~\cite{masfire2026}
@@ -296,57 +296,57 @@ neighbouring mechanisms, blame assignment and transactional rollback, are
 coded under RQ2-e by the boundary rule in
 Section~\ref{sec:method:classification}.
 
-Trust, verification, and accountability infrastructure (RQ4-e, 5 papers)
+Trust, verification, and accountability infrastructure (RQ4-e, 4 papers)
 includes a study revealing that increasing inter-agent trust can heighten
 security exposure, termed a trust-vulnerability
 paradox~\cite{trustparadox2026}, and a paper formalizing the definitions of
 inter-agent responsibility and relationships for governance
 purposes~\cite{accountabletactic2025}. Observability and human oversight
-(RQ4-f, 4 papers) includes Colosseum~\cite{colosseum2026}, which audits
+(RQ4-f, 3 papers) includes Colosseum~\cite{colosseum2026}, which audits
 cooperative agents for hidden collusion.
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Sub-category counts per RQ facet (n=139; 22 sub-categories total).}
+\caption{Sub-category counts per RQ facet (n=133; 22 sub-categories total).}
 \label{tab:subcategory-counts}
 \begin{tabular}{@{}l >{\raggedright\arraybackslash}p{0.62\linewidth} r@{}}
 \toprule
 \textbf{ID} & \textbf{Sub-category} & \textbf{n} \\
 \midrule
 
-\multicolumn{2}{@{}l}{\textit{RQ1 -- Execution topologies \& structural paradigms (25)}} \\
-RQ1-a & Static / hand-designed architecture & 5 \\
+\multicolumn{2}{@{}l}{\textit{RQ1 -- Execution topologies \& structural paradigms (23)}} \\
+RQ1-a & Static / hand-designed architecture & 3 \\
 RQ1-b & Runtime-adaptive architecture & 7 \\
 RQ1-c & Reference architectures \& conceptual models & 4 \\
 RQ1-d & Automatically generated architecture & 9 \\
 \addlinespace
 
-\multicolumn{2}{@{}l}{\textit{RQ2 -- Coordination, state-sharing \& modular memory (26)}} \\
-RQ2-a & Memory architectures & 6 \\
+\multicolumn{2}{@{}l}{\textit{RQ2 -- Coordination, state-sharing \& modular memory (25)}} \\
+RQ2-a & Memory architectures & 5 \\
 RQ2-b & Shared \& selective memory sharing & 4 \\
 RQ2-c & Structured \& formal communication protocols & 4 \\
 RQ2-d & Communication efficiency \& redundancy reduction & 6 \\
 RQ2-e & Reflection, alignment \& credit assignment & 6 \\
 \addlinespace
 
-\multicolumn{2}{@{}l}{\textit{RQ3 -- Dynamic routing, adaptive control \& negotiation (51)}} \\
+\multicolumn{2}{@{}l}{\textit{RQ3 -- Dynamic routing, adaptive control \& negotiation (50)}} \\
 RQ3-a & Adaptive graph / topology routing & 5 \\
 RQ3-b & Expert / agent selection \& scheduling & 8 \\
 RQ3-c & Learned \& rule-guided coordination control & 12 \\
 RQ3-d & Debate dynamics \& failure modes & 10 \\
-RQ3-e & Negotiation \& bargaining & 4 \\
+RQ3-e & Negotiation \& bargaining & 3 \\
 RQ3-f & Cooperation emergence \& social norms & 8 \\
 RQ3-g & Communication \& language effects & 4 \\
 \addlinespace
 
-\multicolumn{2}{@{}l}{\textit{RQ4 -- Governance, observability, verification \& recovery (37)}} \\
+\multicolumn{2}{@{}l}{\textit{RQ4 -- Governance, observability, verification \& recovery (35)}} \\
 RQ4-a & Robustness \& resilience to faulty / malicious agents & 7 \\
 RQ4-b & Topology-based security: attack surface \& defense & 10 \\
 RQ4-c & Runtime threat detection \& adversarial defense & 5 \\
 RQ4-d & Failure attribution \& recovery & 6 \\
-RQ4-e & Trust, verification \& accountability infrastructure & 5 \\
-RQ4-f & Observability \& human oversight & 4 \\
+RQ4-e & Trust, verification \& accountability infrastructure & 4 \\
+RQ4-f & Observability \& human oversight & 3 \\
 
 \bottomrule
 \end{tabular}
@@ -367,37 +367,37 @@ RQ4-f & Observability \& human oversight & 4 \\
     title style={font=\scriptsize\bfseries, text=chartmuted, yshift=-2pt},
   }
 }
-\begin{axis}[subcat axis, name=p1, title={RQ1 (25)},
+\begin{axis}[subcat axis, name=p1, title={RQ1 (23)},
   symbolic y coords={RQ1-d,RQ1-c,RQ1-b,RQ1-a}]
 \addplot[fill=chartblue, draw=none] coordinates {
-  (5,RQ1-a) (7,RQ1-b) (4,RQ1-c) (9,RQ1-d)};
+  (3,RQ1-a) (7,RQ1-b) (4,RQ1-c) (9,RQ1-d)};
 \end{axis}
 
 \begin{axis}[subcat axis, name=p2, at={(p1.north east)}, anchor=north west,
-  xshift=14mm, title={RQ2 (26)},
+  xshift=14mm, title={RQ2 (25)},
   symbolic y coords={RQ2-e,RQ2-d,RQ2-c,RQ2-b,RQ2-a}]
 \addplot[fill=chartorange, draw=none] coordinates {
-  (6,RQ2-a) (4,RQ2-b) (4,RQ2-c) (6,RQ2-d) (6,RQ2-e)};
+  (5,RQ2-a) (4,RQ2-b) (4,RQ2-c) (6,RQ2-d) (6,RQ2-e)};
 \end{axis}
 
 \begin{axis}[subcat axis, name=p3, at={(p1.south west)}, anchor=north west,
-  yshift=-10mm, height=4.4cm, title={RQ3 (51)},
+  yshift=-10mm, height=4.4cm, title={RQ3 (50)},
   symbolic y coords={RQ3-g,RQ3-f,RQ3-e,RQ3-d,RQ3-c,RQ3-b,RQ3-a}]
 \addplot[fill=chartaqua, draw=none] coordinates {
-  (5,RQ3-a) (8,RQ3-b) (12,RQ3-c) (10,RQ3-d) (4,RQ3-e) (8,RQ3-f) (4,RQ3-g)};
+  (5,RQ3-a) (8,RQ3-b) (12,RQ3-c) (10,RQ3-d) (3,RQ3-e) (8,RQ3-f) (4,RQ3-g)};
 \end{axis}
 
 \begin{axis}[subcat axis, at={(p3.north east)}, anchor=north west,
-  xshift=14mm, height=4.4cm, title={RQ4 (37)},
+  xshift=14mm, height=4.4cm, title={RQ4 (35)},
   symbolic y coords={RQ4-f,RQ4-e,RQ4-d,RQ4-c,RQ4-b,RQ4-a}]
 \addplot[fill=chartyellow, draw=none] coordinates {
-  (7,RQ4-a) (10,RQ4-b) (5,RQ4-c) (6,RQ4-d) (5,RQ4-e) (4,RQ4-f)};
+  (7,RQ4-a) (10,RQ4-b) (5,RQ4-c) (6,RQ4-d) (4,RQ4-e) (3,RQ4-f)};
 \end{axis}
 \end{tikzpicture}
 \caption{Paper counts for all 22 Level-2 sub-categories, as four
-small-multiple panels colored by RQ facet (n=139; blue = RQ1,
+small-multiple panels colored by RQ facet (n=133; blue = RQ1,
 orange = RQ2, aqua = RQ3, yellow = RQ4). The largest cell is RQ3-c
-(n=12); no cell holds fewer than four papers. IDs and full sub-category definitions are given in
+(n=12); no cell holds fewer than three papers. IDs and full sub-category definitions are given in
 Table~\ref{tab:subcategory-counts}.}
 \label{fig:subcategory-map}
 \end{figure}

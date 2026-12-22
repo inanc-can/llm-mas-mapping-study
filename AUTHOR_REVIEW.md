@@ -3,7 +3,7 @@
 Items only you can decide or supply. Tick them off here; details are in `CHANGELOG.md`. Links and data for each: `DECISION_DATA.md`.
 Red `[TODO: …]` markers in the PDF show every placeholder still open in the paper.
 
-## 139-paper draft (branch `tier2-ai-screening`, 2026-12-22)
+## 133-paper draft (branch `tier2-ai-screening`, 2026-12-22)
 - [x] **IC2 wording:** clarified 2026-12-22 (Habtom agreed, reported by the author). It now names governance topics and requires that the
   contribution concerns the multi-agent system itself. The wording was drafted by Claude: check it.
 - [x] **Who&When Pro / AgentFixer out, Aegis / StepFinder / VerifyMAS in:** explained in Sec. 4.3 from your recorded reasons.
@@ -16,10 +16,9 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
   found in NDSS's list of accepted papers. Correct year and venue if you know better.
 - [ ] **FAMAS (P135) and Adaptive Coopetition (P136):** the version of record is cited, but the arXiv version was read (the published
   Adaptive Coopetition record is a 3-page student abstract). Sec. 4.3 says so.
-- [ ] **Rule R5 on the 134 earlier papers (checked 2026-12-22, suggestions only):** 117 keep, 7 lean exclude (P016 excluded 2026-12-22; open: P033, P044, P047, P052,
-  P067, P077), 8 to discuss (P004, P005, P007, P023, P048, P055, P070, P084), 2 with an EC3 question (P028, P046). Read
+- [ ] **Rule R5 on the 134 earlier papers (checked 2026-12-22, suggestions only):** 117 keep, 7 lean exclude (all excluded by you 2026-12-22, after reading them), 8 to discuss (P004, P005, P007, P023, P048, P055, P070, P084), 2 with an EC3 question (P028, P046). Read
   `screening/R5_CHECK_134.md`, decide in `screening/r5_check_134.csv`. After deciding, run
-  `scripts/apply_r5_exclusions.py`, then update the counts. Sec. 4.3 has a TODO for the 16 open papers.
+  `scripts/apply_r5_exclusions.py`, then update the counts. Sec. 4.3 has a TODO for the 10 open papers.
 - [x] **Independent AI review of the 17 papers:** `screening/independent_review/COMPARISON.md`; described in Sec. 4.3 and the AI declaration (draft).
 - [ ] **AI declaration, addition:** a paragraph on the recheck and the AI review was drafted by Claude. Check it and reword it.
 - [ ] **AI declaration** (2 TODOs): check each statement, put it in your own words, and say how you reviewed the AI-drafted text.
