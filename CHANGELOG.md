@@ -409,4 +409,5 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 - New sheets (`scripts/document_decisions.py`): Decision Rules (IC2 wording, SE-origin rule, R1-R5), Tier-2 Screening (888 candidates),
   Decision Log (75 entries with AI suggestion, author decision and reason).
 - IC3 and IC4 in General Info now match the wording in the paper; the source note in Excluded Studies pointed to a file that does not exist.
-- Open: KAMAC ("A Knowledge-driven Adaptive Collaboration of LLMs ...") is listed twice in Excluded Studies (database search and Tier 1, both EC1).
+- Then removed a duplicate: KAMAC ("A Knowledge-driven Adaptive Collaboration of LLMs ...") was listed twice in Excluded Studies (database search and
+  Tier 1, both EC1). The database row is kept, as for Mosaic. Excluded 164 -> 163 (EC1 63 -> 62); corpus unchanged at 133.
