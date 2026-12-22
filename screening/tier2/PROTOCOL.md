@@ -177,3 +177,31 @@ v3 re-screened the 294 v2 Include/Maybe records (`ai_labels_v3_stage2.csv`): Inc
 On the calibration sample v3 kept 4 of the author's 5 Include/Maybe records (it excluded T587 MAD-Fact as
 evaluation-focused), so recall is 4/5 = 80%, below the 95% threshold. It still flags 14 of the 21 records the
 author excluded and v2 flagged. v3 is therefore **not** adopted as a filter; v2 remains the screening basis.
+
+## Full author screening of Tier 2 (export of 22 December 2026)
+
+The author screened all 815 records in the app, title first and then abstract, starting blank and with no AI
+labels shown. Decisions: `author_screening_full.csv`; approved records: `author_approved.csv`.
+
+| Stage | In | Excluded | Kept |
+|---|---|---|---|
+| Title | 815 | 705 | 110 (109 Include, 1 Maybe) |
+| Abstract | 110 | 76 | 34 |
+
+- One of the 34 is a duplicate: T818 NetSafe is already in the corpus as P057. This leaves 33 new candidates.
+- These are title/abstract decisions. Full-text screening has not been done.
+
+AI labels against the 34 approvals (Include or Maybe counts as kept by the AI):
+
+| Run | Kept by AI | Recall |
+|---|---|---|
+| v1 | 31/34 | 91% |
+| v2 | 27/34 | 79% |
+| v3 | 26/34 | 76% |
+
+No run reaches the 95% threshold on the full set. v2 missed T055, T074, T146, T420, T445, T447 and T863.
+
+Author consistency on the 80 calibration records, screened twice: 77 of 80 same outcome (Cohen's kappa 0.56).
+Of the 5 kept in the calibration, T419 and T824 were kept again; T232 was excluded by title, and T587 and T702
+by abstract. The two rounds differ in method: the calibration showed the abstract for every record, while this
+round excluded by title first. The original calibration decisions are unchanged.
