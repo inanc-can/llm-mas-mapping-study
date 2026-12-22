@@ -326,3 +326,8 @@ Batch 4 (22 December 2026): T236 RQ4-a, T638 RQ4-a, T019 RQ4-a, T824 RQ4-c. T019
 assistant proposed RQ4-a (its main contribution is a robustness benchmark, like T638), and the author agreed.
 Batch 5 (22 December 2026): T421 RQ4-b, T199 RQ4-b, T521 RQ4-b. The author changed T421 from the draft RQ4-c to RQ4-b and
 agreed with the other two.
+Batch 6 (22 December 2026): T330 RQ4-d, T379 RQ4-d, T419 RQ4-d. The author agreed with all three drafts.
+
+Result: the sub-category of all 22 papers is confirmed by the author: RQ1 2, RQ2 3, RQ3 6, RQ4 11. Three drafts changed during
+the review: T597 and T019 (proposed by the AI assistant, author agreed) and T421 (author's change). The batches showed the
+sub-categories and reasons, not the keywords, so the keywords are still AI drafts that the author has not reviewed.
