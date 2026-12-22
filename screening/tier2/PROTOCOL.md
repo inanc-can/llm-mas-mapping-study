@@ -296,3 +296,22 @@ forced. The keywords in `fulltext_36.csv` were redrafted by the AI assistant (Cl
 sub-categories already existed at that point, so rule 6 was not followed for this set. The author reviews keywords and
 coding in 11 batches of two papers. Corpus keywords are unchanged. The alternative sub-category of T368 was changed from
 RQ2-b to RQ2-c.
+
+**Attribute rules for the Tier 2 papers (22 December 2026, approved by the author).** Based on Petersen et al. 2008 (Sec. 2.4-2.5)
+and 2015 (Sec. 5.1.3, Table 7, Fig. 19).
+
+- Research type (2015, Table 7): Evaluation Research = used in practice and empirically evaluated; Validation Research =
+  empirically evaluated but not used in practice; Solution Proposal = new solution without an empirical evaluation;
+  Philosophical Paper = conceptual framework, no evaluation; Opinion Paper = opinion only; Experience Paper = the authors'
+  experience from practice, without an evaluation.
+- Research method: must be consistent with the research type (2015, Fig. 19). If a paper uses several, code the main one.
+- Venue, year and document type: those of the published version if there is one, otherwise the arXiv preprint.
+- DOI: the publisher's; the arXiv DOI for preprints; blank if a published paper has none.
+- Sub-category: one main sub-category per paper, from its keywords.
+- A short reason is recorded for the research type and method, and for the sub-category (2008, Sec. 2.5).
+
+All 22 papers are coded Validation Research and Experiment/Simulation. The AI assistant (Claude) drafted the values and
+reasons from the full texts; the sub-categories stay drafts until the author has reviewed them in batches. This is one draft
+and one review, not two independent codings. T419 (ICLR 2026) and T749 (ICLR 2025) were confirmed on OpenReview.
+Open: P041 and P084 (Philosophical Paper with an empirical method), the ten Solution Proposals coded Prototyping, and the two
+labels "Article" / "Journal Article" in the 112-paper corpus have not been checked against these rules.
