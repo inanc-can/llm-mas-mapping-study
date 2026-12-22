@@ -339,3 +339,8 @@ Batch 2 (22 December 2026): T749, T700, T554, T059, T617, T094. The AI assistant
 phrases), and the author agreed.
 Batch 3 (22 December 2026): T236, T638, T019, T421, T199, T521. The AI assistant proposed changes to T638, T199 and T521 (too
 general, repeated, or taken from earlier work), and the author agreed.
+Batch 4 (22 December 2026): T824, T330, T379, T419, T100. The AI assistant proposed changes to T824, T330 and T379 (repeated or
+not specific enough), and the author agreed.
+
+Result: the keywords and the sub-category of all 22 papers are now confirmed by the author. This replaces the statement above
+that the keywords had not been reviewed.
