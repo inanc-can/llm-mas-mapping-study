@@ -25,7 +25,7 @@ P01-P17; these numbers are not the study IDs P001-P134.
 | P16 | PRIV | PrivAct | Exclude IC2 (low, borderline) | Exclude IC2 | not confirmed |
 | P17 | SHAD | Shadows in the Code | Exclude EC1 (medium, borderline) | Exclude EC1 | not confirmed |
 
-**After this review** the author confirmed: FlowSteer and IP Leakage Attacks stay excluded (reason still to be stated).
+**After this review** the author confirmed: FlowSteer and IP Leakage Attacks stay excluded under IC2; the reasons are in `../FULLTEXT_SCREENING_17.md`.
 
 ## Agreement
 
