@@ -1,9 +1,17 @@
 # Full-text screening of 17 earlier exclusions: suggestions
 
 Written by Claude (AI assistant) on 2026-12-22 for the author's decisions, revised the same day for rule R5.
-**Nothing here is a screening decision.** Record decisions in the `author_*` columns of
-`fulltext_screening_17.csv`; they are empty. This replaces the suggestions for R16-R28 in `rq4d_rescreen.csv`,
+**The suggestions are not screening decisions.** Decisions are in the `author_*` columns of
+`fulltext_screening_17.csv`. This replaces the suggestions for R16-R28 in `rq4d_rescreen.csv`,
 which is left unchanged.
+
+## Author decisions so far (2026-12-22)
+
+- **Include (7):** R16, R19, R20, R22, R24, R25, R26. Sub-categories and keywords still to be confirmed by the author.
+- **Exclude (2):** FlowSteer and IP Leakage Attacks, against the suggestion below. Reason still to be stated by the author.
+- **Not yet confirmed (8):** R17, R18, R21, R23, R27, R28, PrivAct, Shadows in the Code. They remain excluded as before.
+
+The suggestions below are kept as written before these decisions. The data and the paper are not updated yet.
 
 ## Rule R5: new contribution (decided by the author, 2026-12-22)
 
