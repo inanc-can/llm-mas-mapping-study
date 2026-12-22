@@ -24,9 +24,7 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
 - [ ] **AI declaration** (2 TODOs): check each statement, put it in your own words, and say how you reviewed the AI-drafted text.
 - [ ] **Text drafted by Claude to reword:** 16 passages, each marked in the LaTeX source. Search for `>>> REWRITE`; `<<< END REWRITE` closes it.
   The markers are comments, so they do not show in the PDF. Delete them as you go (`scripts/strip_latex_comments.py` removes any left over).
-- [ ] **Four borderline exclusions printed in Appendix B** (Key Decision-Makers, Personality-Aware, Information Propagation Effects, When
-  collaboration fails): decided before IC2 was clarified and never rechecked. Two are excluded for being an analysis or an attack study, but
-  the current rule accepts new evidence, and IC2 now names security. Recheck them, or keep them; Sec. 4.6 and the appendix say they were not rechecked.
+- [x] **Four borderline exclusions in Appendix B:** kept excluded without a recheck (author decision 2026-12-22). The paper says so.
 - [x] **Layout:** test build of the TUM package 2026-12-22, 46 pages, no errors, no undefined references.
 - **TUM LaTeX:** `sh scripts/make_tum_latex_zip.sh` writes `tum_latex/MAS_mapping_study.zip`. Once you edit there, that copy is the current one.
 

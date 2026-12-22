@@ -14,6 +14,7 @@ holds the exact diffs; this file is the human-readable summary.
   of RQ4, Conclusion, AI declaration (draft). All are AI drafts for the author to reword, marked `>>> REWRITE` in the source.
 - Corrected facts: 46 (not 45) snowball candidates are in the corpus; two (not one) of the 20 seeds were later excluded; the Method and the AI
   declaration now state the AI's part in the keywording as recorded in `data/iteration_log.md`.
+- The four borderline exclusions in Appendix B stay excluded (author decision); recorded in the Decision Log (75 -> 79 entries).
 - New limitation: the contribution rule was checked against all included studies but only 17 earlier exclusions.
 - Layout: criteria split into two tables, screening figure no longer overlaps. New `scripts/make_tum_latex_zip.sh` for ShareLaTeX @ TUM.
 

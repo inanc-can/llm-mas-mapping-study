@@ -98,6 +98,12 @@ def main():
             res, why = outcome(r["title"], r["author_decision"])
             add("Check of 134 included studies (rule R5)", r["id"], r["title"], r["suggestion"], r["author_decision"], res,
                 why or r["author_reason"])
+    for start in ("Key Decision-Makers in Multi-Agent Debates", "Personality-Aware Multiagent Large Language Models",
+                  "Understanding the Information Propagation Effects", "When collaboration fails"):
+        title = lookup(exc, start)[3]
+        res, why = outcome(title, "Exclude")
+        add("Borderline exclusions listed in Appendix B", None, title, "Suggested a recheck under the clarified IC2", "Exclude", res,
+            "Kept excluded by the author without a recheck. Reason recorded earlier: " + why)
     add("Coding change", "P070", lookup(inc, "SALLMA: A Software Architecture for LLM-Based Multi-Agent Systems")[1],
         "Solution Proposal, Prototyping", "Change", "Research type and method changed",
         "Validation Research -> Solution Proposal; Experiment/Simulation -> Prototyping. The paper presents an architecture with a proof "
