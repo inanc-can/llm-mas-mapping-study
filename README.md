@@ -51,6 +51,7 @@ scripts/
   add_recheck_studies.py        adds the 6 studies from the recheck of 17 earlier exclusions, updates their exclusion reasons
   apply_r5_exclusions.py        moves included studies the author excluded in the R5 check to the exclusions
   close_recheck.py              adds MAStitch (P141) and records the content reason for excluding Mosaic
+  document_decisions.py         rebuilds the workbook sheets Decision Rules, Tier-2 Screening and Decision Log
   check_report_numbers.py       checks the report's numbers against the workbook (no PDF build needed)
   summarize_rescreen.py         counts the targeted RQ4-d rescreen from the author decisions
   make_changes_pdf.sh           builds report/changes.pdf with changes since a commit marked (latexdiff)

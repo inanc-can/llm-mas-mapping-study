@@ -402,3 +402,11 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 - Mosaic (R23) stays excluded, against the AI suggestion. Criterion EC5 -> IC2, because rule R1 judges short papers on content; reason drafted by the AI assistant, accepted by the author.
 - Data (`scripts/close_recheck.py`): Excluded still 164 (EC5 8 -> 7, IC2 33 -> 34), recheck row 6 -> 7, log 150 rows. RQ4 35 -> 36, RQ4-c 5 -> 6.
 - Text: Sec. on the recheck, all counts, one sentence on MAStitch in the Results, AI declaration (three decisions against the AI suggestion).
+
+### 2026-12-22 — Workbook: all decisions documented (no decision or count changed)
+
+- Every full-text decision in the screening files was compared with the Included and Excluded Studies sheets: all match.
+- New sheets (`scripts/document_decisions.py`): Decision Rules (IC2 wording, SE-origin rule, R1-R5), Tier-2 Screening (888 candidates),
+  Decision Log (75 entries with AI suggestion, author decision and reason).
+- IC3 and IC4 in General Info now match the wording in the paper; the source note in Excluded Studies pointed to a file that does not exist.
+- Open: KAMAC ("A Knowledge-driven Adaptive Collaboration of LLMs ...") is listed twice in Excluded Studies (database search and Tier 1, both EC1).
