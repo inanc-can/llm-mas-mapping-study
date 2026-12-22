@@ -255,3 +255,8 @@ papers; the earlier text is in the git history. These are suggestions; no decisi
 | Borderline | T059 AgentAuditor (IC2) |
 | Keep, mild doubt | T094, T113, T199, T368, T379, T473, T521, T554, T700 |
 | Keep | T018, T019, T100, T236, T419, T421, T597, T617, T638, T749, T824 |
+
+**Third batch of author decisions (22 December 2026).** 2 included: T059 AgentAuditor and T330 StepFinder. Total so far:
+12 excluded, 3 included (T059, T330, T368), 21 open. For T059 the author agreed with this reasoning: a method that decides
+how agents' outputs become one joint answer counts as coordination. T330 was kept after discussing the conflict between
+Aegis (P093, included) and Who&When Pro and AgentFixer (excluded under IC2); that conflict is not resolved yet.
