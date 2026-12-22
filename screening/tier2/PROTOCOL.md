@@ -294,7 +294,7 @@ three only if a fourth would be filler; (2) between them, cover mechanism, metho
 meaning is the same; (6) keywords come before the sub-category, and a poor fit with the 22 sub-categories is noted, not
 forced. The keywords in `fulltext_36.csv` were redrafted by the AI assistant (Claude) to these rules; the draft
 sub-categories already existed at that point, so rule 6 was not followed for this set. The author reviews keywords and
-coding in 11 batches of two papers. Corpus keywords are unchanged. The alternative sub-category of T368 was changed from
+coding in six batches of three or four papers (planned as 11 batches of two). Corpus keywords are unchanged. The alternative sub-category of T368 was changed from
 RQ2-b to RQ2-c.
 
 **Attribute rules for the Tier 2 papers (22 December 2026, approved by the author).** Based on Petersen et al. 2008 (Sec. 2.4-2.5)
@@ -315,3 +315,6 @@ reasons from the full texts; the sub-categories stay drafts until the author has
 and one review, not two independent codings. T419 (ICLR 2026) and T749 (ICLR 2025) were confirmed on OpenReview.
 Open: P041 and P084 (Philosophical Paper with an empirical method), the ten Solution Proposals coded Prototyping, and the two
 labels "Article" / "Journal Article" in the 112-paper corpus have not been checked against these rules.
+
+**Coding review.** Confirmed codings are marked in the column "Coding confirmed by author" of `fulltext_36.csv`.
+Batch 1 (22 December 2026): T018 RQ1-b, T473 RQ2-b, T113 RQ2-d, T368 RQ2-d. The author agreed with all four drafts.
