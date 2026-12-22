@@ -10,7 +10,10 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
 - [ ] **4 Tier-1 exclusions to recheck against the clarified IC2** (TODO in Sec. 4.6). All four were excluded as "doesn't cleanly fit as a
   primary orchestration contribution": FlowSteer (planning-time attacks on multi-agent systems), IP Leakage Attacks Targeting LLM-Based
   Multi-Agent Systems, PrivAct (privacy training of agents), Shadows in the Code (software-development agents; EC1 may apply).
-- [ ] **13 earlier exclusions, R16-R28** (TODO in Sec. 4.6): decide them in `screening/rq4d_rescreen.csv`. Any inclusion changes the counts.
+- [ ] **17 earlier exclusions** (R16-R28 plus FlowSteer, IP Leakage Attacks, PrivAct, Shadows in the Code; TODO in Sec. 4.6):
+  decide them in `screening/fulltext_screening_17.csv`; reasons are in `screening/FULLTEXT_SCREENING_17.md`. Any inclusion changes the counts.
+  R17 and R23 need their full text first; R19 should be re-read. If papers are added, report that this second look covered mostly RQ4 topics.
+- [ ] **AI declaration, addition:** Claude read the main text of 14 of these 17 papers and suggested decisions (2026-12-22).
 - [ ] **AI declaration** (2 TODOs): check each statement, put it in your own words, and say how you reviewed the AI-drafted text.
 - [ ] **Text drafted by Claude to reword:** abstract; Results Sec. 5.3 (new sentences, all of RQ4); Method: Tier-2 screening, AI trial,
   coding/keyword rules, Sec. 4.6 additions; Discussion of RQ4; Conclusion.
