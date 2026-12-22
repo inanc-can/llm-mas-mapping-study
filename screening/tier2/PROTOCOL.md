@@ -241,3 +241,17 @@ method of T445 were changed. The include/exclude decisions are made by the autho
 | T001 Theater of Mind | No novel contribution to multi-agent systems |
 | T093 CoAgent | IC1 not met: agents need a shared goal |
 | T200 Intention-behavior consistency | Full text could not be obtained despite institutional access |
+
+**Second, critical AI reading (22 December 2026).** At the author's request, the AI assistant (Claude) read the complete
+extracted text (body, related work and appendices) of the 24 papers not excluded, and judged each one again against
+IC1-IC4, EC1-EC7 and earlier decisions on similar papers. Figures and some table numbers were lost in the text extraction.
+The columns "AI view", "Evidence from the full text" and "How much I read" in `fulltext_36.csv` were replaced for these 24
+papers; the earlier text is in the git history. These are suggestions; no decision was filled in or changed.
+
+| Suggestion | Papers |
+|---|---|
+| Exclude | T461 BlockA2A (IC2, also IC3), T543 GAMA (IC2) |
+| Lean exclude, precedents conflict | T330 StepFinder (IC2) |
+| Borderline | T059 AgentAuditor (IC2) |
+| Keep, mild doubt | T094, T113, T199, T368, T379, T473, T521, T554, T700 |
+| Keep | T018, T019, T100, T236, T419, T421, T597, T617, T638, T749, T824 |
