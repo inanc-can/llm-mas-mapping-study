@@ -19,7 +19,7 @@ All figures are checked against the values reported in STATUS.md.
 - [PASS] RQ3 seed count: got 5, expected 5
 - [PASS] RQ4 seed count: got 5, expected 5
 
-  (info) 19 of the 1010 snowball candidates appear in the final corpus, per title match against Supplementary_Materials.xlsx's Included Studies sheet. That sheet has no equivalent of the main workbook's Notes column, so the Tier-1-vs-later-backfill breakdown available when running against the full project workbook is not reproducible from this file alone.
+  (info) 41 of the 1010 snowball candidates appear in the final corpus, per title match against Supplementary_Materials.xlsx's Included Studies sheet. That sheet has no equivalent of the main workbook's Notes column, so the Tier-1-vs-later-backfill breakdown available when running against the full project workbook is not reproducible from this file alone.
 
 ## Not reproducible offline
 - Raw citing records before dedup (1126) and unique-after-dedup (1041): these are intermediate counts from the live Semantic Scholar retrieval and are not stored in the frozen JSON. They are documented in STATUS.md and can only be re-obtained via `--mode live` (which will now return a larger number, as the citation graph has grown).

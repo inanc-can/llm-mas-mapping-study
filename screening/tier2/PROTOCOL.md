@@ -344,3 +344,6 @@ not specific enough), and the author agreed.
 
 Result: the keywords and the sub-category of all 22 papers are now confirmed by the author. This replaces the statement above
 that the keywords had not been reviewed.
+
+**Added to the corpus (22 December 2026).** The 22 papers are P113-P134 in T-ID order (`scripts/add_tier2_studies.py`). The report draft
+counts 40 full texts: the 36 above plus the four rechecked papers excluded after reading (T027, T030, T393, T615).

@@ -20,14 +20,14 @@ report/
   main.tex, sections/*.tex   LaTeX source (Springer LNCS)
   llncs.cls, splncs04.bst    Springer LNCS class v2.26 and BibTeX style (from CTAN, CC BY 4.0)
   references.bib             bibliography
-  sections/included_studies.tex   Appendix A list S1-S112, generated from the workbook
+  sections/included_studies.tex   Appendix A list S1-S134, generated from the workbook
 
 data/
   Supplementary_Materials.xlsx    search results (3,176 records), title/abstract screening, screening funnel,
-                                  included studies (112) with coding, excluded studies (139) with reasons,
+                                  included studies (134) with coding, excluded studies (157) with reasons,
                                   classification scheme (22 sub-categories), keywording-log sample,
                                   rigor self-assessment
-  keywording_log_full.csv         complete per-paper keywording log (121 rows; publisher abstracts omitted)
+  keywording_log_full.csv         complete per-paper keywording log (143 rows; publisher abstracts omitted)
   iteration_log.md                record of every create / merge / split / rename decision in the scheme
   snowballing_candidates_full.json  frozen forward-snowballing yield (948 primary candidates + 62 surveys)
 
@@ -36,16 +36,19 @@ screening/
   TIER1_LINKS.md              decision for each of the 60 Tier-1 candidates
   rq4d_rescreen.csv           targeted rescreen of 28 failure-attribution / recovery candidates
   RQ4D_RESCREEN.md            how that rescreen was done
+  tier2/                      Tier-2 snowball screening: protocol, AI labels, author decisions, coding of the 36 full texts
 
 reports/
   snowballing_reproduction_report.md   output of regenerate_snowballing.py
-  rq4d_tier2_candidates.md             failure/recovery titles in the unscreened Tier-2 pool
+  rq4d_tier2_candidates.md             failure/recovery titles in the Tier-2 pool (compiled before it was screened)
 
 scripts/
   regenerate_snowballing.py     reproduces and checks the forward-snowballing numbers (Sec. 4.3)
   apply_version_of_record.py    codes publication years by version of record; prints Fig. 3/4 counts
   recode_exclusions.py          assigns each exclusion the criterion its written reason states
-  generate_included_list.py     writes Appendix A (S1-S112) from the workbook
+  generate_included_list.py     writes Appendix A (S1-S134) from the workbook
+  add_tier2_studies.py          adds the 22 Tier-2 studies and 18 exclusions to the workbook and keywording log
+  check_report_numbers.py       checks the report's numbers against the workbook (no PDF build needed)
   summarize_rescreen.py         counts the targeted RQ4-d rescreen from the author decisions
   make_changes_pdf.sh           builds report/changes.pdf with changes since a commit marked (latexdiff)
   strip_latex_comments.py       removes working-note comments from the LaTeX source
@@ -59,6 +62,7 @@ pip install -r requirements.txt
 python3 scripts/regenerate_snowballing.py              # replay + validate, offline and deterministic
 python3 scripts/apply_version_of_record.py --dry-run   # per-year and venue-type counts (Fig. 3, Fig. 4)
 python3 scripts/summarize_rescreen.py                  # targeted RQ4-d rescreen counts
+python3 scripts/check_report_numbers.py                # report text, tables and figures against the workbook
 ```
 
 Run from the repository root. `regenerate_snowballing.py --mode live` repeats the Semantic Scholar

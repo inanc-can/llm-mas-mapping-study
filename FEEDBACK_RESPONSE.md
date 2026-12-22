@@ -270,3 +270,15 @@ the project's status file had 31, a typo (its four counts summed to 92).
    used in this revision; to be rewritten once the AI policy (and the Tier-2 approach) is settled.
 4. **P7**: what it was meant to be.
 5. **Stage 1 date**: the 3 December target has passed.
+
+---
+
+## Update 22 December 2026: Tier-2 papers added (draft, 134 papers)
+
+This replaces the P1 numbers and the "lower bound" wording above; the sections above describe the 112-paper version on `main`.
+
+- All 815 undecided Tier-2 candidates were screened by the author: 110 kept by title, 34 by abstract, 33 without a duplicate; 7 earlier
+  exclusions rechecked; 40 at full text; **22 included**.
+- An AI pre-screen was tried and not used as a filter: it kept 76-91% of the papers the author approved, below the 95% target.
+- Facets RQ1/RQ2/RQ3/RQ4: 23/23/45/21 -> **25/26/51/32**. RQ4 is now the second largest facet. RQ4-d: 2 -> **5**.
+- Open for you: whether IC2 should name governance and failure handling; how to treat the 13 records in lists 2 and 3.

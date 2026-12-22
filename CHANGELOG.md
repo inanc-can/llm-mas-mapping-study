@@ -329,3 +329,17 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
   -before-suggestions-sheet, -before-kwlog-fill): the first 93 rows of Data Extraction (the database-search includes;
   rows 94-121 are the 17 snowball, 2 gap-check and 9 fill-down additions) give RQ1 23 / RQ2 25 / RQ3 32 / RQ4 13 = 93.
   STATUS.md's 31 was a typo (its counts summed to 92). Sec. 4.6 now says RQ3 grew from 32 to 45, as the checklist said.
+
+### 2026-12-22 — Draft of the 134-paper version (branch `tier2-ai-screening`, no PDF built)
+
+- Supervisor agreed to adding the Tier-2 papers (reported by the author). Corpus 112 -> 134; the 22 new studies are P113-P134 (S113-S134).
+- Data (`scripts/add_tier2_studies.py`): Included Studies +22; Excluded Studies 139 -> 157 (14 of the 36 full texts and the 4
+  rechecked List-1 papers); Classification Scheme, Screening Funnel, General Info and Summary updated; keywording log 121 -> 143 rows.
+- Facets 23/23/45/21 -> 25/26/51/32. RQ4 is no longer the smallest facet but the second largest. RQ4-d 2 -> 5.
+- Text: abstract, contribution 3, Results (all counts, figures, tables, facet paragraphs), Discussion of RQ4, Conclusion rewritten.
+  "Lower bound" and "Tier 2 not screened" statements removed. Method: Tier-2 screening with flow table, AI pre-screening trial,
+  coding and keyword rules, facet counts at three stages, bias checks. 19 new references. AI declaration extended (draft).
+- A first explanation for the growth of RQ4 (search string lacks its vocabulary) was dropped after checking the 22 titles and abstracts:
+  5 of 11 new RQ4 studies and 6 of 11 others have no orchestration term, so wording does not separate the facets.
+- `scripts/check_report_numbers.py` compares the report source with the workbook.
+- Open: see "134-paper draft" in AUTHOR_REVIEW.md.

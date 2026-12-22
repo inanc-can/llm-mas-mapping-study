@@ -3,6 +3,17 @@
 Items only you can decide or supply. Tick them off here; details are in `CHANGELOG.md`. Links and data for each: `DECISION_DATA.md`.
 Red `[TODO: …]` markers in the PDF show every placeholder still open in the paper.
 
+## 134-paper draft (branch `tier2-ai-screening`, 2026-12-22)
+- [ ] **IC2 wording** (TODO in Sec. 4.3): IC2 does not name governance, robustness, security or failure handling. Clarify it? Ask Habtom.
+- [ ] **Who&When Pro / AgentFixer out, Aegis / StepFinder / VerifyMAS in** (same TODO): one sentence that explains the difference.
+- [ ] **13 earlier exclusions, R16-R28** (TODO in Sec. 4.6): decide them in `screening/rq4d_rescreen.csv`. Any inclusion changes the counts.
+- [ ] **AI declaration** (2 TODOs): check each statement, put it in your own words, and say how you reviewed the AI-drafted text.
+- [ ] **Text drafted by Claude to reword:** abstract; Results Sec. 5.3 (new sentences, all of RQ4); Method: Tier-2 screening, AI trial,
+  coding/keyword rules, Sec. 4.6 additions; Discussion of RQ4; Conclusion.
+- [ ] **PDF not built yet:** page layout of the new tables and the funnel figure is unchecked.
+
+The RQ4-d items below about X/Y/Z are replaced by this section, except for rows R16-R28.
+
 ## Decisions and data
 - [ ] **RQ4-d rescreen (P1).** Fill `author_decision`, `author_subcategory`, `author_reason` for all 28 rows
   in `screening/rq4d_rescreen.csv` (see `screening/RQ4D_RESCREEN.md` and the full-text notes in

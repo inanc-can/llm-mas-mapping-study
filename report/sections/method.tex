@@ -230,6 +230,12 @@ provided in Table~\ref{tab:search-strings}.
   A study was included only if it met all Inclusion Criteria (IC1, IC2, IC3,
   IC4), not just one.
 
+  \todo{Author and supervisor: IC2 does not name governance, robustness,
+  security, or failure handling, although RQ4 covers them and 32 included
+  papers are coded RQ4. Decide whether to clarify IC2. Also state why
+  Who\&When Pro and AgentFixer were excluded under IC2 while Aegis,
+  StepFinder, and VerifyMAS were included.}
+
   Exclusion Criteria (EC1--EC7) aim to eliminate papers that do not
   contribute to the research questions, including vertical-domain
   applications, robotics, non-LLM reinforcement learning, single-agent
@@ -237,7 +243,8 @@ provided in Table~\ref{tab:search-strings}.
   are summarized in Table~\ref{tab:eligibility-criteria}. Following EC7,
   a study that exists as both a preprint and a peer-reviewed version is
   counted once: publication year and venue are coded by the version of
-  record as of 29 November 2026, and studies with no peer-reviewed version
+  record as of 29 November 2026 (22 December 2026 for the studies added
+  from Tier-2 snowballing), and studies with no peer-reviewed version
   by then are coded as preprints. Among the criteria, the
   EC1/IC2 boundary required the closest judgment.
 
@@ -280,7 +287,7 @@ provided in Table~\ref{tab:search-strings}.
     \node[box] (n3) at (0, 6.8)   {After title screening: 1{,}354};
     \node[box] (n4) at (0, 5.2)   {After abstract screening: 192};
     \node[box] (n5) at (0, 3.6)   {Full-text included: 93};
-    \node[box] (n6) at (0, 1.2)   {Final corpus: 112};
+    \node[box] (n6) at (0, 1.2)   {Final corpus: 134};
 
     \draw[->, thick] (n1) -- (n2);
     \draw[->, thick] (n2) -- (n3);
@@ -297,17 +304,18 @@ provided in Table~\ref{tab:search-strings}.
       \textbf{Corrections applied to the 93\\full-text includes:}\\[2pt]
       $-$8 \, keywording-pass re-read exclusions\\
       $+$9 \, fill-down-error reinstatements\\
-      $+$16 \, forward-snowballing inclusions\\
-      $+$2 \, gap check reclassifications\\[2pt]
-      $93 - 8 + 9 + 16 + 2 = 112$
+      $+$16 \, Tier-1 snowballing inclusions\\
+      $+$2 \, gap check reclassifications\\
+      $+$22 \, Tier-2 snowballing inclusions\\[2pt]
+      $93 - 8 + 9 + 16 + 2 + 22 = 134$
     };
     \draw[->, thick, dashed] (n5.east) -- ++(0.5,0) |- (side.west);
     \draw[->, thick, dashed] (side.south) |- ++(0,-1.0) -| (n6.east);
   \end{tikzpicture}
   \caption{Screening flow from the 3{,}176 imported records to the final
-  corpus of 112 studies. The main funnel (left) narrows monotonically to
-  93 full-text includes; the side panel (right) details the four
-  corrections -- three additive, one subtractive -- applied afterward to
+  corpus of 134 studies. The main funnel (left) narrows monotonically to
+  93 full-text includes; the side panel (right) details the five
+  corrections -- four additive, one subtractive -- applied afterward to
   reach the final count (Section~\ref{sec:method:selection}).}
   \label{fig:funnel}
   \end{figure}
@@ -333,19 +341,19 @@ provided in Table~\ref{tab:search-strings}.
   specific, uncertain, or boundary cases, rather than being used as a
   screening pipeline.
 
-  The final count of 112 studies included in the review was reached from
-  the 93 first-pass includes through four further corrections: a
+  The final count of 134 studies included in the review was reached from
+  the 93 first-pass includes through five further corrections: a
   keywording-pass re-read excluded 8 database-search studies on closer
   reading (four that did not meet IC2, one that did not meet IC1, two
   vertical-domain applications under EC1, and one duplicate journal
   version under EC7); a fill-down-error re-check reinstated 9
-  wrongly-excluded studies; forward snowballing added 16 studies, net of
-  one snowball inclusion that the same keywording pass excluded
-  (described in the next subsection); and a gap check reclassified 2
-  further studies. The gap check was a review of every full-text
+  wrongly-excluded studies; Tier-1 forward snowballing added 16 studies,
+  net of one snowball inclusion that the same keywording pass excluded; a
+  gap check reclassified 2 further studies; and Tier-2 forward snowballing
+  added 22 studies (both tiers are described in the next subsection). The gap check was a review of every full-text
   exclusion that lacked a recorded reason: while the missing reasons were
   added, two papers originally coded Exclude or Maybe were found to meet
-  the inclusion criteria and were reclassified as Include. Together, $93 - 8 + 9 + 16 + 2 = 112$; the
+  the inclusion criteria and were reclassified as Include. Together, $93 - 8 + 9 + 16 + 2 + 22 = 134$; the
   keywording-pass exclusions and the fill-down error are both discussed
   further as descriptive-validity threats in
   Section~\ref{sec:method:validity}.
@@ -376,21 +384,65 @@ provided in Table~\ref{tab:search-strings}.
   by two or more seed papers, which were screened individually according
   to the same inclusion and exclusion criteria used in the database search
   (Section~\ref{sec:method:selection}). Tier 2 encompasses the remaining
-  888 papers, each cited by only a single seed paper; these were
-  intentionally not screened. This choice was a deliberate limitation on
-  the scope, reflecting the diminishing marginal relevance of single-seed
-  citations relative to the effort required for screening.
+  888 papers, each cited by only a single seed paper. These were screened
+  later, after the Tier-1 studies had been classified, as described below.
 
-  \textbf{Outcome.} Screening of the 60 Tier-1 candidates yielded 17
+  \textbf{Tier-1 outcome.} Screening of the 60 Tier-1 candidates yielded 17
   inclusions and 43 exclusions under the same criteria applied throughout
   the review. One of the 17 -- TheBotCompany -- was subsequently excluded
   during the later keywording-pass re-read (Section~\ref{sec:method:selection}),
-  leaving 16 of the 60 Tier-1 candidates in the final corpus. A title
-  match of the full candidate pool against the final corpus finds 19
-  candidates: these 16, plus three single-seed (Tier-2) titles that
-  entered the corpus through the database search (two in the
-  fill-down-error reinstatement and one in the gap check) and also appear
-  in the snowball pool.
+  leaving 16 of the 60 Tier-1 candidates in the final corpus.
+
+  \textbf{Tier-2 screening.} Of the 888 Tier-2 candidates, 73 had already
+  been decided earlier in the review: 65 at title or abstract screening, 5
+  at full text, and 3 were already included. The remaining 815 were screened
+  against the same criteria, first by title and then by abstract
+  (Table~\ref{tab:tier2-flow}). A reason was recorded for each exclusion at
+  full text, but not at the title and abstract stages.
+
+  \begin{table}[htbp]
+  \centering
+  \small
+  \caption{Screening of the Tier-2 snowball candidates.}
+  \label{tab:tier2-flow}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.62\linewidth} r r r@{}}
+  \toprule
+  \textbf{Stage} & \textbf{In} & \textbf{Out} & \textbf{Kept} \\
+  \midrule
+  Already decided earlier in the review & 888 & 73 & 815 \\
+  Title screening & 815 & 705 & 110 \\
+  Abstract screening & 110 & 76 & 34 \\
+  Duplicate of an included study & 34 & 1 & 33 \\
+  Earlier exclusions rechecked ($+$7) and full-text screening & 40 & 18 & 22 \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+
+  Seven candidates that had been excluded by title or abstract were
+  returned to full-text screening. They came from a separate list of 15
+  Tier-2 titles on failure attribution, fault injection, fault tolerance, or
+  recovery, compiled earlier to examine sub-category RQ4-d. Three of the
+  seven were included and four were excluded. The 18 full-text exclusions
+  were made because IC1 (5) or IC2 (8) was not met, under EC2 (2) or EC4 (2),
+  and in one case because the full text could not be obtained.
+
+  A title match of the full candidate pool against the final corpus finds
+  41 candidates: the 16 Tier-1 and 22 Tier-2 inclusions, plus the three
+  Tier-2 titles that entered the corpus through the database search (two in
+  the fill-down-error reinstatement and one in the gap check).
+
+  \textbf{AI pre-screening trial.} Before the Tier-2 screening, a large
+  language model (Claude Opus 5.5) labelled all 815 records from title and
+  abstract, using three successive versions of a prompt. The aim was to
+  reduce the number of records to read, on the condition that the model kept
+  at least 95\% of the papers the author would keep. The trial did not meet
+  this condition. Against the 34 records that the author approved by title
+  and abstract, the three versions kept 31 (91\%), 27 (79\%), and 26
+  (76\%). The labels were therefore not used as a filter, and the author
+  screened all 815 records. The screening tool did not show the labels, but
+  the author had seen part of them while revising the prompt. The protocol,
+  the prompts, all labels, and the author's decisions are in
+  \texttt{screening/tier2/}.
 
   \textbf{Backward Snowballing.} Backward snowballing was deprioritized.
   The corpus is restricted to studies published from 2023 onward (IC4),
@@ -401,7 +453,7 @@ provided in Table~\ref{tab:search-strings}.
 \subsection{Data Extraction}
 \label{sec:method:extraction}
 
-Each of the 112 included papers was coded using a standardized extraction
+Each of the 134 included papers was coded using a standardized extraction
 schema consisting of four fields: Venue, Research Type, Research
 Method, and the corresponding Research Question. Petersen et
 al.~\cite{petersen2015} (\S5.1.3) recommend venue, research type, and
@@ -433,8 +485,17 @@ the two are hard to separate (most studies run their system on
 benchmarks or in simulated multi-agent settings), and an earlier split
 into two categories was not applied consistently.
 
+For the 22 Tier-2 studies, these rules were written out in more detail
+before coding, following Petersen et al.~\cite{petersen2008,petersen2015}:
+the research method had to be consistent with the research type, a paper
+using several methods was coded by its main one, and a short reason was
+recorded for the research type and method and for the sub-category. An AI
+assistant drafted the values and reasons from the full texts. The author
+reviewed each paper and confirmed or changed the draft; three
+sub-categories changed during this review.
+
 Data extraction was conducted for every paper that passed full-text
-screening. Consequently, all 112 entries in the post-screening record
+screening. Consequently, all 134 entries in the post-screening record
 correspond to a row in the extraction record.
 
 \subsection{Analysis and Classification}
@@ -452,7 +513,8 @@ the SMS guidelines~\cite{petersen2015} (\S5.1.3). For this study, the
 method was applied as a five-step procedure. First, each paper's
 abstract was open-coded; when the abstract was insufficient to identify
 the paper's contribution, the full text was consulted, which was
-necessary for 10 papers (approximately 9\% of the corpus).
+necessary for 10 of the first 112 papers. For the 22 Tier-2 studies, the
+full text was used throughout.
 Second, 2--4 keywords describing the paper's contribution or mechanism
 were extracted for each paper. Third, keywords were pooled separately
 within each of the four RQ facets. Fourth, the pooled keywords were
@@ -463,6 +525,19 @@ which sub-category counts were calculated. An AI assistant was used as a
 brainstorming tool during this coding process, suggesting candidate
 keyword clusters and naming conventions for the author to accept, reject,
 or revise, rather than conducting an independent coding pass.
+
+The scheme was derived from the first 112 papers. The 22 Tier-2 studies
+were then assigned to it, and none of them required a new sub-category. For
+these studies, the keyword rules were made more specific: four keywords
+per paper (three if a fourth would add nothing) that together cover the
+mechanism, the method, the problem, and what is distinctive; two to four
+words and one idea each; no generic terms or benchmark names; and an
+existing phrase reused where the meaning is the same. The AI assistant
+drafted these keywords, and the author reviewed all of them and agreed
+to changes for 11 of the 22 papers. In
+contrast to the first 112 papers, a draft sub-category already existed when
+the keywords were written, so the keywords of these 22 studies did not
+shape the scheme.
 
 Clustering was constrained along one dimension only, the paper's
 mechanism, to keep sub-categories comparable across RQs. Each RQ facet was
@@ -493,7 +568,7 @@ Table~\ref{tab:classification-schema}.
 \small
 \caption{The two-level classification schema: each RQ facet (Level 1,
 fixed a priori), a worked example paper, one illustrative Level-2
-sub-category, and the paper count per facet (n=112).}
+sub-category, and the paper count per facet (n=134).}
 \label{tab:classification-schema}
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.26\linewidth} >{\raggedright\arraybackslash}p{0.24\linewidth} >{\raggedright\arraybackslash}p{0.32\linewidth} r@{}}
 \toprule
@@ -504,28 +579,28 @@ RQ1 -- Execution topologies \& structural paradigms &
 Static / hand-designed architecture &
 A Large Language Model-Enabled Multi-Agent Collaboration Method for
 Complex Task Solving &
-23 (21\%) \\
+25 (19\%) \\
 \addlinespace
 
 RQ2 -- Coordination, state-sharing \& modular memory &
 Memory architectures &
 A Hybrid, Multi-Layered Memory Architecture for Collaborative Reasoning
 in Multi-Agent Systems &
-23 (21\%) \\
+26 (19\%) \\
 \addlinespace
 
 RQ3 -- Dynamic routing, adaptive control \& negotiation &
 Debate dynamics \& failure modes &
 ``Tipping the Balance'': Human Intervention in Large Language Model
 Multi-Agent Debate &
-45 (40\%) \\
+51 (38\%) \\
 \addlinespace
 
 RQ4 -- Governance, observability, verification \& recovery &
 Trust, verification \& accountability infrastructure &
 A Trustworthy Agentic Multi-LLM Network: Challenges, Solutions, and a
 Use Case &
-21 (19\%) \\
+32 (24\%) \\
 
 \bottomrule
 \end{tabular}
@@ -533,11 +608,11 @@ Use Case &
 \vspace{2pt}
 {\footnotesize Each facet resolves into 4--8 Level-2 sub-categories (22
 total: RQ1~4, RQ2~5, RQ3~7, RQ4~6); the sub-category shown per facet here
-is illustrative, not exhaustive. Validation Research accounts for 88\% of
-the full corpus (n=112).}
+is illustrative, not exhaustive. Validation Research accounts for 90\% of
+the full corpus (n=134).}
 \end{table}
 
-The complete keywording log (all 121 rows, including the nine papers
+The complete keywording log (all 143 rows, including the nine papers
 excluded in the keywording pass: eight from the database search and one
 snowball inclusion; \texttt{keywording\_log\_full.csv}) and the iteration log
 recording every merge, split, and rename decision
@@ -553,7 +628,7 @@ validity typology for mapping studies (\S3.6) \cite{petersen2015} has
 been used, and the results are documented here.
 
 Descriptive Validity -- if the data was recorded accurately -- A uniform
-coding scheme was conducted by a single screener on 112 papers. The main
+coding scheme was conducted by a single screener on 134 papers. The main
 threat here was a spreadsheet fill-down error that mis-tagged
 approximately 34 exclusion reasons and hid 9 wrongly-excluded papers
 (Section~\ref{sec:method:selection}); this was caught by a manual
@@ -576,8 +651,15 @@ independent teams applying the same classification scheme were found, in
 a separate replication study, to agree with each other only 33\% of the
 time \cite{petersen2015,wohlin2013} -- an external benchmark on
 inter-team reliability, not a measurement of this study's own screening.
-Also, snowballing missed the Tier-2 papers, which were left unscreened by
-deliberate choice (Section~\ref{sec:method:snowballing}). The written
+The only reliability data available come from one reviewer: 80 Tier-2
+records were screened twice, and 77 received the same outcome (Cohen's
+$\kappa = 0.56$). The two rounds differed in procedure, since the first
+showed the abstract of every record and the second excluded by title first.
+For the 22 Tier-2 studies, an AI assistant read the full texts and gave its
+view on inclusion before the author's final decisions, and it drafted the
+coding that the author then reviewed. This is one draft and one review, not
+two independent codings, and the drafts may have influenced the author. The
+written
 IC3/EC3 decision rule (Section~\ref{sec:method:selection}) was confirmed
 against the exclusion side only: no included paper in the final corpus
 specifically tests the hybrid case of an LLM-led coordinator invoking a
@@ -591,40 +673,67 @@ from IEEE Xplore, the ACM Digital Library, and Scopus. Separately, IC2
 deliberately scoped the review to papers contributing a generalizable
 orchestration mechanism, rather than vertical applications.
 
-Four further limitations affect coverage. First, the third facet of the
+Five further limitations affect coverage. First, the third facet of the
 search string contains no term for memory, communication, governance,
 verification, failure, or security, so RQ2 and RQ4 papers were found
-only when they also used a coordination word; this under-samples exactly
-the facets that the map reports as smaller. Second, the databases
+only when they also used a coordination word; this may under-sample these
+two facets. Second, the databases
 returned only 7 records dated 2023 out of 3,176, and widely used
 frameworks such as AutoGen, MetaGPT, ChatDev, and CAMEL are not in the
 corpus, so the absence of 2023 papers describes the search rather than
 the field. Third, 13 of the 20 snowball seeds had fewer than 10 citations
 at retrieval time, which limits how much forward snowballing could
-recover, and one seed was later excluded from the corpus. Fourth, each
+recover, and one seed was later excluded from the corpus. Fourth, 705 of
+the 815 Tier-2 candidates were excluded by title alone, and the recheck of
+seven title and abstract exclusions led to three inclusions, so further
+relevant papers may have been missed at this stage. Fifth, each
 paper was assigned to exactly one facet and one sub-category, so papers
 that contribute to two facets are counted only under their primary
 contribution.
 
 Interpretive validity -- if the conclusions are reasonable given the
-results -- facet shares depend on how far the search is pushed: between the
-93-paper database-search stage and the final corpus, RQ4 grew from 13 to
-21 papers and RQ3 from 32 to 45, while RQ1 stayed at 23. The RQ facets
-themselves were fixed a priori (Section~\ref{sec:method:rq}); only their
-shares depend on the search. The same applies to the
-RQ4-d count of 2 papers: it is a lower bound produced by the search
-string and the screening decisions, since the unscreened Tier-2 pool
-contains at least 15 further candidate titles on failure attribution or
-recovery. To size this gap, a targeted rescreen was run after the main
-classification: 28 candidates --- 15 Tier-2 titles on failure
-attribution, fault injection, fault tolerance, or recovery; 6
-abstract-stage exclusions whose titles match RQ4-d; and 7 Tier-1
-exclusions on governance, failure tracing, or recovery --- were screened
-against IC1--IC4 and EC1--EC7, with a reason recorded for every decision
-(\texttt{screening/rq4d\_rescreen.csv}). Because only failure- and
-governance-related candidates were rescreened, the results are reported
-separately and are not added to the 112-paper map, whose facet shares
-would otherwise be biased toward RQ4.
+results -- facet shares depend on how far the search is pushed.
+Table~\ref{tab:facet-stages} shows the facet counts at three stages. RQ4
+grew from 13 to 32 papers and RQ3 from 32 to 51, while RQ1 and RQ2 hardly
+changed. After the database search, RQ4 was the smallest facet; in the
+final corpus it is the second largest. The RQ facets themselves were fixed
+a priori (Section~\ref{sec:method:rq}); only their shares depend on the
+search.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Facet counts at three stages of the search. The second stage also
+includes the corrections in Fig.~\ref{fig:funnel}.}
+\label{tab:facet-stages}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.40\linewidth} r r r r r@{}}
+\toprule
+\textbf{Stage} & \textbf{RQ1} & \textbf{RQ2} & \textbf{RQ3} & \textbf{RQ4} & \textbf{Total} \\
+\midrule
+Database search & 23 (25\%) & 25 (27\%) & 32 (34\%) & 13 (14\%) & 93 \\
+After corrections and Tier 1 & 23 (21\%) & 23 (21\%) & 45 (40\%) & 21 (19\%) & 112 \\
+After Tier 2 (final corpus) & 25 (19\%) & 26 (19\%) & 51 (38\%) & 32 (24\%) & 134 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Two sources of bias toward RQ4 were checked. First, each facet supplied
+five of the 20 snowball seeds, which gives RQ4 more weight than it has in
+the database results. The RQ4 seeds did not dominate the Tier-2 pool,
+however: they supplied 123 of the 815 screened candidates (15\%) but 10 of
+the 22 inclusions. Second, the three studies that entered through the
+recheck of failure-related titles are all RQ4 studies. Without them, RQ4
+would hold 29 of 131 papers (22\%) and would still be the second largest
+facet. The RQ4-d count of 5 papers remains sensitive to the search, because
+the search string has no failure or recovery terms and because the full
+text of one further candidate on failure attribution could not be
+obtained.
+
+One check is still open. Thirteen earlier exclusions on governance,
+failure attribution, or recovery (six at the abstract stage of the database
+search and seven in Tier 1) were listed for a second look
+(\texttt{screening/rq4d\_rescreen.csv}). \todo{Author: decide these 13
+records. Any inclusion changes the counts in this paper.}
 
 This assessment was conducted with Petersen et al.'s own rigor rubric
 (\S5.4), fulfilled 8 of 11 criteria, and applied 14 of 26 documented
