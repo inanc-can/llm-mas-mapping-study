@@ -1,7 +1,8 @@
 # Check of the 134 earlier included papers against rule R5 (2026-12-22)
 
 **Author decisions so far:** all seven "lean exclude" papers (P016, P033, P044, P047, P052, P067, P077) excluded under IC2 on 2026-12-22, after
-the author read their full texts; the corpus went from 140 to 133. The 8 papers to discuss and the 2 with an EC3 question are open.
+the author read their full texts; the corpus went from 140 to 133. P028 excluded under IC3 on the same day (no LLM coordinates the system), 133 to 132.
+The 8 papers to discuss and P046 (EC3 question) are open.
 
 Suggestions by an AI assistant (Claude), as written before these decisions. Decide in `r5_check_134.csv`
 (columns `author_decision`, `author_reason`), which also gives a one-line reason for every paper.

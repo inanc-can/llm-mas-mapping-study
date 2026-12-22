@@ -21,8 +21,11 @@ from add_tier2_studies import append, header, read
 
 WORKBOOK = DATA_DIR / "Supplementary_Materials.xlsx"
 KWLOG = DATA_DIR / "keywording_log_full.csv"
-GROUP = "F. Included studies excluded in the check against rule R5 (2026-12-22)"
-STAGE = "Correction: check of included studies against rule R5"
+GROUP = "F. Included studies excluded in the check of included studies (2026-12-22)"
+STAGE = "Correction: check of included studies"
+OLD_GROUP = "F. Included studies excluded in the check against rule R5 (2026-12-22)"
+OLD_STAGE = "Correction: check of included studies against rule R5"
+LABEL = {**LABEL, "IC3": "Inclusion criterion not met: no LLM agent coordinates the system"}
 BEFORE = "93 - 8 + 9 + 16 + 2 + 22 + 6"
 
 
@@ -37,11 +40,15 @@ def main():
         print("Nothing to move.")
         return
 
-    moved = {}
+    for r in range(5, wx.max_row + 1):
+        if wx.cell(r, 1).value == OLD_GROUP:
+            wx.cell(r, 1).value = GROUP
+    moved, crit_of = {}, {}
     for i, r in sorted(todo, key=lambda t: -t[1]):
         reason = decided[i]["author_reason"]
         c = criterion(reason)
         moved[val(r, "Title").lower()] = i
+        crit_of[i] = c
         append(wx, [GROUP, c, LABEL[c], val(r, "Title"), str(val(r, "Year")), val(r, "Authors"),
                     val(r, "Venue (Source Title)"), val(r, "DOI"), f"{reason} ({i})"])
         ws.delete_rows(r)
@@ -50,6 +57,8 @@ def main():
     out = sum(1 for r in ex if wx.cell(r, 1).value == GROUP)
     assert n == 140 - out
     crit = collections.Counter(wx.cell(r, 2).value for r in ex)
+    late = collections.Counter(wx.cell(r, 2).value for r in ex if wx.cell(r, 1).value == GROUP)
+    parts = "; ".join(f"{k} not met {v}" for k, v in sorted(late.items()))
 
     ws["A1"] = f"Appendix A -- Included Studies (n={n})"
     note = " IDs missing from the sequence were excluded later (Excluded Studies, group F)."
@@ -69,13 +78,13 @@ def main():
     wf = wb["Screening Funnel"]
     last = wf.max_row
     assert wf.cell(last, 1).value == "Final corpus"
-    if wf.cell(last - 1, 1).value != STAGE:
+    if wf.cell(last - 1, 1).value not in (STAGE, OLD_STAGE):
         for k in range(1, 4):
             wf.cell(last + 1, k)._style = copy.copy(wf.cell(last, k)._style)
             wf.cell(last, k)._style = copy.copy(wf.cell(last - 1, k)._style)
         last += 1
-    for k, v in enumerate([STAGE, -out, f"Earlier included studies without a new contribution (IC2, rule R5): {out} excluded by the author "
-                           "(screening/R5_CHECK_134.md)"], 1):
+    for k, v in enumerate([STAGE, -out, f"Earlier included studies checked again, mainly for a new contribution (rule R5): {out} excluded by the "
+                           f"author ({parts}; screening/R5_CHECK_134.md)"], 1):
         wf.cell(last - 1, k).value = v
     for k, v in enumerate(["Final corpus", n, f"{BEFORE} - {out} = {n}"], 1):
         wf.cell(last, k).value = v
@@ -87,9 +96,10 @@ def main():
             row[2].value = type(row[2].value)(crit[a])
         elif isinstance(a, str) and a.startswith("Full-text-stage exclusion counts"):
             a = re.sub(r"\(\d+ total\)", f"({len(ex)} total)", a)
-            a = re.sub(r"IC1 not met \d+, IC2 not met \d+", f"IC1 not met {crit['IC1']}, IC2 not met {crit['IC2']}", a)
+            a = re.sub(r"IC1 not met \d+, IC2 not met \d+(, IC3 not met \d+)?",
+                       f"IC1 not met {crit['IC1']}, IC2 not met {crit['IC2']}, IC3 not met {crit['IC3']}", a)
             a = re.sub(r" The check of included studies.*$", "", a)
-            row[0].value = a + f" The check of included studies against rule R5 added {out}."
+            row[0].value = a + f" The check of included studies added {out} ({parts})."
     for row in wb["Summary"].iter_rows():
         if row[0].value == "Screening Funnel":
             row[1].value = re.sub(r"final \d+", f"final {n}", row[1].value)
@@ -99,7 +109,7 @@ def main():
         elif row[0].value == "Excluded Studies":
             row[2].value = f"{len(ex)} rows"
 
-    flag = lambda i: f"EXCLUDED 2026-12-22 (IC2, rule R5). Former ID {i}; not part of the corpus."
+    flag = lambda i: f"EXCLUDED 2026-12-22 ({crit_of[i]}{', rule R5' if crit_of[i] == 'IC2' else ''}). Former ID {i}; not part of the corpus."
     wk = wb["Keywording Log (Sample)"]
     kc = {c.value: c.column for c in wk[4]}
     for r in range(5, wk.max_row + 1):

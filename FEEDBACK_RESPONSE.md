@@ -291,3 +291,5 @@ topics, the paper says that RQ4's final share is likely too high relative to the
 **Then 139 papers.** APOLLO, a research platform without a new contribution, was excluded. Facets **25/26/51/37**.
 
 **Then 133 papers.** Six more papers without a new contribution were excluded. Facets **23/25/50/35**.
+
+**Then 132 papers.** One more study was excluded because no LLM coordinates its system (IC3). Facets **23/25/49/35**.

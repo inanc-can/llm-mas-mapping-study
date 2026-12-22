@@ -379,3 +379,9 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 - P033, P044, P047, P052, P067, P077 excluded under IC2 (rule R5) after the author read their full texts. All were Solution Proposals.
 - Excluded 157 -> 163. Facets 25/26/51/37 -> 23/25/50/35; RQ1-a 5 -> 3, RQ2-a 6 -> 5, RQ3-e 4 -> 3, RQ4-e 5 -> 4, RQ4-f 4 -> 3. Smallest cell now 3.
 - Validation Research 91% -> 95%; Sec. 4.3 says that the rule lowers the share of papers without an evaluation. 10 flagged papers still open.
+
+### 2026-12-22 — P028 excluded: 133 -> 132 papers (author decision)
+
+- Reason: IC3 not met. Linear prediction models with SPSA-based consensus coordinate the system; LLMs only execute tasks. It passes rule R5.
+- Excluded 163 -> 164 (first row under IC3). RQ3 50 -> 49, RQ3-b 8 -> 7. Workbook group F and the funnel row renamed to "check of included studies".
+- 9 flagged papers still open.
