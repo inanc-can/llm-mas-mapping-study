@@ -205,3 +205,8 @@ Author consistency on the 80 calibration records, screened twice: 77 of 80 same 
 Of the 5 kept in the calibration, T419 and T824 were kept again; T232 was excluded by title, and T587 and T702
 by abstract. The two rounds differ in method: the calibration showed the abstract for every record, while this
 round excluded by title first. The original calibration decisions are unchanged.
+
+**Recheck of 7 List-1 papers (22 December 2026).** Seven papers on the supervisor-derived List 1 that the author had
+excluded were rechecked against IC/EC (`RECHECK_7_LIST1.md`). The author included three (StepFinder, MAS-FIRE, PEAR) and
+kept four excluded after reading the full text. New candidates: 33 + 3 = 36. The recall figures above use the
+decisions made before this recheck.

@@ -37,3 +37,14 @@ Sources: abstracts, arXiv full-text HTML (targeted passages) and `../RQ4D_FULLTE
 3. **A related exclusion has a doubtful reason.** "Assessing and Enhancing the Robustness of LLM-Based Multi-Agent
    Systems Through Chaos Engineering" (CAIN 2025) is excluded under EC4 with the note "Single-Agent Generation",
    which does not fit its title. Including AgentChaos means rechecking it.
+
+## Author decisions (22 December 2026)
+
+| Decision | Papers |
+|---|---|
+| Include | T330 StepFinder, T236 MAS-FIRE, T638 PEAR |
+| Exclude, after the author read the full text | T393 Who&When Pro, T027 AgentChaos, T030 AgentFixer, T615 MTTR-A |
+
+The author differs from the AI proposal on Who&When Pro, AgentChaos and AgentFixer. The criterion for each of the
+four exclusions still has to be added by the author. The original screening decisions stay in
+`author_screening_full.csv`, with these in the `recheck_decision` column.
