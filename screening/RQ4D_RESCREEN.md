@@ -70,3 +70,6 @@ which supports the checklist's point that the out-of-protocol exclusions removed
   (Affects R01 StepFinder, R02 VerifyMAS, R16 FAMAS.)
 - **R4 Withdrawn papers.** A paper withdrawn by its authors is excluded under EC5 (not a valid primary record), with
   the withdrawal date and stated reason in the exclusion note. (Affects R27 GraphTracer.)
+- **R5 New contribution (2026-12-22).** A paper must add a new method or mechanism, new evidence about how multi-agent
+  systems behave, or a new measurement that leads to a conclusion. A tool that only combines known parts does not meet
+  IC2. Full wording and scope: `FULLTEXT_SCREENING_17.md`. (Affects R18 XAgen, possibly R23 Mosaic.)
