@@ -21,10 +21,10 @@ T023,Agent libOS: A Runtime Substrate for Capability-Controlled Self-Evolving LL
 T024,Agent Memory Below the Prompt: Persistent Q4 KV Cache for Multi-Agent LLM Inference on Edge Devices,2026,10.48550/arxiv.2603.04428,excluded,,,
 T025,Agent-Centric Social Trajectory Prediction: A Free Energy Principle Perspective,2026,10.48550/arxiv.2605.25748,excluded,,,
 T026,Agent-initiated socio-technical reconfiguration: a three-level taxonomy of autonomous AI governance and its recursive challenges,2026,10.3389/frai.2026.1881783,excluded,,,
-T027,AgentChaos: Chaos Engineering for Agent Systems via Programmatic Fault Injection,2026,10.1145/3832783.3837437,excluded,,Recheck 2026-12-22: excluded by the author after reading the full text; criterion to be added,excluded
+T027,AgentChaos: Chaos Engineering for Agent Systems via Programmatic Fault Injection,2026,10.1145/3832783.3837437,excluded,,"Recheck 2026-12-22, excluded at full text. IC2 not met: faults hit the LLM API, not agent coordination",excluded
 T028,AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators,2026,10.48550/arxiv.2605.08647,included,excluded,,
 T029,AgentDropoutV2: Optimizing Information Flow in Multi-Agent Systems via Test-Time Rectify-or-Reject Pruning,2026,10.48550/arxiv.2602.23258,excluded,,,
-T030,AgentFixer: From Failure Detection to Fix Recommendations in Agentic Systems,2026,10.1145/3786167.3788427,excluded,,Recheck 2026-12-22: excluded by the author after reading the full text; criterion to be added,excluded
+T030,AgentFixer: From Failure Detection to Fix Recommendations in Agentic Systems,2026,10.1145/3786167.3788427,excluded,,"Recheck 2026-12-22, excluded at full text. IC2 not met: mostly checks single prompts and outputs",excluded
 T031,Agentic AI-Enabled Solar-Powered High-Altitude Platforms for Sustainable SAGINs,2026,,excluded,,,
 T032,Agentic Automation Experiences—Rethinking the Interaction of Humans and AI Agents,2026,10.1145/3772363.3778732,excluded,,,
 T033,Agentic-SecPBFT: Agentic AI-Driven Proactive Security Framework for Wireless PBFT Consensus in Mobile Ad-Hoc Networks,2026,,excluded,,,
@@ -365,7 +365,7 @@ T389,When LLMs Team Up: A Coordinated Attack Framework for Automated Cyber Intru
 T390,When Planning Fails Despite Correct Execution: On Epistemic Calibration for LLM-Based Multi-Agent Systems,2026,10.48550/arxiv.2605.23414,excluded,,,
 T391,When Truth Is Distributed: Misinformation Derails Collective Fact Recovery in LLM-Based Multi-Agent Systems,2026,,excluded,,,
 T392,Who Flips? Self- and Cross-Model Counterarguments Reveal Answer Instability in LLMs,2026,10.48550/arxiv.2606.16011,excluded,,,
-T393,Who&When Pro: Can LLMs Really Attribute Failures in AI Agents?,2026,,excluded,,Recheck 2026-12-22: excluded by the author after reading the full text; criterion to be added,excluded
+T393,Who&When Pro: Can LLMs Really Attribute Failures in AI Agents?,2026,,excluded,,"Recheck 2026-12-22, excluded at full text. IC2 not met: covers agents in general, not specifically multi-agent systems",excluded
 T394,"Why Do LLMs Struggle in Strategic Play? Broken Links Between Observations, Beliefs, and Actions",2026,10.48550/arxiv.2605.00226,excluded,,,
 T395,Why Search When You Can Transfer? Amortized Agentic Workflow Design from Structural Priors,2026,10.48550/arxiv.2604.25012,excluded,,,
 T396,Алгоритм паралельно-послідовного завантаження цифрових ресурсів із контрольованою кількістю одночасних завантажень,2026,10.36930/40360116,excluded,,,
@@ -568,7 +568,7 @@ T611,Model Context Contracts - MCP-Enabled Framework to Integrate LLMs With Bloc
 T612,Model Context Contracts - MCP-Enabled Framework to Integrate LLMs With Blockchain Smart Contracts,2025,10.48550/arxiv.2510.19856,excluded,,,
 T613,Moloch's Bargain: Emergent Misalignment When LLMs Compete for Audiences,2025,10.48550/arxiv.2510.06105,excluded,,,
 T614,MOTIF: Modular Thinking via Reinforcement Fine-tuning in LLMs,2025,10.1109/icmla66185.2025.00140,excluded,,,
-T615,MTTR-A: Measuring Cognitive Recovery Latency in Multi-Agent Systems,2025,10.48550/arxiv.2511.20663,included,excluded,Recheck 2026-12-22: excluded by the author after reading the full text; criterion to be added,excluded
+T615,MTTR-A: Measuring Cognitive Recovery Latency in Multi-Agent Systems,2025,10.48550/arxiv.2511.20663,included,excluded,"Recheck 2026-12-22, excluded at full text. IC1 not met: no interacting LLM agents in the experiment",excluded
 T616,Multi-agent Architecture Search via Agentic Supernet,2025,10.48550/arxiv.2502.04180,excluded,,,
 T617,Multi-Agent Debate for LLM Judges with Adaptive Stability Detection,2025,10.48550/arxiv.2510.12697,included,included,,
 T618,Multi-Agent Deep Research: Training Multi-Agent Systems with M-GRPO,2025,10.48550/arxiv.2511.13288,excluded,,,

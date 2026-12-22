@@ -45,6 +45,14 @@ Sources: abstracts, arXiv full-text HTML (targeted passages) and `../RQ4D_FULLTE
 | Include | T330 StepFinder, T236 MAS-FIRE, T638 PEAR |
 | Exclude, after the author read the full text | T393 Who&When Pro, T027 AgentChaos, T030 AgentFixer, T615 MTTR-A |
 
-The author differs from the AI proposal on Who&When Pro, AgentChaos and AgentFixer. The criterion for each of the
-four exclusions still has to be added by the author. The original screening decisions stay in
+The author differs from the AI proposal on Who&When Pro, AgentChaos and AgentFixer. The original screening decisions stay in
 `author_screening_full.csv`, with these in the `recheck_decision` column.
+
+| Excluded | Reason |
+|---|---|
+| T615 / R11 | IC1 not met: no interacting LLM agents in the experiment |
+| T030 / R08 | IC2 not met: mostly checks single prompts and outputs |
+| T027 / R06 | IC2 not met: faults hit the LLM API, not agent coordination |
+| T393 / R04 | IC2 not met: covers agents in general, not specifically multi-agent systems |
+
+The reasons were worded by the AI assistant and adopted by the author.
