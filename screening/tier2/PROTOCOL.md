@@ -286,3 +286,13 @@ independent comparison.
 
 Full-text exclusions by criterion: IC1 4 (T863, T420, T445, T093), IC2 5 (T146, T215, T001, T461, T543), EC2 2 (T074, T502),
 EC4 2 (T447, T055), full text not available 1 (T200). Total 14.
+
+**Keyword rules for the Tier 2 papers (22 December 2026, approved by the author).** The 112 corpus papers have 3 or 4
+keywords on contribution or mechanism; 32 of them join two or more ideas with " / ". For the 22 new papers: (1) four keywords,
+three only if a fourth would be filler; (2) between them, cover mechanism, method, problem and what is distinctive;
+(3) 2-4 words and one idea each, no "/"; (4) no generic terms or benchmark names; (5) reuse an existing phrase when the
+meaning is the same; (6) keywords come before the sub-category, and a poor fit with the 22 sub-categories is noted, not
+forced. The keywords in `fulltext_36.csv` were redrafted by the AI assistant (Claude) to these rules; the draft
+sub-categories already existed at that point, so rule 6 was not followed for this set. The author reviews keywords and
+coding in 11 batches of two papers. Corpus keywords are unchanged. The alternative sub-category of T368 was changed from
+RQ2-b to RQ2-c.
