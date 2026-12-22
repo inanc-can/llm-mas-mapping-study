@@ -15,9 +15,9 @@ leads to a conclusion. Known parts combined in one tool are not enough. The rule
 
 ## How far this check can be trusted
 
-- Most papers were judged from the **abstract**. For 8 papers, parts of the full text were read. For P085 and P110 no abstract was
+- Most papers were judged from the **abstract**. For 8 papers, parts of the full text were read, and P016 was read in full (text supplied by the author). For P085 and P110 no abstract was
   available, only the keywords in the keywording log.
-- Six of the seven "lean exclude" papers were judged from abstracts because no open full text was found. **Read their full text before excluding them.**
+- Five of the seven "lean exclude" papers (P044, P047, P052, P067, P077) were judged from abstracts because no open full text was found. **Read their full text before excluding them.**
 - One AI reader, no second opinion. The abstracts state what authors claim, so a "keep" means a contribution is claimed, not proven.
 - The rule was set after screening. If it is applied, it must be applied to all papers and reported as a change made afterwards.
 
@@ -25,7 +25,7 @@ leads to a conclusion. Known parts combined in one tool are not enough. The rule
 
 | Paper | Cell | Why | Argument against | Confidence | Read |
 |---|---|---|---|---|---|
-| **P016** [APOLLO: An Open Platform for LLM-Based Multi-agent Interaction Research](https://doi.org/10.1007/978-3-031-97177-8_10) | RQ3-e | A platform for building and trying multi-agent discussions. It combines known parts (several LLMs, consensus discussion, retrieval) and the abstract reports no finding. | The configurable discussion design could be called a contribution to research practice. | medium | abstract |
+| **P016** [APOLLO: An Open Platform for LLM-Based Multi-agent Interaction Research](https://doi.org/10.1007/978-3-031-97177-8_10) | RQ3-e | A demonstration paper for a configurable research platform. Agents answer in fixed turns until they agree or reach a turn limit; retrieval, toxicity detection and model hosting are existing components. No evaluation, and both use cases are hypothetical. | The optional turn summaries could reduce context, but the paper does not present or test them as a new mechanism. | high | full text |
 | **P033** [Facilitating Trustworthy Human-Agent Collaboration in LLM-based Multi-Agent System oriented Software Engineering](https://doi.org/10.1145/3696630.3728717) | RQ4-f | Uses the known RACI responsibility matrix for humans and agents. No evaluation, and one agent in the example is hypothetical. Also written for software engineering, so EC1 could apply. | First use of RACI for multi-agent systems, with three added rules. | high | parts of the full text |
 | **P044** [Large Model-Driven Multi-Agent Task Orchestration and Collaboration System for Complex Tasks](https://doi.org/10.1109/IC2ECT66838.2025.11291040) | RQ1-a | A generic pattern: split the task, assign agents, use feedback. The abstract names no new mechanism and no results. | The full text may describe a specific mechanism. | medium | abstract |
 | **P047** [LLM-Guided Multi-Agent Collaboration for Complex Task Automation](https://doi.org/10.1109/ICERECT65215.2025.11377466) | RQ1-a | A generic pattern: one LLM supervises several agents. The abstract names no new mechanism and gives no figures. | It reports better efficiency than earlier systems; the full text may support this. | medium | abstract |
