@@ -14,6 +14,18 @@ Sources: abstracts, arXiv full-text HTML (targeted passages) and `../RQ4D_FULLTE
 | T030 / R08 | AgentFixer | Include, borderline | Low-medium | RQ4-d | CUGA has eight agents and the root-cause tools report affected agents, but most of the 15 detectors check single prompts or outputs, and only CUGA is tested. |
 | T615 / R11 | MTTR-A | Exclude | Medium-high | - | IC1/IC3 not met: the experiment is one three-node LangGraph pipeline (retrieval, drift check, recovery) with simulated latencies. No LLM call or interacting agents found in the described nodes. Replaces the earlier proposal (Include RQ4-f). |
 
+## Titles and author decisions
+
+| ID | Full title | Title stage | Abstract stage |
+|---|---|---|---|
+| T330 | StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems | excluded | not reached |
+| T236 | MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems | excluded | not reached |
+| T393 | Who&When Pro: Can LLMs Really Attribute Failures in AI Agents? | excluded | not reached |
+| T027 | AgentChaos: Chaos Engineering for Agent Systems via Programmatic Fault Injection | excluded | not reached |
+| T638 | PEAR: Planner-Executor Agent Robustness Benchmark | excluded | not reached |
+| T030 | AgentFixer: From Failure Detection to Fix Recommendations in Agentic Systems | excluded | not reached |
+| T615 | MTTR-A: Measuring Cognitive Recovery Latency in Multi-Agent Systems | included | excluded |
+
 ## Points for the author
 
 1. **IC2 does not name RQ4 topics.** IC2 lists orchestration, state, routing, topologies, memory and delegation, not
