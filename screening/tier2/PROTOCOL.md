@@ -210,3 +210,15 @@ round excluded by title first. The original calibration decisions are unchanged.
 excluded were rechecked against IC/EC (`RECHECK_7_LIST1.md`). The author included three (StepFinder, MAS-FIRE, PEAR) and
 kept four excluded after reading the full text. New candidates: 33 + 3 = 36. The recall figures above use the
 decisions made before this recheck.
+
+## Full-text screening of the 36 candidates (in progress)
+
+Decisions by the author, in `fulltext_36.csv`. First batch, 22 December 2026: 5 excluded, 31 open.
+
+| Record | Reason |
+|---|---|
+| T863 RoleCraft-GLM | IC1 not met (author: "Not related to multi-agent systems") |
+| T420 AGENTSAFE | IC1 not met (author: "Not related to multi-agent systems") |
+| T447 AutoBackdoor | EC4 |
+| T055 Atomic Task Graph | EC4 |
+| T074 Breaking the Secret | EC2 |
