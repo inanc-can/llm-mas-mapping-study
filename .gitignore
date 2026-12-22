@@ -25,3 +25,6 @@ __pycache__/
 # Draft build output (commit the final PDF deliberately)
 report/main.pdf
 report/changes.pdf
+
+# Upload package for ShareLaTeX @ TUM (built by scripts/make_tum_latex_zip.sh)
+tum_latex/
