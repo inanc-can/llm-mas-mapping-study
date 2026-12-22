@@ -26,7 +26,7 @@ STAGE = "Correction: check of included studies"
 OLD_GROUP = "F. Included studies excluded in the check against rule R5 (2026-12-22)"
 OLD_STAGE = "Correction: check of included studies against rule R5"
 LABEL = {**LABEL, "IC3": "Inclusion criterion not met: no LLM agent coordinates the system"}
-BEFORE = "93 - 8 + 9 + 16 + 2 + 22 + 6"
+BEFORE = "93 - 8 + 9 + 16 + 2 + 22 + 7"
 
 
 def main():
@@ -55,7 +55,7 @@ def main():
     n = sum(1 for r in range(5, ws.max_row + 1) if ws.cell(r, 1).value)
     ex = [r for r in range(5, wx.max_row + 1) if wx.cell(r, 4).value]
     out = sum(1 for r in ex if wx.cell(r, 1).value == GROUP)
-    assert n == 140 - out
+    assert n == 141 - out
     crit = collections.Counter(wx.cell(r, 2).value for r in ex)
     late = collections.Counter(wx.cell(r, 2).value for r in ex if wx.cell(r, 1).value == GROUP)
     parts = "; ".join(f"{k} not met {v}" for k, v in sorted(late.items()))

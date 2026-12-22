@@ -7,14 +7,17 @@ which is left unchanged.
 
 ## Author decisions so far (2026-12-22)
 
-- **Include (7):** R16, R19, R20, R22, R24, R25, R26, with the suggested sub-categories and keywords. R19 MAStitch is on hold: it enters the
-  corpus only after its full text has been read. The other six are P135-P140 (`scripts/add_recheck_studies.py`).
+- **Include (7):** R16, R19, R20, R22, R24, R25, R26, with the suggested sub-categories and keywords. They are P135-P140
+  (`scripts/add_recheck_studies.py`) and, for R19 MAStitch, P141 (`scripts/close_recheck.py`), added after its full text had been read.
+- **Exclude (1):** R23 Mosaic (IC2), decided after the full text had been read by the AI assistant, which then suggested including it (RQ4-f: fault-injection
+  experiment with 30 runs per condition; outcome-only checks miss failures that process metrics find). Reason (wording by the AI assistant, not yet confirmed by
+  the author): most metrics come from earlier work, one example system, artificial faults; about evaluating a system, not coordinating or governing it.
 - **Exclude (2):** FlowSteer and IP Leakage Attacks, against the suggestion below; confirmed by the author after the
   independent AI review, which also suggested including them. Reasons (wording proposed by the AI assistant, accepted by the author):
   - FlowSteer: IC2 not met: the contribution is mainly a crafted user prompt. In the paper's own ablation most of the effect comes from the persuasive text, and the workflow hints alone do almost nothing. Differs from P134 (Prompt Infection), whose malicious prompt copies itself from agent to agent. (Author decision 2026-12-22, full-text stage.)
   - IP Leakage Attacks: IC2 not met: the paper is about stealing a developer's design (prompts, tools, topology), not about how the multi-agent system is coordinated or governed. Differs from P134 (Prompt Infection), where malicious instructions spread and change what the agents do. (Author decision 2026-12-22, full-text stage.)
 - **Exclude (7), as suggested:** R17 (EC1), R18 (IC2), R21 (IC2), R27 (EC5), R28 (EC4), PrivAct (IC2), Shadows in the Code (EC1).
-- **Open (1):** R23 Mosaic. It stays excluded as before until its full text has been read.
+- **Open:** none. All 17 papers are decided.
 
 The suggestions below are kept as written before these decisions. Data and paper were updated on 2026-12-22 (134 -> 140 studies).
 The forecast of 143 below assumed all nine suggested includes.

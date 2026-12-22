@@ -3,15 +3,14 @@
 Items only you can decide or supply. Tick them off here; details are in `CHANGELOG.md`. Links and data for each: `DECISION_DATA.md`.
 Red `[TODO: …]` markers in the PDF show every placeholder still open in the paper.
 
-## 132-paper draft (branch `tier2-ai-screening`, 2026-12-22)
+## 133-paper draft (branch `tier2-ai-screening`, 2026-12-22)
 - [x] **IC2 wording:** clarified 2026-12-22 (Habtom agreed, reported by the author). It now names governance topics and requires that the
   contribution concerns the multi-agent system itself. The wording was drafted by Claude: check it.
 - [x] **Who&When Pro / AgentFixer out, Aegis / StepFinder / VerifyMAS in:** explained in Sec. 4.3 from your recorded reasons.
-- [x] **17 earlier exclusions rechecked (2026-12-22):** 6 added as P135-P140 (corpus 140), 9 excluded, 2 open. Decisions and reasons are in
+- [x] **17 earlier exclusions rechecked (2026-12-22):** 7 added (P135-P141), 10 excluded, none open. Decisions and reasons are in
   `screening/fulltext_screening_17.csv`.
-- [ ] **MAStitch (R19):** you accepted it (RQ4-c), but nobody has read the full text. Get the PDF (https://doi.org/10.65109/BMJZ4532); if it holds,
-  it becomes number 141.
-- [ ] **Mosaic (R23):** still open. Get the PDF (https://doi.org/10.1145/3772363.3798830), then decide.
+- [x] **MAStitch (R19):** full text read 2026-12-22; added as P141 (RQ4-c).
+- [ ] **Mosaic (R23):** excluded by you 2026-12-22. Confirm or correct the reason in `screening/fulltext_screening_17.csv`: its wording was drafted by the AI assistant.
 - [ ] **Don't Trust Your Upstream (P137) venue:** coded as a 2025 arXiv preprint. Its PDF carries an NDSS 2026 template, but the paper was not
   found in NDSS's list of accepted papers. Correct year and venue if you know better.
 - [ ] **FAMAS (P135) and Adaptive Coopetition (P136):** the version of record is cited, but the arXiv version was read (the published
