@@ -331,3 +331,7 @@ Batch 6 (22 December 2026): T330 RQ4-d, T379 RQ4-d, T419 RQ4-d. The author agree
 Result: the sub-category of all 22 papers is confirmed by the author: RQ1 2, RQ2 3, RQ3 6, RQ4 11. Three drafts changed during
 the review: T597 and T019 (proposed by the AI assistant, author agreed) and T421 (author's change). The batches showed the
 sub-categories and reasons, not the keywords, so the keywords are still AI drafts that the author has not reviewed.
+
+**Keyword review.** The author reviews the keywords in four batches; confirmed ones are marked in the column "Keywords confirmed
+by author". Batch 1 (22 December 2026): T018, T597, T473, T113, T368. The AI assistant proposed changes to T018, T113 and T368
+(repeated or unclear phrases), and the author agreed.
