@@ -5,16 +5,16 @@
 \label{sec:results:demographics}
 
 The corpus mostly includes publications from the last two years, with 9
-papers from 2024, 51 from 2025, and 74 from 2026, and none earlier.
+papers from 2024, 52 from 2025, and 79 from 2026, and none earlier.
 Years are coded by the version of record (EC7), so a 2025 preprint
 published at a 2026 venue counts as 2026. The database query was run on
 7 July 2026, so papers that first appeared later in 2026 are largely
 missing (see Figure~\ref{fig:year-distribution}).
 
-Most of the corpus comes from conference proceedings (98 of 134, 73\%),
+Most of the corpus comes from conference proceedings (99 of 140, 71\%),
 with a few journal articles and preprints (see
 Figure~\ref{fig:venue-type}). Most studies evaluate their contribution by
-running it, in benchmark experiments or simulated settings (120 of 134,
+running it, in benchmark experiments or simulated settings (126 of 140,
 90\%; see Figure~\ref{fig:research-method}).
 
 Regarding research type, 90\% of the corpus is Validation Research
@@ -30,7 +30,7 @@ use.
   width=0.85\linewidth,
   height=4.5cm,
   bar width=22pt,
-  ymin=0, ymax=80,
+  ymin=0, ymax=85,
   ylabel={Number of papers},
   symbolic x coords={2024,2025,2026},
   xtick=data,
@@ -50,13 +50,13 @@ use.
 \addlegendentry{RQ1}
 \addplot[fill=chartorange, draw=none] coordinates {(2024,4) (2025,9) (2026,13)};
 \addlegendentry{RQ2}
-\addplot[fill=chartaqua, draw=none] coordinates {(2024,3) (2025,22) (2026,26)};
+\addplot[fill=chartaqua, draw=none] coordinates {(2024,3) (2025,22) (2026,27)};
 \addlegendentry{RQ3}
-\addplot[fill=chartyellow, draw=none] coordinates {(2024,1) (2025,9) (2026,22)};
+\addplot[fill=chartyellow, draw=none] coordinates {(2024,1) (2025,10) (2026,26)};
 \addlegendentry{RQ4}
 \end{axis}
 \end{tikzpicture}
-\caption{RQ facet composition of the corpus by publication year (n=134).}
+\caption{RQ facet composition of the corpus by publication year (n=140).}
 \label{fig:year-distribution}
 \end{figure}
 
@@ -82,24 +82,24 @@ use.
   nodes near coords style={font=\small, text=black, xshift=2pt},
 ]
 \addplot[fill=chartblue, draw=none] coordinates {
-  (98,{Conference proceedings}) (15,{Journal article (refereed)})
-  (16,{Preprint (arXiv)}) (5,{Conf.\ proc.\ (PMLR)})};
+  (99,{Conference proceedings}) (16,{Journal article (refereed)})
+  (18,{Preprint (arXiv)}) (7,{Conf.\ proc.\ (PMLR)})};
 \end{axis}
 \end{tikzpicture}
-\caption{Venue type distribution (n=134).}
+\caption{Venue type distribution (n=140).}
 \label{fig:venue-type}
 \end{figure}
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Research Type distribution (Wieringa classification; n=134).}
+\caption{Research Type distribution (Wieringa classification; n=140).}
 \label{tab:research-type}
 \begin{tabular}{@{}l r@{}}
 \toprule
 \textbf{Research Type} & \textbf{n (\%)} \\
 \midrule
-Validation Research & 120 (90\%) \\
+Validation Research & 126 (90\%) \\
 Solution Proposal & 10 (7\%) \\
 Philosophical Paper & 4 (3\%) \\
 Evaluation Research & 0 (0\%) \\
@@ -115,7 +115,7 @@ Evaluation Research & 0 (0\%) \\
   width=0.68\linewidth,
   height=4.8cm,
   bar width=10pt,
-  xmin=0, xmax=135,
+  xmin=0, xmax=142,
   xlabel={Number of papers},
   symbolic y coords={{N/A (conceptual)},{Mathematical analysis},{Academic case study},{Prototyping},{Experiment/Simulation}},
   ytick=data,
@@ -129,20 +129,20 @@ Evaluation Research & 0 (0\%) \\
   nodes near coords style={font=\small, text=black, xshift=2pt},
 ]
 \addplot[fill=chartblue, draw=none] coordinates {
-  (120,{Experiment/Simulation}) (10,Prototyping)
+  (126,{Experiment/Simulation}) (10,Prototyping)
   (2,{Academic case study}) (1,{Mathematical analysis}) (1,{N/A (conceptual)})};
 \end{axis}
 \end{tikzpicture}
-\caption{Research Method distribution (n=134).}
+\caption{Research Method distribution (n=140).}
 \label{fig:research-method}
 \end{figure}
 
 \subsection{Distribution Across Facets}
 \label{sec:results:facets}
 
-RQ3 is the largest facet, accounting for 51 of the 134 papers (38\%).
-RQ4 is second with 32 papers (24\%), followed by RQ2 with 26 (19\%) and
-RQ1 with 25 (19\%)
+RQ3 is the largest facet, accounting for 52 of the 140 papers (37\%).
+RQ4 is second with 37 papers (26\%), followed by RQ2 with 26 (19\%) and
+RQ1 with 25 (18\%)
 (Figure~\ref{fig:rq-distribution}).
 
 \begin{figure}[htbp]
@@ -168,12 +168,12 @@ RQ1 with 25 (19\%)
   nodes near coords style={font=\small, text=black, xshift=2pt},
 ]
 \addplot[fill=chartgray, draw=none, bar shift=0pt]
-  coordinates {(25,RQ1) (26,RQ2) (32,RQ4)};
+  coordinates {(25,RQ1) (26,RQ2) (37,RQ4)};
 \addplot[fill=chartblue, draw=none, bar shift=0pt]
-  coordinates {(51,RQ3)};
+  coordinates {(52,RQ3)};
 \end{axis}
 \end{tikzpicture}
-\caption{Distribution of the 134 included papers across the four RQ
+\caption{Distribution of the 140 included papers across the four RQ
 facets. RQ1 -- Execution topologies \& structural paradigms; RQ2 --
 Coordination, state-sharing \& modular memory; RQ3 -- Dynamic routing,
 adaptive control \& negotiation (highlighted, the largest facet); RQ4 --
@@ -184,7 +184,7 @@ Governance, observability, verification \& recovery.}
 \subsection{The Systematic Map}
 \label{sec:results:map}
 
-The complete mapping of the 134 papers against the classification scheme
+The complete mapping of the 140 papers against the classification scheme
 described in Section~\ref{sec:method:classification} is presented in
 Table~\ref{tab:subcategory-counts}, followed by a discussion of the four
 research-question facets.
@@ -231,19 +231,21 @@ Memory~\cite{collabmemory2025} separates private from shared memory and
 controls access to both.
 
 \textbf{RQ3 --- Dynamic Routing, Adaptive Control, and Negotiation.} RQ3 is
-the largest facet overall, comprising 51 papers (38\% of the corpus). It
+the largest facet overall, comprising 52 papers (37\% of the corpus). It
 divides into an engineering-oriented wing (adaptive routing, selection,
-and coordination control: RQ3-a, RQ3-b, RQ3-c; 24 papers) and a
+and coordination control: RQ3-a, RQ3-b, RQ3-c; 25 papers) and a
 behavioral wing (debate, negotiation, cooperation, and communication:
 RQ3-d, RQ3-e, RQ3-f, RQ3-g; 27 papers). The largest single cell across the entire map
-is learned and rule-guided coordination control (RQ3-c, 11 papers). For
+is learned and rule-guided coordination control (RQ3-c, 12 papers). For
 example, ProAgent~\cite{proagent2024} facilitates proactive cooperative
 planning for previously unseen teammates; Maestro~\cite{maestro2025}
 employs conditional listwise policy optimization to balance exploration
 and convergence during collaboration; Orchestrator~\cite{orchestrator2025}
 uses active-inference-based coordination with a monitoring mechanism for
-agent-environment dynamics; and MLPO~\cite{mlpo2025} trains only a leader
-agent, which then guides untrained peers. Debate dynamics and failure modes
+agent-environment dynamics; MLPO~\cite{mlpo2025} trains only a leader
+agent, which then guides untrained peers; and Adaptive
+Coopetition~\cite{coopetition2026} lets each agent decide in every round
+whether to build on a peer's reasoning or to ask a peer for criticism. Debate dynamics and failure modes
 (RQ3-d, 10 papers) is the largest cell of the behavioral wing. It includes
 AgentAuditor~\cite{agentauditor2026}, which checks the agents' reasoning
 paths so that a correct minority can overrule a wrong majority, and a study
@@ -251,32 +253,43 @@ of debating judges that stops the debate once their agreement is
 stable~\cite{madjudges2025}.
 
 \textbf{RQ4 --- Governance, Observability, Verification, and Failure
-Recovery.} RQ4 is the second largest facet, containing 32 papers (24\%).
+Recovery.} RQ4 is the second largest facet, containing 37 papers (26\%).
 Its two largest cells concern faulty or hostile agents. Robustness and
 resilience (RQ4-a, 7 papers) measures or improves how well a system keeps
 working when agents fail or are attacked: MAS-FIRE~\cite{masfire2026}
 injects 15 types of faults into three multi-agent systems, while
 PEAR~\cite{pear2026} and ACIArena~\cite{aciarena2026} are benchmarks that
-compare architectures under attack. Topology-based security (RQ4-b, 7
-papers) treats the communication graph as the object to protect:
+compare architectures under attack. Topology-based security (RQ4-b, 10
+papers) is the largest cell of the facet and treats the communication graph as
+the object to attack or to protect:
 MAS-Shield~\cite{masshield2026} uses it to find the most influential agents
 and concentrates the defense on them, while
 INFA-Guard~\cite{infaguard2026} and XG-Guard~\cite{xgguard2026} use it to
-locate infected or malicious agents and contain them. In runtime threat
-detection and adversarial defense (RQ4-c, 4 papers), Prompt
+locate infected or malicious agents and contain them. Wu et
+al.~\cite{nodecontribution2026} trace each agent's influence backward from the
+final answer to find corrupted agents, and
+OpenEvoShield~\cite{openevoshield2026} keeps learning while both the attacks
+and the normal behavior of the agents change. On the attack side, Liang et
+al.~\cite{upstream2025} infer a hidden topology and then plan a path from an
+exposed agent to a privileged one. In runtime threat
+detection and adversarial defense (RQ4-c, 5 papers), Prompt
 Infection~\cite{promptinfection2024} shows that a malicious prompt can copy
-itself from agent to agent.
+itself from agent to agent, while Xu et al.~\cite{agentsrogue2026} detect
+compromised agents from their internal activations and restore them instead of
+removing them.
 
-Failure attribution and recovery (RQ4-d) holds 5 papers, all dated 2026.
-Four of them diagnose failures in completed runs. Aegis~\cite{aegis2025}
+Failure attribution and recovery (RQ4-d) holds 6 papers, all dated 2026.
+Five of them diagnose failures in completed runs. Aegis~\cite{aegis2025}
 contributes an automated error-generation and attribution dataset
 addressing the lack of labeled failure data;
 AgenTracer~\cite{agentracer2026} trains a model to locate the decisive
 error step, using data built by replaying corrected runs and injecting
 errors;
 VerifyMAS~\cite{verifymas2026} first assumes an error type and then checks
-it against the log; and StepFinder~\cite{stepfinder2026} marks the step in
-a log where the failure began. Only one of the five,
+it against the log; StepFinder~\cite{stepfinder2026} marks the step in
+a log where the failure began; and FAMAS~\cite{famas2026} replays a failed
+task many times and ranks the actions that most likely caused the failure.
+Only one of the six,
 MASC~\cite{masc2025}, corrects errors during execution, using
 unsupervised step-level anomaly detection to prevent cascading errors. Two
 neighbouring mechanisms, blame assignment and transactional rollback, are
@@ -295,7 +308,7 @@ cooperative agents for hidden collusion.
 \begin{table}[htbp]
 \centering
 \small
-\caption{Sub-category counts per RQ facet (n=134; 22 sub-categories total).}
+\caption{Sub-category counts per RQ facet (n=140; 22 sub-categories total).}
 \label{tab:subcategory-counts}
 \begin{tabular}{@{}l >{\raggedright\arraybackslash}p{0.62\linewidth} r@{}}
 \toprule
@@ -317,21 +330,21 @@ RQ2-d & Communication efficiency \& redundancy reduction & 6 \\
 RQ2-e & Reflection, alignment \& credit assignment & 6 \\
 \addlinespace
 
-\multicolumn{2}{@{}l}{\textit{RQ3 -- Dynamic routing, adaptive control \& negotiation (51)}} \\
+\multicolumn{2}{@{}l}{\textit{RQ3 -- Dynamic routing, adaptive control \& negotiation (52)}} \\
 RQ3-a & Adaptive graph / topology routing & 5 \\
 RQ3-b & Expert / agent selection \& scheduling & 8 \\
-RQ3-c & Learned \& rule-guided coordination control & 11 \\
+RQ3-c & Learned \& rule-guided coordination control & 12 \\
 RQ3-d & Debate dynamics \& failure modes & 10 \\
 RQ3-e & Negotiation \& bargaining & 5 \\
 RQ3-f & Cooperation emergence \& social norms & 8 \\
 RQ3-g & Communication \& language effects & 4 \\
 \addlinespace
 
-\multicolumn{2}{@{}l}{\textit{RQ4 -- Governance, observability, verification \& recovery (32)}} \\
+\multicolumn{2}{@{}l}{\textit{RQ4 -- Governance, observability, verification \& recovery (37)}} \\
 RQ4-a & Robustness \& resilience to faulty / malicious agents & 7 \\
-RQ4-b & Topology-based security: attack surface \& defense & 7 \\
-RQ4-c & Runtime threat detection \& adversarial defense & 4 \\
-RQ4-d & Failure attribution \& recovery & 5 \\
+RQ4-b & Topology-based security: attack surface \& defense & 10 \\
+RQ4-c & Runtime threat detection \& adversarial defense & 5 \\
+RQ4-d & Failure attribution \& recovery & 6 \\
 RQ4-e & Trust, verification \& accountability infrastructure & 5 \\
 RQ4-f & Observability \& human oversight & 4 \\
 
@@ -345,7 +358,7 @@ RQ4-f & Observability \& human oversight & 4 \\
 \pgfplotsset{
   subcat axis/.style={
     xbar, width=0.46\linewidth, height=3.1cm, bar width=6pt,
-    xmin=0, xmax=13, ytick=data, y tick label style={font=\scriptsize},
+    xmin=0, xmax=14, ytick=data, y tick label style={font=\scriptsize},
     axis lines*=left, enlarge y limits=0.25,
     xmajorgrids, grid style={chartgrid, line width=0.5pt},
     major tick length=2pt, x tick label style={font=\scriptsize, text=chartmuted},
@@ -368,23 +381,23 @@ RQ4-f & Observability \& human oversight & 4 \\
 \end{axis}
 
 \begin{axis}[subcat axis, name=p3, at={(p1.south west)}, anchor=north west,
-  yshift=-10mm, height=4.4cm, title={RQ3 (51)},
+  yshift=-10mm, height=4.4cm, title={RQ3 (52)},
   symbolic y coords={RQ3-g,RQ3-f,RQ3-e,RQ3-d,RQ3-c,RQ3-b,RQ3-a}]
 \addplot[fill=chartaqua, draw=none] coordinates {
-  (5,RQ3-a) (8,RQ3-b) (11,RQ3-c) (10,RQ3-d) (5,RQ3-e) (8,RQ3-f) (4,RQ3-g)};
+  (5,RQ3-a) (8,RQ3-b) (12,RQ3-c) (10,RQ3-d) (5,RQ3-e) (8,RQ3-f) (4,RQ3-g)};
 \end{axis}
 
 \begin{axis}[subcat axis, at={(p3.north east)}, anchor=north west,
-  xshift=14mm, height=4.4cm, title={RQ4 (32)},
+  xshift=14mm, height=4.4cm, title={RQ4 (37)},
   symbolic y coords={RQ4-f,RQ4-e,RQ4-d,RQ4-c,RQ4-b,RQ4-a}]
 \addplot[fill=chartyellow, draw=none] coordinates {
-  (7,RQ4-a) (7,RQ4-b) (4,RQ4-c) (5,RQ4-d) (5,RQ4-e) (4,RQ4-f)};
+  (7,RQ4-a) (10,RQ4-b) (5,RQ4-c) (6,RQ4-d) (5,RQ4-e) (4,RQ4-f)};
 \end{axis}
 \end{tikzpicture}
 \caption{Paper counts for all 22 Level-2 sub-categories, as four
-small-multiple panels colored by RQ facet (n=134; blue = RQ1,
+small-multiple panels colored by RQ facet (n=140; blue = RQ1,
 orange = RQ2, aqua = RQ3, yellow = RQ4). The largest cell is RQ3-c
-(n=11); no cell holds fewer than four papers. IDs and full sub-category definitions are given in
+(n=12); no cell holds fewer than four papers. IDs and full sub-category definitions are given in
 Table~\ref{tab:subcategory-counts}.}
 \label{fig:subcategory-map}
 \end{figure}

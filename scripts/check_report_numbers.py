@@ -7,6 +7,7 @@ Also checks citations, cross-references and brace balance.
 Usage:  python3 scripts/check_report_numbers.py
 """
 import collections
+import csv
 import re
 import sys
 
@@ -77,8 +78,14 @@ def main():
     for k in ("main", "introduction", "method", "results", "conclusion", "appendix"):
         check(re.search(rf"\b{n}\b", flat[k]) is not None, f"{k} states n = {n}")
 
+    parts = re.search(r"\$([\d +-]+)\$\\\\\$= (\d+)\$", met)
+    check(parts and eval(parts[1]) == int(parts[2]) == n, f"flow figure adds up to {n}")
+    log = (DATA_DIR / "keywording_log_full.csv").read_text(encoding="utf-8-sig")
+    nlog = sum(1 for _ in csv.DictReader(log.splitlines()))
+    check(f"(all {nlog} rows" in met, f"keywording log: {nlog} rows")
+
     body = "\n".join(tex.values())
-    for m in re.finditer(r"(?<!first )\b(n ?= ?112|112[- ]papers?|of 112|lower bound|not screened|unscreened)\b", body):
+    for m in re.finditer(r"(?<!first )\b(n ?= ?1(?:12|34)|1(?:12|34)[- ]papers?|of 1(?:12|34)|lower bound|not screened|unscreened)\b", body):
         check(False, "stale wording: " + body[max(0, m.start() - 40):m.end() + 40].replace("\n", " "))
     bib = (REPORT / "references.bib").read_text(encoding="utf-8")
     keys = re.findall(r"^@\w+\{([^,]+),", bib, re.M)

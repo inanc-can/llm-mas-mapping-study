@@ -283,3 +283,7 @@ This replaces the P1 numbers and the "lower bound" wording above; the sections a
 - Facets RQ1/RQ2/RQ3/RQ4: 23/23/45/21 -> **25/26/51/32**. RQ4 is now the second largest facet. RQ4-d: 2 -> **5**.
 - IC2 now names governance, robustness, security and failure handling, as agreed. Four Tier-1 exclusions have to be rechecked against it.
 - Open for you: how to treat the 13 records in lists 2 and 3.
+
+**Later the same day: 140 papers.** 17 earlier exclusions on governance, failure, security or privacy were rechecked: 6 included, 9 excluded,
+2 waiting for their full text (MAStitch, Mosaic). Facets are now **25/26/52/37**, RQ4-d **6**. Because this recheck looked mostly at RQ4
+topics, the paper says that RQ4's final share is likely too high relative to the other facets.

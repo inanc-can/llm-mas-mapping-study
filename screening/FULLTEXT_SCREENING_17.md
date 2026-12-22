@@ -7,14 +7,17 @@ which is left unchanged.
 
 ## Author decisions so far (2026-12-22)
 
-- **Include (7):** R16, R19, R20, R22, R24, R25, R26. Sub-categories and keywords still to be confirmed by the author.
+- **Include (7):** R16, R19, R20, R22, R24, R25, R26, with the suggested sub-categories and keywords. R19 MAStitch is on hold: it enters the
+  corpus only after its full text has been read. The other six are P135-P140 (`scripts/add_recheck_studies.py`).
 - **Exclude (2):** FlowSteer and IP Leakage Attacks, against the suggestion below; confirmed by the author after the
   independent AI review, which also suggested including them. Reasons (wording proposed by the AI assistant, accepted by the author):
   - FlowSteer: IC2 not met: the contribution is mainly a crafted user prompt. In the paper's own ablation most of the effect comes from the persuasive text, and the workflow hints alone do almost nothing. Differs from P134 (Prompt Infection), whose malicious prompt copies itself from agent to agent. (Author decision 2026-12-22, full-text stage.)
   - IP Leakage Attacks: IC2 not met: the paper is about stealing a developer's design (prompts, tools, topology), not about how the multi-agent system is coordinated or governed. Differs from P134 (Prompt Infection), where malicious instructions spread and change what the agents do. (Author decision 2026-12-22, full-text stage.)
-- **Not yet confirmed (8):** R17, R18, R21, R23, R27, R28, PrivAct, Shadows in the Code. They remain excluded as before.
+- **Exclude (7), as suggested:** R17 (EC1), R18 (IC2), R21 (IC2), R27 (EC5), R28 (EC4), PrivAct (IC2), Shadows in the Code (EC1).
+- **Open (1):** R23 Mosaic. It stays excluded as before until its full text has been read.
 
-The suggestions below are kept as written before these decisions. The data and the paper are not updated yet.
+The suggestions below are kept as written before these decisions. Data and paper were updated on 2026-12-22 (134 -> 140 studies).
+The forecast of 143 below assumed all nine suggested includes.
 
 ## Rule R5: new contribution (decided by the author, 2026-12-22)
 

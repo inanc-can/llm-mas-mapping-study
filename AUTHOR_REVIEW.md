@@ -3,28 +3,30 @@
 Items only you can decide or supply. Tick them off here; details are in `CHANGELOG.md`. Links and data for each: `DECISION_DATA.md`.
 Red `[TODO: …]` markers in the PDF show every placeholder still open in the paper.
 
-## 134-paper draft (branch `tier2-ai-screening`, 2026-12-22)
+## 140-paper draft (branch `tier2-ai-screening`, 2026-12-22)
 - [x] **IC2 wording:** clarified 2026-12-22 (Habtom agreed, reported by the author). It now names governance topics and requires that the
   contribution concerns the multi-agent system itself. The wording was drafted by Claude: check it.
 - [x] **Who&When Pro / AgentFixer out, Aegis / StepFinder / VerifyMAS in:** explained in Sec. 4.3 from your recorded reasons.
-- [ ] **4 Tier-1 exclusions to recheck against the clarified IC2** (TODO in Sec. 4.6). All four were excluded as "doesn't cleanly fit as a
-  primary orchestration contribution": FlowSteer (planning-time attacks on multi-agent systems), IP Leakage Attacks Targeting LLM-Based
-  Multi-Agent Systems, PrivAct (privacy training of agents), Shadows in the Code (software-development agents; EC1 may apply).
-- [ ] **17 earlier exclusions** (R16-R28 plus FlowSteer, IP Leakage Attacks, PrivAct, Shadows in the Code; TODO in Sec. 4.6):
-  decide them in `screening/fulltext_screening_17.csv`; reasons are in `screening/FULLTEXT_SCREENING_17.md`. Any inclusion changes the counts.
-  R23 needs its full text first; R19 should be re-read. If papers are added, report that this second look covered mostly RQ4 topics.
+- [x] **17 earlier exclusions rechecked (2026-12-22):** 6 added as P135-P140 (corpus 140), 9 excluded, 2 open. Decisions and reasons are in
+  `screening/fulltext_screening_17.csv`.
+- [ ] **MAStitch (R19):** you accepted it (RQ4-c), but nobody has read the full text. Get the PDF (https://doi.org/10.65109/BMJZ4532); if it holds,
+  it becomes number 141.
+- [ ] **Mosaic (R23):** still open. Get the PDF (https://doi.org/10.1145/3772363.3798830), then decide.
+- [ ] **Don't Trust Your Upstream (P137) venue:** coded as a 2025 arXiv preprint. Its PDF carries an NDSS 2026 template, but the paper was not
+  found in NDSS's list of accepted papers. Correct year and venue if you know better.
+- [ ] **FAMAS (P135) and Adaptive Coopetition (P136):** the version of record is cited, but the arXiv version was read (the published
+  Adaptive Coopetition record is a 3-page student abstract). Sec. 4.3 says so.
 - [ ] **Rule R5 (new contribution, 2026-12-22):** applied only to the 17 papers so far. Decide whether to check the 134
   included papers against it (first candidates: P016, P033, P039, P052, P061, P077 and the other Solution Proposals). If it is used,
-  add it to Table 1 / Sec. 4 and say it was set after screening.
-- [ ] **Independent AI review of the 17 papers:** see `screening/independent_review/COMPARISON.md`. FlowSteer and IP Leakage Attacks stay
-  excluded under IC2 (author, 2026-12-22; reasons recorded), and mention this review in the AI declaration if it is used.
-- [ ] **AI declaration, addition:** Claude read the main text of 15 of these 17 papers and suggested decisions (2026-12-22).
+  say so in Sec. 4.3, which now states that the rule was set after screening and applied only to the 17 papers.
+- [x] **Independent AI review of the 17 papers:** `screening/independent_review/COMPARISON.md`; described in Sec. 4.3 and the AI declaration (draft).
+- [ ] **AI declaration, addition:** a paragraph on the recheck and the AI review was drafted by Claude. Check it and reword it.
 - [ ] **AI declaration** (2 TODOs): check each statement, put it in your own words, and say how you reviewed the AI-drafted text.
 - [ ] **Text drafted by Claude to reword:** abstract; Results Sec. 5.3 (new sentences, all of RQ4); Method: Tier-2 screening, AI trial,
-  coding/keyword rules, Sec. 4.6 additions; Discussion of RQ4; Conclusion.
+  recheck of earlier exclusions, coding/keyword rules, Sec. 4.6 additions; Discussion of RQ4; Conclusion.
 - [ ] **PDF not built yet:** page layout of the new tables and the funnel figure is unchecked.
 
-The RQ4-d items below about X/Y/Z are replaced by this section, except for rows R16-R28.
+The RQ4-d items below about X/Y/Z are replaced by this section.
 
 ## Decisions and data
 - [ ] **RQ4-d rescreen (P1).** Fill `author_decision`, `author_subcategory`, `author_reason` for all 28 rows

@@ -1,7 +1,7 @@
 {
   "title": "Replication package: A Systematic Mapping Study of LLM-Based Multi-Agent Orchestration: Topologies, Coordination, Control, and Governance",
   "upload_type": "dataset",
-  "description": "Replication package for a systematic mapping study of LLM-based multi-agent orchestration (134 primary studies). Contains the report source, the supplementary workbook (screening funnel, included and excluded studies, classification scheme), the keywording and iteration logs, the screening records and the scripts used to reproduce the snowballing and derived tables. Report text, data and screening records: CC BY 4.0. Scripts in scripts/: MIT licence (see LICENSE).",
+  "description": "Replication package for a systematic mapping study of LLM-based multi-agent orchestration (140 primary studies). Contains the report source, the supplementary workbook (screening funnel, included and excluded studies, classification scheme), the keywording and iteration logs, the screening records and the scripts used to reproduce the snowballing and derived tables. Report text, data and screening records: CC BY 4.0. Scripts in scripts/: MIT licence (see LICENSE).",
   "creators": [
     {
       "name": "Can, İnanç",

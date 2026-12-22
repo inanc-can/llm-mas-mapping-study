@@ -20,14 +20,14 @@ report/
   main.tex, sections/*.tex   LaTeX source (Springer LNCS)
   llncs.cls, splncs04.bst    Springer LNCS class v2.26 and BibTeX style (from CTAN, CC BY 4.0)
   references.bib             bibliography
-  sections/included_studies.tex   Appendix A list S1-S134, generated from the workbook
+  sections/included_studies.tex   Appendix A list S1-S140, generated from the workbook
 
 data/
   Supplementary_Materials.xlsx    search results (3,176 records), title/abstract screening, screening funnel,
-                                  included studies (134) with coding, excluded studies (157) with reasons,
+                                  included studies (140) with coding, excluded studies (156) with reasons,
                                   classification scheme (22 sub-categories), keywording-log sample,
                                   rigor self-assessment
-  keywording_log_full.csv         complete per-paper keywording log (143 rows; publisher abstracts omitted)
+  keywording_log_full.csv         complete per-paper keywording log (149 rows; publisher abstracts omitted)
   iteration_log.md                record of every create / merge / split / rename decision in the scheme
   snowballing_candidates_full.json  frozen forward-snowballing yield (948 primary candidates + 62 surveys)
 
@@ -46,8 +46,9 @@ scripts/
   regenerate_snowballing.py     reproduces and checks the forward-snowballing numbers (Sec. 4.3)
   apply_version_of_record.py    codes publication years by version of record; prints Fig. 3/4 counts
   recode_exclusions.py          assigns each exclusion the criterion its written reason states
-  generate_included_list.py     writes Appendix A (S1-S134) from the workbook
+  generate_included_list.py     writes Appendix A (S1-S140) from the workbook
   add_tier2_studies.py          adds the 22 Tier-2 studies and 18 exclusions to the workbook and keywording log
+  add_recheck_studies.py        adds the 6 studies from the recheck of 17 earlier exclusions, updates their exclusion reasons
   check_report_numbers.py       checks the report's numbers against the workbook (no PDF build needed)
   summarize_rescreen.py         counts the targeted RQ4-d rescreen from the author decisions
   make_changes_pdf.sh           builds report/changes.pdf with changes since a commit marked (latexdiff)

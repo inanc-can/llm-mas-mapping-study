@@ -350,3 +350,14 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
   Sec. 4.3 says that the wording was clarified after screening and why Who&When Pro and AgentFixer are out.
 - Checked the IC2 exclusions against it. No decision changed. BlockA2A also fails IC3; GAMA protects data from the cloud model, not a
   multi-agent system. Four Tier-1 security or privacy papers need an author recheck (AUTHOR_REVIEW.md).
+
+### 2026-12-22 — Recheck of 17 earlier exclusions: 134 -> 140 papers (branch, no PDF built)
+
+- Author decisions on R16-R28, FlowSteer, IP Leakage Attacks, PrivAct, Shadows in the Code: 7 include, 9 exclude, Mosaic open.
+  MAStitch is accepted but on hold until its full text is read. Six studies added as P135-P140 (S135-S140).
+- Data (`scripts/add_recheck_studies.py`): Included 134 -> 140; Excluded 157 -> 156 (4 rows now included, 3 abstract-stage exclusions now
+  excluded at full text); no PENDING rows left; GraphTracer EC1 -> EC5, DART IC2 -> EC4, Shadows in the Code IC2 -> EC1; keywording log 143 -> 149.
+- Facets 25/26/51/32 -> 25/26/52/37. RQ4-b 7 -> 10, RQ4-c 4 -> 5, RQ4-d 5 -> 6, RQ3-c 11 -> 12.
+- Text: all counts, tables and figures; new subsection "Recheck of Earlier Exclusions"; rule R5 with the note that it was set after screening;
+  bias toward RQ4 stated (without both rechecks RQ4 would hold 29 of 131). The TODO in Sec. 4.6 is resolved. 6 new references.
+- Version of record: ACM (FAMAS), AAAI student abstract (Adaptive Coopetition), ICML 2026 (P139, P140), arXiv (P137, P138).
