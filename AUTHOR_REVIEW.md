@@ -18,7 +18,8 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
   Adaptive Coopetition record is a 3-page student abstract). Sec. 4.3 says so.
 - [x] **Rule R5 on the 134 earlier papers (2026-12-22):** 17 flagged, 8 excluded (P016, P033, P044, P047, P052, P067, P077 under IC2; P028 under IC3),
   9 confirmed as included (P004, P005, P007, P023, P046, P048, P055, P070, P084). See `screening/R5_CHECK_134.md`.
-- [ ] **P070 SALLMA research type:** coded Validation Research; the check suggests Solution Proposal (the authors call their evidence anecdotal).
+- [x] **P070 SALLMA research type:** changed to Solution Proposal (author decision 2026-12-22).
+- [ ] **P070 SALLMA research method:** still Experiment/Simulation; the other three Solution Proposals are coded Prototyping.
 - [x] **Independent AI review of the 17 papers:** `screening/independent_review/COMPARISON.md`; described in Sec. 4.3 and the AI declaration (draft).
 - [ ] **AI declaration, addition:** a paragraph on the recheck and the AI review was drafted by Claude. Check it and reword it.
 - [ ] **AI declaration** (2 TODOs): check each statement, put it in your own words, and say how you reviewed the AI-drafted text.

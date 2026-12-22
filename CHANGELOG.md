@@ -390,3 +390,8 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 
 - P004, P005, P007, P023, P046, P048, P055, P070, P084 confirmed as included. Of 17 flagged papers, 8 were excluded and 9 kept.
 - Sec. 4.3 states this and its TODO is removed. Open: research type of P070.
+
+### 2026-12-22 — P070 SALLMA retyped: Validation Research -> Solution Proposal (author decision)
+
+- The paper presents an architecture with a proof of concept and calls its observations anecdotal. Validation 125 -> 124 (94%), Solution Proposal 3 -> 4 (3%).
+- Research method unchanged (Experiment/Simulation); open question for the author.
