@@ -335,3 +335,5 @@ sub-categories and reasons, not the keywords, so the keywords are still AI draft
 **Keyword review.** The author reviews the keywords in four batches; confirmed ones are marked in the column "Keywords confirmed
 by author". Batch 1 (22 December 2026): T018, T597, T473, T113, T368. The AI assistant proposed changes to T018, T113 and T368
 (repeated or unclear phrases), and the author agreed.
+Batch 2 (22 December 2026): T749, T700, T554, T059, T617, T094. The AI assistant proposed changes to T554 and T617 (repeated
+phrases), and the author agreed.
