@@ -337,3 +337,5 @@ by author". Batch 1 (22 December 2026): T018, T597, T473, T113, T368. The AI ass
 (repeated or unclear phrases), and the author agreed.
 Batch 2 (22 December 2026): T749, T700, T554, T059, T617, T094. The AI assistant proposed changes to T554 and T617 (repeated
 phrases), and the author agreed.
+Batch 3 (22 December 2026): T236, T638, T019, T421, T199, T521. The AI assistant proposed changes to T638, T199 and T521 (too
+general, repeated, or taken from earlier work), and the author agreed.
