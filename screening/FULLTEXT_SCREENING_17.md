@@ -10,7 +10,7 @@ which is left unchanged.
 - **Include (7):** R16, R19, R20, R22, R24, R25, R26, with the suggested sub-categories and keywords. They are P135-P140
   (`scripts/add_recheck_studies.py`) and, for R19 MAStitch, P141 (`scripts/close_recheck.py`), added after its full text had been read.
 - **Exclude (1):** R23 Mosaic (IC2), decided after the full text had been read by the AI assistant, which then suggested including it (RQ4-f: fault-injection
-  experiment with 30 runs per condition; outcome-only checks miss failures that process metrics find). Reason (wording by the AI assistant, not yet confirmed by
+  experiment with 30 runs per condition; outcome-only checks miss failures that process metrics find). Reason (wording proposed by the AI assistant, accepted by
   the author): most metrics come from earlier work, one example system, artificial faults; about evaluating a system, not coordinating or governing it.
 - **Exclude (2):** FlowSteer and IP Leakage Attacks, against the suggestion below; confirmed by the author after the
   independent AI review, which also suggested including them. Reasons (wording proposed by the AI assistant, accepted by the author):

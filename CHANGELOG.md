@@ -399,6 +399,6 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 ### 2026-12-22 — Recheck of 17 earlier exclusions closed: 132 -> 133 papers (author decisions)
 
 - MAStitch (R19) added as P141, RQ4-c, after its full text had been read. Keywords as confirmed earlier.
-- Mosaic (R23) stays excluded, against the AI suggestion. Criterion EC5 -> IC2, because rule R1 judges short papers on content; wording of the reason still to be confirmed.
+- Mosaic (R23) stays excluded, against the AI suggestion. Criterion EC5 -> IC2, because rule R1 judges short papers on content; reason drafted by the AI assistant, accepted by the author.
 - Data (`scripts/close_recheck.py`): Excluded still 164 (EC5 8 -> 7, IC2 33 -> 34), recheck row 6 -> 7, log 150 rows. RQ4 35 -> 36, RQ4-c 5 -> 6.
 - Text: Sec. on the recheck, all counts, one sentence on MAStitch in the Results, AI declaration (three decisions against the AI suggestion).

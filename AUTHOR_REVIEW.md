@@ -10,7 +10,7 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
 - [x] **17 earlier exclusions rechecked (2026-12-22):** 7 added (P135-P141), 10 excluded, none open. Decisions and reasons are in
   `screening/fulltext_screening_17.csv`.
 - [x] **MAStitch (R19):** full text read 2026-12-22; added as P141 (RQ4-c).
-- [ ] **Mosaic (R23):** excluded by you 2026-12-22. Confirm or correct the reason in `screening/fulltext_screening_17.csv`: its wording was drafted by the AI assistant.
+- [x] **Mosaic (R23):** excluded under IC2 (2026-12-22); you accepted the drafted reason.
 - [ ] **Don't Trust Your Upstream (P137) venue:** coded as a 2025 arXiv preprint. Its PDF carries an NDSS 2026 template, but the paper was not
   found in NDSS's list of accepted papers. Correct year and venue if you know better.
 - [ ] **FAMAS (P135) and Adaptive Coopetition (P136):** the version of record is cited, but the arXiv version was read (the published
