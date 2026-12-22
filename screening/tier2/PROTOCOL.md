@@ -264,8 +264,9 @@ Aegis (P093, included) and Who&When Pro and AgentFixer (excluded under IC2); tha
 **Final author decisions (22 December 2026).** The author filled in all 24 rows of `second_reading_24.xlsx`.
 T461 BlockA2A and T543 GAMA are excluded. The author gave no reason in the sheet; the criterion recorded (IC2) is the one
 in the AI suggestion. The other 22 are included. **Result for the 36 candidates: 22 included, 14 excluded** (13 on a
-criterion, 1 because the full text could not be obtained, T200). Criterion codes for T146, T215, T445, T502, T001 and T093
-are still to be confirmed by the author.
+criterion, 1 because the full text could not be obtained, T200). Criterion codes for the six
+exclusions that had only a reason in words were proposed by the AI and confirmed by the author: T146, T215 and T001 IC2;
+T445 and T093 IC1; T502 EC2.
 
 The 22 by RQ (draft coding, not yet confirmed by the author): RQ1 1, RQ2 3, RQ3 7, RQ4 11.
 
@@ -282,3 +283,6 @@ the sample is small (22 of 22 gives a one-sided 95% lower bound of about 87%), p
 abstract were not checked at full text apart from the 7 rechecked, and the same AI assistant gave suggestions before the
 final decisions, so these are not independent of the AI. The title/abstract recall figures above remain the
 independent comparison.
+
+Full-text exclusions by criterion: IC1 4 (T863, T420, T445, T093), IC2 5 (T146, T215, T001, T461, T543), EC2 2 (T074, T502),
+EC4 2 (T447, T055), full text not available 1 (T200). Total 14.
