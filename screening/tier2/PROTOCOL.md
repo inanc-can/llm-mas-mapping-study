@@ -211,7 +211,7 @@ excluded were rechecked against IC/EC (`RECHECK_7_LIST1.md`). The author include
 kept four excluded after reading the full text. New candidates: 33 + 3 = 36. The recall figures above use the
 decisions made before this recheck.
 
-## Full-text screening of the 36 candidates (in progress)
+## Full-text screening of the 36 candidates (decisions complete, 22 December 2026)
 
 Decisions by the author, in `fulltext_36.csv`. First batch, 22 December 2026: 5 excluded, 31 open.
 
@@ -260,3 +260,25 @@ papers; the earlier text is in the git history. These are suggestions; no decisi
 12 excluded, 3 included (T059, T330, T368), 21 open. For T059 the author agreed with this reasoning: a method that decides
 how agents' outputs become one joint answer counts as coordination. T330 was kept after discussing the conflict between
 Aegis (P093, included) and Who&When Pro and AgentFixer (excluded under IC2); that conflict is not resolved yet.
+
+**Final author decisions (22 December 2026).** The author filled in all 24 rows of `second_reading_24.xlsx`.
+T461 BlockA2A and T543 GAMA are excluded. The author gave no reason in the sheet; the criterion recorded (IC2) is the one
+in the AI suggestion. The other 22 are included. **Result for the 36 candidates: 22 included, 14 excluded** (13 on a
+criterion, 1 because the full text could not be obtained, T200). Criterion codes for T146, T215, T445, T502, T001 and T093
+are still to be confirmed by the author.
+
+The 22 by RQ (draft coding, not yet confirmed by the author): RQ1 1, RQ2 3, RQ3 7, RQ4 11.
+
+AI labels against the 22 final inclusions (Include or Maybe counts as kept):
+
+| Run | Records kept, of 815 | Final inclusions kept |
+|---|---|---|
+| v1 | 399 | 22/22 |
+| v2 | 294 | 22/22 |
+| v3 | 182 | 22/22 |
+
+Every approved paper that an AI run missed at title/abstract level was later excluded at full text. Read this with care:
+the sample is small (22 of 22 gives a one-sided 95% lower bound of about 87%), papers the author excluded by title or
+abstract were not checked at full text apart from the 7 rechecked, and the same AI assistant gave suggestions before the
+final decisions, so these are not independent of the AI. The title/abstract recall figures above remain the
+independent comparison.
