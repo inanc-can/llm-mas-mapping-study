@@ -222,3 +222,9 @@ Decisions by the author, in `fulltext_36.csv`. First batch, 22 December 2026: 5 
 | T447 AutoBackdoor | EC4 |
 | T055 Atomic Task Graph | EC4 |
 | T074 Breaking the Secret | EC2 |
+
+**AI reading of the open papers (22 December 2026).** An AI assistant (Claude) read 30 of the 31 open papers from the
+arXiv PDFs and added three columns to `fulltext_36.csv`: "AI view (not a decision)", "Evidence from the full text" and
+"How much I read". For 13 papers some middle sections were skipped, and related work and appendices were mostly not read.
+T200 was not read (paywalled). Based on this reading, the draft sub-category of T018 and T199 and the draft research
+method of T445 were changed. The include/exclude decisions are made by the author.
