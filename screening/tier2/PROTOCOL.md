@@ -322,3 +322,5 @@ Batch 2 (22 December 2026): T597 RQ1-d, T749 RQ3-b, T700 RQ3-b, T554 RQ3-c. T597
 definitions the AI assistant proposed RQ1-d (the model builds the whole team before execution), and the author agreed.
 Batch 3 (22 December 2026): T059 RQ3-d, T617 RQ3-d, T094 RQ3-f, T100 RQ4-f. The author agreed with all four drafts. RQ3-c was
 added as the alternative for T617.
+Batch 4 (22 December 2026): T236 RQ4-a, T638 RQ4-a, T019 RQ4-a, T824 RQ4-c. T019 was drafted as RQ4-c; on rechecking, the AI
+assistant proposed RQ4-a (its main contribution is a robustness benchmark, like T638), and the author agreed.
