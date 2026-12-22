@@ -16,8 +16,8 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
 - [ ] **Rule R5 (new contribution, 2026-12-22):** applied only to the 17 papers so far. Decide whether to check the 134
   included papers against it (first candidates: P016, P033, P039, P052, P061, P077 and the other Solution Proposals). If it is used,
   add it to Table 1 / Sec. 4 and say it was set after screening.
-- [ ] **Independent AI review of the 17 papers:** see `screening/independent_review/COMPARISON.md`. Settle FlowSteer and IP Leakage Attacks
-  (reviewer disagrees; reason needed), and mention this review in the AI declaration if it is used.
+- [ ] **Independent AI review of the 17 papers:** see `screening/independent_review/COMPARISON.md`. FlowSteer and IP Leakage Attacks stay
+  excluded (author, 2026-12-22); write down the reason, and check that it does not also apply to P134 Prompt Infection, and mention this review in the AI declaration if it is used.
 - [ ] **AI declaration, addition:** Claude read the main text of 15 of these 17 papers and suggested decisions (2026-12-22).
 - [ ] **AI declaration** (2 TODOs): check each statement, put it in your own words, and say how you reviewed the AI-drafted text.
 - [ ] **Text drafted by Claude to reword:** abstract; Results Sec. 5.3 (new sentences, all of RQ4); Method: Tier-2 screening, AI trial,

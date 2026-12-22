@@ -8,7 +8,8 @@ which is left unchanged.
 ## Author decisions so far (2026-12-22)
 
 - **Include (7):** R16, R19, R20, R22, R24, R25, R26. Sub-categories and keywords still to be confirmed by the author.
-- **Exclude (2):** FlowSteer and IP Leakage Attacks, against the suggestion below. Reason still to be stated by the author.
+- **Exclude (2):** FlowSteer and IP Leakage Attacks, against the suggestion below; confirmed by the author after the
+  independent AI review, which also suggested including them. Reason still to be stated by the author.
 - **Not yet confirmed (8):** R17, R18, R21, R23, R27, R28, PrivAct, Shadows in the Code. They remain excluded as before.
 
 The suggestions below are kept as written before these decisions. The data and the paper are not updated yet.
