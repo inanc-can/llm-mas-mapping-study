@@ -228,3 +228,16 @@ arXiv PDFs and added three columns to `fulltext_36.csv`: "AI view (not a decisio
 "How much I read". For 13 papers some middle sections were skipped, and related work and appendices were mostly not read.
 T200 was not read (paywalled). Based on this reading, the draft sub-category of T018 and T199 and the draft research
 method of T445 were changed. The include/exclude decisions are made by the author.
+
+**Second batch of author decisions (22 December 2026).** 7 excluded, 1 included (T368); 23 open. Total so far: 12 excluded,
+1 included. Reasons in the author's words; mapping to criterion codes still to be confirmed by the author.
+
+| Record | Author's reason |
+|---|---|
+| T146 EvoRoute | "Not multi agent process" |
+| T215 Learning to Negotiate | "Not multi agent process" |
+| T445 Authenticated Delegation | "Not multi agent process" |
+| T502 DRAMA | IC3 not met and EC2 |
+| T001 Theater of Mind | No novel contribution to multi-agent systems |
+| T093 CoAgent | IC1 not met: agents need a shared goal |
+| T200 Intention-behavior consistency | Full text could not be obtained despite institutional access |
