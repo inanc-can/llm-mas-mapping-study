@@ -394,4 +394,4 @@ Rebuilt: 36 pages, no errors, no undefined citations or references.
 ### 2026-12-22 — P070 SALLMA retyped: Validation Research -> Solution Proposal (author decision)
 
 - The paper presents an architecture with a proof of concept and calls its observations anecdotal. Validation 125 -> 124 (94%), Solution Proposal 3 -> 4 (3%).
-- Research method unchanged (Experiment/Simulation); open question for the author.
+- Research method also changed: Experiment/Simulation -> Prototyping (125 -> 124, 3 -> 4), like the other three Solution Proposals.
