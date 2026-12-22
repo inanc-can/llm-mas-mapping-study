@@ -324,3 +324,5 @@ Batch 3 (22 December 2026): T059 RQ3-d, T617 RQ3-d, T094 RQ3-f, T100 RQ4-f. The 
 added as the alternative for T617.
 Batch 4 (22 December 2026): T236 RQ4-a, T638 RQ4-a, T019 RQ4-a, T824 RQ4-c. T019 was drafted as RQ4-c; on rechecking, the AI
 assistant proposed RQ4-a (its main contribution is a robustness benchmark, like T638), and the author agreed.
+Batch 5 (22 December 2026): T421 RQ4-b, T199 RQ4-b, T521 RQ4-b. The author changed T421 from the draft RQ4-c to RQ4-b and
+agreed with the other two.
