@@ -318,3 +318,5 @@ labels "Article" / "Journal Article" in the 112-paper corpus have not been check
 
 **Coding review.** Confirmed codings are marked in the column "Coding confirmed by author" of `fulltext_36.csv`.
 Batch 1 (22 December 2026): T018 RQ1-b, T473 RQ2-b, T113 RQ2-d, T368 RQ2-d. The author agreed with all four drafts.
+Batch 2 (22 December 2026): T597 RQ1-d, T749 RQ3-b, T700 RQ3-b, T554 RQ3-c. T597 was drafted as RQ3-b; on rechecking the
+definitions the AI assistant proposed RQ1-d (the model builds the whole team before execution), and the author agreed.
