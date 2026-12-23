@@ -2,20 +2,20 @@
 \label{sec:discussion}
 
 % >>> REWRITE (AI draft): discussion of RQ4
-RQ3 is the largest facet with 49 papers, followed by RQ4 with 36, RQ2
+\ai{RQ3 is the largest facet with 49 papers, followed by RQ4 with 36, RQ2
 with 25, and RQ1 with 23. In this section, I focus on RQ4: how earlier
 surveys treat its topics, what its papers address, how recent they are, and
-what the counts can and cannot show.
+what the counts can and cannot show.}
 
 Recent surveys of multi-agent systems that use large language models
-(LLMs) treat governance and failure recovery as open problems rather
-than as an organizing category. Tran et al.~\cite{tran2025collab}
-discuss governance in an open-problems paragraph titled ``Unified
-Governance.'' They call robust mechanisms to detect and recover from
+(LLMs) \aiedit{treat governance and failure recovery as open problems rather
+than as an organizing category.} Tran et al.~\cite{tran2025collab}
+\aiedit{discuss} governance in \aiedit{an open-problems paragraph titled} ``Unified
+Governance.'' \ai{They call robust mechanisms to detect and recover from
 failures vital for reliable multi-agent systems, but that paragraph
 cites no study of such mechanisms; elsewhere in the survey, failure
 handling appears only as a design consideration and in system
-descriptions such as Magentic-One's re-planning.
+descriptions such as Magentic-One's re-planning.}
 
 Guo et al.~\cite{guo2024survey} focus on hallucination in a subsection
 titled ``Addressing Hallucination'' (\S6.2). They explain that one
@@ -25,7 +25,7 @@ headings such as ``future work'' or ``challenges and opportunities''
 rather than integrating them into the core structure of the existing
 literature.
 
-The map suggests that these topics are no longer only future work. Of RQ4's
+\ai{The map suggests that these topics are no longer only future work. Of RQ4's
 36 papers, 23 ask how a system withstands faulty agents, malicious agents, or
 attacks: robustness (RQ4-a, 7 papers), topology-based security (RQ4-b, 10
 papers), and threat detection (RQ4-c, 6 papers). The other 13 ask what went
@@ -33,17 +33,17 @@ wrong after a failure, who is accountable, or how a person can supervise the
 agents: failure attribution and recovery (RQ4-d, 6 papers), trust
 infrastructure (RQ4-e, 4 papers), and observability (RQ4-f, 3 papers). Within
 RQ4, protecting a system has therefore received more attention than explaining
-or supervising it.
+or supervising it.}
 
-Failure attribution and recovery shows a similar imbalance on a smaller
+\ai{Failure attribution and recovery shows a similar imbalance on a smaller
 scale. Five of its six papers (Aegis, AgenTracer, VerifyMAS,
 StepFinder, and FAMAS) diagnose a failure in a completed run. Only MASC detects
 and corrects errors while the agents are still working. In this corpus,
 finding the cause of a failure has received more attention than
 recovering from it. All six papers were published in 2026, which is too
-short a period to describe a trend within the sub-category.
+short a period to describe a trend within the sub-category.}
 
-The count of six should not be read as the size of the field. Two widely
+\ai{The count of six should not be read as the size of the field. Two widely
 cited papers on multi-agent failure --- the Who\&When benchmark for
 automated failure attribution~\cite{zhang2025whichagent}, on which MASC and
 StepFinder are evaluated, and the study of why multi-agent LLM systems
@@ -53,9 +53,9 @@ candidates. Two possible reasons why the database search missed them are that
 the search string has no failure or recovery terms and that the databases cover
 preprints and machine-learning conferences poorly. Blame assignment and
 transactional rollback, which sit next to RQ4-d, are coded under RQ2-e
-(Section~\ref{sec:method:classification}).
+(Section~\ref{sec:method:classification}).}
 
-RQ4 is also the most recent facet. It holds one of the 9 papers from 2024
+RQ4 is \aiedit{also the most recent} facet. \ai{It holds one of the 9 papers from 2024
 (11\%), 9 of the 47 from 2025 (19\%), and 26 of the 77 from 2026 (34\%).
 It is the only facet whose share rises in both years. One reading is that
 RQ4 lags behind the other facets in time: the topologies and coordination
@@ -63,9 +63,9 @@ mechanisms studied in RQ1--RQ3 had to exist before their failures and
 weaknesses could be examined. The data are consistent with this reading but
 do not prove it. The corpus covers only three years, and forward
 snowballing favors recent papers because it collects work that cites the
-seeds.
+seeds.}
 
-How large RQ4 appears also depends on how the literature is searched and
+\ai{How large RQ4 appears also depends on how the literature is searched and
 screened. In the database results alone, it was the smallest facet; in the
 final corpus, it is the second largest (Table~\ref{tab:facet-stages}). Two
 steps explain most of this change. The first is snowballing. None of the 22
@@ -81,29 +81,29 @@ would be only two papers larger than RQ2 (Section~\ref{sec:method:validity}).
 Its rank should therefore be read with caution. For future mapping studies, this
 means that a facet can look neglected because of where the search was run, and
 that both snowballing and a second look at the exclusions can change the
-picture.
+picture.}
 
-RQ4 does not differ much from the other facets in how its papers are evaluated.
-Validation Research accounts for more than nine in ten papers in all four: RQ1
-has 21 out of 23 (91.3\%), RQ2 has 23 out of 25 (92.0\%), RQ3 has 46 out of
-49 (93.9\%), and RQ4 has 35 out of 36 (97.2\%). These shares are high partly
+\ai{RQ4 does not differ much from the other facets in how its papers are evaluated.}
+Validation Research accounts for \aiedit{more than nine in ten papers in all four:} RQ1
+has \aiedit{21} out of 23 \aiedit{(91.3\%),} RQ2 has \aiedit{23} out of \aiedit{25 (92.0\%),} RQ3 has \aiedit{46} out of
+\aiedit{49 (93.9\%),} and RQ4 has \aiedit{35} out of \aiedit{36 (97.2\%).} \ai{These shares are high partly
 because of how the studies were selected: a tool that combines known parts
 without a new mechanism or finding does not meet IC2, and such papers often have
 no evaluation (Section~\ref{sec:method:recheck}). The absence of Evaluation
 Research does not come from this rule, since none of the excluded papers had been
-coded as such. The field as a whole, not just RQ4, therefore remains at an
-early stage in which techniques are tested in the lab and not in practical use.
+coded as such.} The field as a whole, not just RQ4, \aiedit{therefore remains at} an
+early stage \aiedit{in which techniques are tested in the lab and not in practical use.}
 % <<< END REWRITE
 
 It is important to note that the same underlying technical
 object---the communication graph or topology connecting agents---
 appears across several distinct sub-categories within the
 classification scheme itself. For instance, RQ1-d (automatically
-generated architecture, e.g., G-Designer~\cite{gdesigner2025}) addresses the generation of
+generated architecture, e.g., \aiedit{G-Designer~\cite{gdesigner2025})} addresses the generation of
 this structure, RQ3-a (adaptive graph and topology routing, e.g.,
-Adaptive Graph Pruning~\cite{agp2025}) focuses on dynamic routing through it, and
-RQ4-b (topology-based security, e.g., NetSafe~\cite{netsafe2025}, Topology
-Linearization~\cite{topolinear2026})
+Adaptive Graph \aiedit{Pruning~\cite{agp2025})} focuses on dynamic routing through it, and
+RQ4-b (topology-based security, e.g., \aiedit{NetSafe~\cite{netsafe2025}, Topology
+Linearization~\cite{topolinear2026})}
 is concerned with defending it. This observation is illustrative rather
 than exhaustive, but it clearly demonstrates that the four-facet
 scheme---though established a priori and methodologically principled

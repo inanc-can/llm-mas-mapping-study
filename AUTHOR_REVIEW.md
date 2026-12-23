@@ -22,8 +22,10 @@ Red `[TODO: …]` markers in the PDF show every placeholder still open in the pa
 - [x] **Independent AI review of the 17 papers:** `screening/independent_review/COMPARISON.md`; described in Sec. 4.3 and the AI declaration (draft).
 - [ ] **AI declaration, addition:** a paragraph on the recheck and the AI review was drafted by Claude. Check it and reword it.
 - [ ] **AI declaration** (2 TODOs): check each statement, put it in your own words, and say how you reviewed the AI-drafted text.
-- [ ] **Text drafted by Claude to reword:** 16 passages, each marked in the LaTeX source. Search for `>>> REWRITE`; `<<< END REWRITE` closes it.
-  The markers are comments, so they do not show in the PDF. Delete them as you go (`scripts/strip_latex_comments.py` removes any left over).
+- [ ] **AI-written text to reword:** marked in color since 2026-12-23, found by comparing every sentence with the submitted seminar version.
+  Blue `\ai{...}` is written by AI; orange `\aiedit{...}` is a word AI changed or added in your sentence; `\aitable` is a table made by AI.
+  Remove the mark when you have rewritten the text. `\aimarksfalse` in main.tex hides all colors.
+  The 16 `>>> REWRITE` blocks are still there, but they missed about 20 shorter AI passages, and some of your own sentences are inside them: go by the colors.
 - [x] **Four borderline exclusions in Appendix B:** kept excluded without a recheck (author decision 2026-12-22). The paper says so.
 - [x] **Layout:** test build of the TUM package 2026-12-22, 46 pages, no errors, no undefined references.
 - **TUM LaTeX:** `sh scripts/make_tum_latex_zip.sh` writes `tum_latex/MAS_mapping_study.zip`. Once you edit there, that copy is the current one.

@@ -9,6 +9,12 @@ following the publication checklist from the supervisor (Habtom Kahsay Gidey).
 Each entry names the checklist item (P1–P7, S1–S7) it addresses. Git history
 holds the exact diffs; this file is the human-readable summary.
 
+## AI-written text marked (2026-12-23, branch `tier2-ai-screening`)
+- Every sentence of the report was compared with the submitted seminar version (9d2b009 and its PDF). Text written by AI is in `\ai{...}` (blue),
+  AI changes inside the author's sentences in `\aiedit{...}` (orange), AI-made tables behind `\aitable`. Switch: `\aimarkstrue` / `\aimarksfalse` in main.tex.
+- The wording did not change. Not marked: deletions, chart values (table values only partly), the generated list in Appendix A, the references.
+- `scripts/check_report_numbers.py` ignores the marks.
+
 ## Rewrite for the 133-paper draft (2026-12-22, branch `tier2-ai-screening`)
 - Rewrote the passages affected by the late changes: abstract, third contribution, criteria, corrections, rechecks, coding, validity, Discussion
   of RQ4, Conclusion, AI declaration (draft). All are AI drafts for the author to reword, marked `>>> REWRITE` in the source.

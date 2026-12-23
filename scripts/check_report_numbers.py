@@ -27,6 +27,20 @@ def check(ok, what):
         problems.append(what)
 
 
+def unmark(s):
+    """Drop the \\ai{...} and \\aiedit{...} marks (AI-written text) but keep their content."""
+    while m := re.search(r"\\ai(?:edit)?\{", s):
+        i, depth = m.end(), 1
+        while depth:
+            if s[i] == "\\":
+                i += 1
+            else:
+                depth += (s[i] == "{") - (s[i] == "}")
+            i += 1
+        s = s[:m.start()] + s[m.end():i - 1] + s[i:]
+    return s
+
+
 def main():
     wb = openpyxl.load_workbook(DATA_DIR / "Supplementary_Materials.xlsx", read_only=True)
     rows = list(wb["Included Studies"].iter_rows(min_row=4, values_only=True))
@@ -44,6 +58,9 @@ def main():
     pct = lambda k, digits=0: f"{100 * k / n:.{digits}f}"
 
     tex = {p.stem: p.read_text(encoding="utf-8") for p in [REPORT / "main.tex", *(REPORT / "sections").glob("*.tex")]}
+    preamble, body = tex["main"].split("\\begin{document}")  # the marks are defined in the preamble
+    tex = {k: unmark(v).replace("{}+", "+") for k, v in tex.items() if k != "main"}
+    tex["main"] = preamble + "\\begin{document}" + unmark(body)
     flat = {k: re.sub(r"\s+", " ", v) for k, v in tex.items()}
     res, dis, met = flat["results"], flat["discussion"], flat["method"]
 

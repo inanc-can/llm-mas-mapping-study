@@ -4,25 +4,25 @@
 \subsection{Corpus Demographics}
 \label{sec:results:demographics}
 
-The corpus mostly includes publications from the last two years, with 9
-papers from 2024, 47 from 2025, and 77 from 2026, and none earlier.
-Years are coded by the version of record (EC7), so a 2025 preprint
+The corpus mostly includes publications from the last two years, with \aiedit{9}
+papers from 2024, \aiedit{47 from 2025, and 77 from 2026,} and none earlier.
+\ai{Years are coded by the version of record (EC7), so a 2025 preprint
 published at a 2026 venue counts as 2026. The database query was run on
 7 July 2026, so papers that first appeared later in 2026 are largely
-missing (see Figure~\ref{fig:year-distribution}).
+missing (see Figure~\ref{fig:year-distribution}).}
 
-Most of the corpus comes from conference proceedings (93 of 133, 70\%),
+Most of the corpus comes from conference proceedings \aiedit{(93 of 133, 70\%),}
 with a few journal articles and preprints (see
-Figure~\ref{fig:venue-type}). Most studies evaluate their contribution by
+Figure~\ref{fig:venue-type}). \ai{Most studies evaluate their contribution by
 running it, in benchmark experiments or simulated settings (125 of 133,
-94\%; see Figure~\ref{fig:research-method}).
+94\%; see Figure~\ref{fig:research-method}).}
 
-Regarding research type, 94\% of the corpus is Validation Research
-according to Wieringa et al.'s classification~\cite{wieringa2006}, and no
-study is Evaluation Research: none evaluates a technique in real practical
-use (Table~\ref{tab:research-type}). Solution Proposals are rare (4 papers,
+Regarding research type, \aiedit{94\%} of the corpus is Validation Research
+according to \aiedit{Wieringa et al.'s classification~\cite{wieringa2006}, and no
+study is} Evaluation Research: \aiedit{none evaluates a technique in real practical
+use (Table~\ref{tab:research-type}).} \ai{Solution Proposals are rare (4 papers,
 3\%), partly because seven of them were excluded when the included studies were
-checked for a new contribution (Section~\ref{sec:method:recheck}).
+checked for a new contribution (Section~\ref{sec:method:recheck}).}
 
 \begin{figure}[htbp]
 \centering
@@ -58,7 +58,7 @@ checked for a new contribution (Section~\ref{sec:method:recheck}).
 \addlegendentry{RQ4}
 \end{axis}
 \end{tikzpicture}
-\caption{RQ facet composition of the corpus by publication year (n=133).}
+\caption{RQ facet composition of the corpus by publication year \aiedit{(n=133).}}
 \label{fig:year-distribution}
 \end{figure}
 
@@ -88,23 +88,23 @@ checked for a new contribution (Section~\ref{sec:method:recheck}).
   (18,{Preprint (arXiv)}) (7,{Conf.\ proc.\ (PMLR)})};
 \end{axis}
 \end{tikzpicture}
-\caption{Venue type distribution (n=133).}
+\caption{Venue type distribution \aiedit{(n=133).}}
 \label{fig:venue-type}
 \end{figure}
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Research Type distribution (Wieringa classification; n=133).}
+\caption{Research Type distribution (Wieringa classification; \aiedit{n=133).}}
 \label{tab:research-type}
 \begin{tabular}{@{}l r@{}}
 \toprule
 \textbf{Research Type} & \textbf{n (\%)} \\
 \midrule
-Validation Research & 125 (94\%) \\
-Solution Proposal & 4 (3\%) \\
-Philosophical Paper & 4 (3\%) \\
-Evaluation Research & 0 (0\%) \\
+Validation Research & \ai{125 (94\%)} \\
+Solution Proposal & \aiedit{4 (3\%)} \\
+Philosophical Paper & \aiedit{4 (3\%)} \\
+Evaluation Research & \ai{0 (0\%)} \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -135,17 +135,17 @@ Evaluation Research & 0 (0\%) \\
   (2,{Academic case study}) (1,{Mathematical analysis}) (1,{N/A (conceptual)})};
 \end{axis}
 \end{tikzpicture}
-\caption{Research Method distribution (n=133).}
+\caption{Research Method distribution \aiedit{(n=133).}}
 \label{fig:research-method}
 \end{figure}
 
 \subsection{Distribution Across Facets}
 \label{sec:results:facets}
 
-RQ3 is the largest facet, accounting for 49 of the 133 papers (37\%).
-RQ4 is second with 36 papers (27\%), followed by RQ2 with 25 (19\%) and
+RQ3 is the largest facet, accounting for \aiedit{49} of the \aiedit{133 papers (37\%).}
+\ai{RQ4 is second with 36 papers (27\%), followed by RQ2 with 25 (19\%) and
 RQ1 with 23 (17\%)
-(Figure~\ref{fig:rq-distribution}).
+(Figure~\ref{fig:rq-distribution}).}
 
 \begin{figure}[htbp]
 \centering
@@ -175,7 +175,7 @@ RQ1 with 23 (17\%)
   coordinates {(49,RQ3)};
 \end{axis}
 \end{tikzpicture}
-\caption{Distribution of the 133 included papers across the four RQ
+\caption{Distribution of the \aiedit{133} included papers across the four RQ
 facets. RQ1 -- Execution topologies \& structural paradigms; RQ2 --
 Coordination, state-sharing \& modular memory; RQ3 -- Dynamic routing,
 adaptive control \& negotiation (highlighted, the largest facet); RQ4 --
@@ -186,14 +186,14 @@ Governance, observability, verification \& recovery.}
 \subsection{The Systematic Map}
 \label{sec:results:map}
 
-The complete mapping of the 133 papers against the classification scheme
+The complete mapping of the \aiedit{133} papers against the classification scheme
 described in Section~\ref{sec:method:classification} is presented in
 Table~\ref{tab:subcategory-counts}, followed by a discussion of the four
 research-question facets.
 
 % >>> REWRITE (AI draft): Results by facet (sentences on added studies, all of RQ4)
 \textbf{RQ1 --- Execution Topologies and Structural Paradigms.} The largest
-cell in RQ1 is automatically generated architecture (RQ1-d, 9 papers), in
+cell in RQ1 is automatically generated architecture (RQ1-d, \aiedit{9} papers), in
 which the communication topology is learned or synthesized rather than
 predetermined by the designer. For instance, G-Designer~\cite{gdesigner2025}
 employs a graph neural network to develop the communication topology for
@@ -201,63 +201,63 @@ each task; SMoA (sparse mixture-of-agents)~\cite{smoa2025} minimizes dense
 pairwise interactions as the number of agents increases; AgentDropout
 ~\cite{agentdropout2025} dynamically removes agents from the topology to
 conserve tokens; OFA-MAS~\cite{ofamas2026} creates adaptive topologies
-using mixture-of-experts graph models; and MasRouter~\cite{masrouter2025}
+using mixture-of-experts graph models; \aiedit{and MasRouter~\cite{masrouter2025}
 selects the collaboration mode, the roles, and the model behind each agent
-before execution starts. In runtime-adaptive architectures (RQ1-b, 7
+before execution starts.} \ai{In runtime-adaptive architectures (RQ1-b, 7
 papers) the structure changes during execution; TIPEX~\cite{tipex2026},
 for instance, runs whole teams in parallel and schedules the agents inside
-a team by their dependencies. In contrast, the smaller hand-designed
-architecture cell (RQ1-a, 3 papers) fixes the topology at design time. One
+a team by their dependencies.} In contrast, the smaller hand-designed
+architecture cell (RQ1-a, \aiedit{3} papers) fixes the topology at design time. \ai{One
 paper on automatically generated architectures dates from 2024, four from
 2025, and four from 2026. These numbers are too small to establish a
-trend.
+trend.}
 
-\textbf{RQ2 --- Coordination, State-Sharing, and Modular Memory.} Three
-cells of similar size characterize this facet. Memory architectures (RQ2-a, 5
-papers) includes a four-tier hierarchical memory design, the RQ2 example
-paper in Table~\ref{tab:classification-schema} (active context through
+\textbf{RQ2 --- Coordination, State-Sharing, and Modular Memory.} \aiedit{Three
+cells of similar size} characterize this facet. Memory architectures (RQ2-a, \aiedit{5}
+papers) includes a four-tier hierarchical memory design, \aiedit{the RQ2 example
+paper in Table~\ref{tab:classification-schema}} (active context through
 semantic memory), and LEGOMem~\cite{legomem2026}, which breaks down past
 task trajectories into reusable procedural memory units instead of merely
-storing raw interaction history. Communication efficiency and redundancy
+storing raw interaction history. \ai{Communication efficiency and redundancy
 reduction (RQ2-d, 6 papers) lowers the cost of what agents exchange:
 DebateOCR~\cite{debateocr2026} passes the debate history on as an image,
 and Parallel-Synthesis~\cite{parallelsynthesis2026} merges parallel
-branches through the internal states of the model instead of their text.
+branches through the internal states of the model instead of their text.}
 Reflection, alignment, and credit
 assignment (RQ2-e, 6 papers) features SagaLLM~\cite{sagallm2025}, which
 introduces transactional safeguards --- context validation and rollback ---
 to multi-agent planning, and ``Who Gets the Reward \& Who Gets the
 Blame?''~\cite{rewardblame2025}, which links system-level evaluation
-outcomes back to individual agent training signals. In the smaller cell
+outcomes back to individual agent training signals. \ai{In the smaller cell
 on shared and selective memory (RQ2-b, 4 papers), Collaborative
 Memory~\cite{collabmemory2025} separates private from shared memory and
-controls access to both.
+controls access to both.}
 
 \textbf{RQ3 --- Dynamic Routing, Adaptive Control, and Negotiation.} RQ3 is
-the largest facet overall, comprising 49 papers (37\% of the corpus). It
+the largest facet overall, comprising \aiedit{49 papers (37\%} of the corpus). It
 divides into an engineering-oriented wing (adaptive routing, selection,
-and coordination control: RQ3-a, RQ3-b, RQ3-c; 24 papers) and a
+and coordination control: RQ3-a, RQ3-b, RQ3-c; \aiedit{24} papers) and a
 behavioral wing (debate, negotiation, cooperation, and communication:
-RQ3-d, RQ3-e, RQ3-f, RQ3-g; 25 papers). The largest single cell across the entire map
-is learned and rule-guided coordination control (RQ3-c, 12 papers). For
+RQ3-d, RQ3-e, RQ3-f, RQ3-g; \aiedit{25} papers). The largest single cell across the entire map
+is learned and rule-guided coordination control (RQ3-c, \aiedit{12} papers). For
 example, ProAgent~\cite{proagent2024} facilitates proactive cooperative
 planning for previously unseen teammates; Maestro~\cite{maestro2025}
 employs conditional listwise policy optimization to balance exploration
 and convergence during collaboration; Orchestrator~\cite{orchestrator2025}
 uses active-inference-based coordination with a monitoring mechanism for
-agent-environment dynamics; MLPO~\cite{mlpo2025} trains only a leader
+agent-environment dynamics; \aiedit{MLPO~\cite{mlpo2025} trains only a leader
 agent, which then guides untrained peers; and Adaptive
 Coopetition~\cite{coopetition2026} lets each agent decide in every round
-whether to build on a peer's reasoning or to ask a peer for criticism. Debate dynamics and failure modes
+whether to build on a peer's reasoning or to ask a peer for criticism.} \ai{Debate dynamics and failure modes
 (RQ3-d, 10 papers) is the largest cell of the behavioral wing. It includes
 AgentAuditor~\cite{agentauditor2026}, which checks the agents' reasoning
 paths so that a correct minority can overrule a wrong majority, and a study
 of debating judges that stops the debate once their agreement is
-stable~\cite{madjudges2025}.
+stable~\cite{madjudges2025}.}
 
 \textbf{RQ4 --- Governance, Observability, Verification, and Failure
-Recovery.} RQ4 is the second largest facet, containing 36 papers (27\%).
-Its two largest cells concern faulty or hostile agents. Robustness and
+Recovery.} RQ4 is the \aiedit{second largest} facet, containing \aiedit{36 papers (27\%).}
+\ai{Its two largest cells concern faulty or hostile agents. Robustness and
 resilience (RQ4-a, 7 papers) measures or improves how well a system keeps
 working when agents fail or are attacked: MAS-FIRE~\cite{masfire2026}
 injects 15 types of faults into three multi-agent systems, while
@@ -281,9 +281,9 @@ itself from agent to agent, while Xu et al.~\cite{agentsrogue2026} detect
 compromised agents from their internal activations and restore them instead of
 removing them. MAStitch~\cite{mastitch2026} needs no training: one agent checks
 each agent's log against its assigned role and tasks, and a second one combines
-these checks to find threats that span several agents.
+these checks to find threats that span several agents.}
 
-Failure attribution and recovery (RQ4-d) holds 6 papers, all dated 2026.
+\ai{Failure attribution and recovery (RQ4-d) holds 6 papers, all dated 2026.
 Five of them diagnose failures in completed runs. Aegis~\cite{aegis2025}
 contributes an automated error-generation and attribution dataset
 addressing the lack of labeled failure data;
@@ -299,22 +299,22 @@ MASC~\cite{masc2025}, corrects errors during execution, using
 unsupervised step-level anomaly detection to prevent cascading errors. Two
 neighbouring mechanisms, blame assignment and transactional rollback, are
 coded under RQ2-e by the boundary rule in
-Section~\ref{sec:method:classification}.
+Section~\ref{sec:method:classification}.}
 
-Trust, verification, and accountability infrastructure (RQ4-e, 4 papers)
+Trust, verification, and accountability infrastructure (RQ4-e, \aiedit{4} papers)
 includes a study revealing that increasing inter-agent trust can heighten
 security exposure, termed a trust-vulnerability
 paradox~\cite{trustparadox2026}, and a paper formalizing the definitions of
 inter-agent responsibility and relationships for governance
-purposes~\cite{accountabletactic2025}. Observability and human oversight
+purposes~\cite{accountabletactic2025}. \ai{Observability and human oversight
 (RQ4-f, 3 papers) includes Colosseum~\cite{colosseum2026}, which audits
-cooperative agents for hidden collusion.
+cooperative agents for hidden collusion.}
 % <<< END REWRITE
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Sub-category counts per RQ facet (n=133; 22 sub-categories total).}
+\caption{Sub-category counts per RQ facet \aiedit{(n=133;} 22 sub-categories total).}
 \label{tab:subcategory-counts}
 \begin{tabular}{@{}l >{\raggedright\arraybackslash}p{0.62\linewidth} r@{}}
 \toprule
@@ -325,10 +325,10 @@ cooperative agents for hidden collusion.
 RQ1-a & Static / hand-designed architecture & 3 \\
 RQ1-b & Runtime-adaptive architecture & 7 \\
 RQ1-c & Reference architectures \& conceptual models & 4 \\
-RQ1-d & Automatically generated architecture & 9 \\
+RQ1-d & Automatically generated architecture & \aiedit{9} \\
 \addlinespace
 
-\multicolumn{2}{@{}l}{\textit{RQ2 -- Coordination, state-sharing \& modular memory (25)}} \\
+\multicolumn{2}{@{}l}{\textit{RQ2 -- Coordination, state-sharing \& modular memory (\aiedit{25})}} \\
 RQ2-a & Memory architectures & 5 \\
 RQ2-b & Shared \& selective memory sharing & 4 \\
 RQ2-c & Structured \& formal communication protocols & 4 \\
@@ -336,17 +336,17 @@ RQ2-d & Communication efficiency \& redundancy reduction & 6 \\
 RQ2-e & Reflection, alignment \& credit assignment & 6 \\
 \addlinespace
 
-\multicolumn{2}{@{}l}{\textit{RQ3 -- Dynamic routing, adaptive control \& negotiation (49)}} \\
+\multicolumn{2}{@{}l}{\textit{RQ3 -- Dynamic routing, adaptive control \& negotiation (\aiedit{49})}} \\
 RQ3-a & Adaptive graph / topology routing & 5 \\
 RQ3-b & Expert / agent selection \& scheduling & 7 \\
-RQ3-c & Learned \& rule-guided coordination control & 12 \\
+RQ3-c & Learned \& rule-guided coordination control & \ai{12} \\
 RQ3-d & Debate dynamics \& failure modes & 10 \\
 RQ3-e & Negotiation \& bargaining & 3 \\
 RQ3-f & Cooperation emergence \& social norms & 8 \\
 RQ3-g & Communication \& language effects & 4 \\
 \addlinespace
 
-\multicolumn{2}{@{}l}{\textit{RQ4 -- Governance, observability, verification \& recovery (36)}} \\
+\multicolumn{2}{@{}l}{\textit{RQ4 -- Governance, observability, verification \& recovery (\aiedit{36})}} \\
 RQ4-a & Robustness \& resilience to faulty / malicious agents & 7 \\
 RQ4-b & Topology-based security: attack surface \& defense & 10 \\
 RQ4-c & Runtime threat detection \& adversarial defense & 6 \\
@@ -401,9 +401,9 @@ RQ4-f & Observability \& human oversight & 3 \\
 \end{axis}
 \end{tikzpicture}
 \caption{Paper counts for all 22 Level-2 sub-categories, as four
-small-multiple panels colored by RQ facet (n=133; blue = RQ1,
-orange = RQ2, aqua = RQ3, yellow = RQ4). The largest cell is RQ3-c
-(n=12); no cell holds fewer than three papers. IDs and full sub-category definitions are given in
+small-multiple panels colored by RQ facet \aiedit{(n=133;} blue = RQ1,
+orange = RQ2, aqua = RQ3, yellow = RQ4). \ai{The largest cell is RQ3-c
+(n=12); no cell holds fewer than three papers.} IDs and full sub-category definitions are given in
 Table~\ref{tab:subcategory-counts}.}
 \label{fig:subcategory-map}
 \end{figure}

@@ -6,9 +6,9 @@ mapping study was conducted following Petersen et al.\ \cite{petersen2008,peters
 A mapping study was chosen because the goal is to explore the structure of
 a young and fast-growing research area---which topics are studied and
 which are not---rather than answering a specific question, as a systematic
-literature review does. The protocol was defined in advance. Two of its
+literature review does. \ai{The protocol was defined in advance. Two of its
 criteria were made more precise after screening, and the affected decisions
-were checked again (Section~\ref{sec:method:recheck}). The following
+were checked again (Section~\ref{sec:method:recheck}).} The following
 subsections describe each phase---search, study selection, data
 extraction, and classification---while Fig.~\ref{fig:funnel} summarises
 the screening flow.
@@ -31,7 +31,7 @@ different aspect of the multi-agent orchestration problem. They focus on
 the mechanisms used in the field rather than assessing the effectiveness
 of specific methods. Petersen et al.\ note that when a suitable prior
 classification exists, adopting it as a baseline can enhance comparability
-across mapping studies (\S5.1.3 of~\cite{petersen2015}). RQ1--RQ3
+across mapping studies \aiedit{(\S5.1.3 of~\cite{petersen2015}).} RQ1--RQ3
 reflect the organizing dimensions identified in recent surveys of
 LLM-based multi-agent systems \cite{tran2025collab,guo2024survey} and
 align with the classical distinction among agent organization,
@@ -92,15 +92,15 @@ conventions of each digital library:
     \texttt{TITLE-ABS-KEY(...)}.
 \end{itemize}
 
-The review covers publications from 2023 onward (Inclusion Criterion
+\aiedit{The review covers} publications from 2023 onward (Inclusion Criterion
 IC4), reflecting that LLM-based multi-agent systems emerged as a
 distinct paradigm primarily after the broad availability of GPT-4 and
-related instruction-tuned models in early 2023. Only the Scopus query
+related instruction-tuned models in early 2023. \ai{Only the Scopus query
 enforced this in the search string (publication years 2023--2027, which
 also admits records already dated 2027); the IEEE Xplore and ACM queries
 had no year filter, and IC4 was applied during screening. Of the 3,176
 records, three IEEE records carry a year before 2023 and four Scopus
-records are dated 2027; none of them is in the final corpus. All queries were executed
+records are dated 2027; none of them is in the final corpus.} All queries were executed
 on 7 July 2026. Complete, reproducible query strings and yield counts are
 provided in Table~\ref{tab:search-strings}.
 
@@ -111,7 +111,7 @@ provided in Table~\ref{tab:search-strings}.
 \label{tab:search-strings}
 \begin{tabular}{@{}lp{8.4cm}r@{}}
 \hline
-\textbf{Database} & \textbf{Query String / Specification} & \textbf{Yield} \\
+\textbf{Database} & \textbf{Query String / Specification} & \aiedit{\textbf{Yield}} \\
 \hline
 \textbf{ACM DL} &
 \texttt{([[Abstract: "large language model"] OR [Abstract: "llm"] OR [Abstract: "foundation model"]] AND [[Abstract: "multi-agent"] OR [Abstract: "multiagent"] OR [Abstract: "multi-agent system"] OR [Abstract: "mas"] OR [Abstract: "multi-agent framework"]] AND [[All: "orchestration"] OR [All: "coordination"] OR [All: "delegation"] OR [All: hierarch*] OR [All: "role"] OR [All: "decision making"] OR [All: "topology"]])}
@@ -136,7 +136,7 @@ provided in Table~\ref{tab:search-strings}.
   \begin{table}[htbp]
   \centering
   \small
-  \caption{Inclusion criteria. IC3 identifies an eligible
+  \caption{\aiedit{Inclusion criteria.} IC3 identifies an eligible
   class of approaches; reinforcement learning was not required for
   inclusion.}
   \label{tab:eligibility-criteria}
@@ -153,11 +153,11 @@ provided in Table~\ref{tab:search-strings}.
   IC2 &
   Studies whose primary contribution concerned general-purpose
   orchestration abstractions, state management, workflow routing,
-  communication topologies, context memory, or delegation, or the
+  communication topologies, context memory, or delegation, \aiedit{or the
   governance of multi-agent systems: robustness, security, verification,
-  accountability, observability, or failure attribution and recovery. The
+  accountability, observability, or failure attribution and recovery.} \ai{The
   contribution had to concern the multi-agent system itself, not single
-  prompts, the underlying model, or agents in general.
+  prompts, the underlying model, or agents in general.}
   Computer-science testbeds were eligible when the core contribution
   was the orchestration mechanism. \\
   \addlinespace
@@ -168,17 +168,17 @@ provided in Table~\ref{tab:search-strings}.
   learning or decision-theoretic techniques are additionally used within
   it (e.g., as a sub-policy the LLM invokes). Reinforcement learning was
   not required for inclusion, and its presence alone does not determine
-  eligibility -- see EC3. For studies whose contribution analyses
+  eligibility -- see EC3. \ai{For studies whose contribution analyses
   such systems (e.g., failure attribution), IC3 applies to the system
-  being analysed, not to the analysis technique. \\
+  being analysed, not to the analysis technique.} \\
   \addlinespace
 
   IC4 &
-  English-language conference (including peer-reviewed workshop) or
+  English-language conference \aiedit{(including peer-reviewed workshop)} or
   journal papers, arXiv preprints,
   official framework documentation, or active open-source framework
-  repositories, published or updated from 2023 onward (no
-  documentation or repository was returned by the search or included). \\
+  repositories, published or updated from 2023 onward \aiedit{(no
+  documentation or repository was returned by the search or included).} \\
   
   \bottomrule
   \end{tabular}
@@ -187,7 +187,7 @@ provided in Table~\ref{tab:search-strings}.
   \begin{table}[htbp]
   \centering
   \small
-  \caption{Exclusion criteria.}
+  \caption{\aiedit{Exclusion criteria.}}
   \label{tab:exclusion-criteria}
   \begin{tabular}{@{}l >{\raggedright\arraybackslash}p{0.84\linewidth}@{}}
   \toprule
@@ -242,7 +242,7 @@ provided in Table~\ref{tab:search-strings}.
   IC4), not just one.
 
 % >>> REWRITE (AI draft): clarified criteria
-  Two points about IC2 were made explicit after screening. First, its
+  \ai{Two points about IC2 were made explicit after screening. First, its
   original wording did not name governance, robustness, security, or failure
   handling, although RQ4 covers these topics and studies on them had been
   included from the start. The wording in
@@ -251,26 +251,26 @@ provided in Table~\ref{tab:search-strings}.
   separates similar studies on failure. Aegis, StepFinder, and VerifyMAS are
   included because they attribute failures in the joint runs of several
   agents. Who\&When Pro is excluded because it covers agents in general,
-  and AgentFixer because it mostly checks single prompts and outputs.
+  and AgentFixer because it mostly checks single prompts and outputs.}
 
-  Second, a paper meets IC2 only if it contributes something new: a method or
+  \ai{Second, a paper meets IC2 only if it contributes something new: a method or
   mechanism, evidence on how multi-agent systems behave, or a measurement
   that leads to a conclusion. A tool that only combines known parts, or a
   measurement without a conclusion, does not meet it. This contribution rule
   asks whether there is a contribution, not how large it is.
   The passage ``Rechecks After Screening'' below describes which
-  earlier decisions were checked against the two points and what changed.
+  earlier decisions were checked against the two points and what changed.}
 % <<< END REWRITE
 
   Exclusion Criteria (EC1--EC7) aim to eliminate papers that do not
   contribute to the research questions, including vertical-domain
   applications, robotics, non-LLM reinforcement learning, single-agent
-  systems, non-primary records, surveys, and duplicates. The criteria are listed in
-  Tables~\ref{tab:eligibility-criteria} and~\ref{tab:exclusion-criteria}. Following EC7,
+  systems, non-primary records, surveys, and duplicates. \aiedit{The} criteria are \aiedit{listed in
+  Tables~\ref{tab:eligibility-criteria} and~\ref{tab:exclusion-criteria}.} \ai{Following EC7,
   a study that exists as both a preprint and a peer-reviewed version is
   counted once: publication year and venue are coded by the version of
   record as of 29 November 2026 (22 December 2026 for the 29 studies added later), and studies with no peer-reviewed version
-  by then are coded as preprints. Among the criteria, the
+  by then are coded as preprints.} Among \aiedit{the criteria,} the
   EC1/IC2 boundary required the closest judgment.
 
   Unlike robotics, code generation is not automatically domain-specific: a
@@ -279,7 +279,7 @@ provided in Table~\ref{tab:search-strings}.
   domain-independence judgment hard to read directly off the evaluation
   section alone. The deciding question was therefore whether the
   contribution was separable from its software-engineering evaluation, or
-  entangled with it. TheBotCompany~\cite{thebotcompany2026} was excluded on these grounds: its
+  entangled with it. \aiedit{TheBotCompany~\cite{thebotcompany2026}} was excluded on these grounds: its
   mechanism --- a milestone-driven state machine with agents hired and retired
   based on project needs --- was defined in software-engineering terms and
   evaluated solely within the context of real-world software-engineering
@@ -312,7 +312,7 @@ provided in Table~\ref{tab:search-strings}.
     \node[box] (n3) at (0, 6.8)   {After title screening: 1{,}354};
     \node[box] (n4) at (0, 5.2)   {After abstract screening: 192};
     \node[box] (n5) at (0, 3.6)   {Full-text included: 93};
-    \node[box] (n6) at (0, 1.2)   {Final corpus: 133};
+    \node[box] (n6) at (0, 1.2)   {Final corpus: \aiedit{133}};
 
     \draw[->, thick] (n1) -- (n2);
     \draw[->, thick] (n2) -- (n3);
@@ -329,20 +329,20 @@ provided in Table~\ref{tab:search-strings}.
       \textbf{Corrections applied to the 93\\full-text includes:}\\[2pt]
       $-$8 \, keywording-pass re-read exclusions\\
       $+$9 \, fill-down-error reinstatements\\
-      $+$16 \, Tier-1 snowballing inclusions\\
+      $+$16 \, \aiedit{Tier-1} snowballing inclusions\\
       $+$2 \, gap check reclassifications\\
-      $+$22 \, Tier-2 snowballing inclusions\\
-      $+$7 \, recheck of earlier exclusions\\
-      $-$8 \, check of included studies\\[2pt]
-      $93 - 8 + 9 + 16 + 2 + 22 + 7 - 8$\\$= 133$
+      \ai{$+$22 \, Tier-2 snowballing inclusions}\\
+      \ai{$+$7 \, recheck of earlier exclusions}\\
+      \ai{$-$8 \, check of included studies}\\[2pt]
+      $93 - 8 + 9 + 16 + 2 \aiedit{{}+ 22 + 7 - 8}$\\$\aiedit{= 133}$
     };
     \draw[->, thick, dashed] (n5.east) -- ++(0.5,0) |- (side.west);
     \draw[->, thick, dashed] (side.south) |- ++(0,-1.0) -| (n6.east);
   \end{tikzpicture}
   \caption{Screening flow from the 3{,}176 imported records to the final
-  corpus of 133 studies. The main funnel (left) narrows monotonically to
+  corpus of \aiedit{133} studies. The main funnel (left) narrows monotonically to
   93 full-text includes; the side panel (right) details the
-  seven corrections -- five additive, two subtractive -- applied afterward to
+  \aiedit{seven corrections -- five additive, two} subtractive -- applied afterward to
   reach the final count (Section~\ref{sec:method:selection}).}
   \label{fig:funnel}
   \end{figure}
@@ -369,26 +369,26 @@ provided in Table~\ref{tab:search-strings}.
   screening pipeline.
 
 % >>> REWRITE (AI draft): corrections to the corpus
-  \textbf{Corrections.} Seven later steps changed the 93 first-pass
-  inclusions into the final corpus of 133 studies:
+  \aiedit{\textbf{Corrections.}} \ai{Seven later steps changed the 93 first-pass
+  inclusions into the final corpus of 133 studies:}
   \begin{itemize}
-    \item \emph{Keywording re-read ($-8$).} Closer reading excluded eight
+    \item \ai{\emph{Keywording re-read ($-8$).} Closer reading excluded eight
       studies from the database search: four did not meet IC2, one did not
       meet IC1, two were vertical-domain applications (EC1), and one was a
-      duplicate journal version (EC7).
-    \item \emph{Fill-down error ($+9$).} Nine studies had been excluded
+      duplicate journal version (EC7).}
+    \item \ai{\emph{Fill-down error ($+9$).} Nine studies had been excluded
       by mistake through a spreadsheet error and were reinstated
-      (Section~\ref{sec:method:validity}).
-    \item \emph{Tier-1 snowballing ($+16$).} This number is net of one
-      inclusion that the keywording re-read removed.
-    \item \emph{Gap check ($+2$).} Every full-text exclusion without a
+      (Section~\ref{sec:method:validity}).}
+    \item \ai{\emph{Tier-1 snowballing ($+16$).} This number is net of one
+      inclusion that the keywording re-read removed.}
+    \item \ai{\emph{Gap check ($+2$).} Every full-text exclusion without a
       recorded reason was reviewed. While the missing reasons were added,
-      two papers were found to meet the inclusion criteria.
-    \item \emph{Tier-2 snowballing ($+22$).} Both tiers are described under
-      ``Forward Snowballing'' below.
-    \item \emph{Recheck of earlier exclusions ($+7$)} and \emph{check of the
+      two papers were found to meet the inclusion criteria.}
+    \item \ai{\emph{Tier-2 snowballing ($+22$).} Both tiers are described under
+      ``Forward Snowballing'' below.}
+    \item \ai{\emph{Recheck of earlier exclusions ($+7$)} and \emph{check of the
       included studies ($-8$).} Both are described under
-      ``Rechecks After Screening'' below.
+      ``Rechecks After Screening'' below.}
   \end{itemize}
 % <<< END REWRITE
 
@@ -407,40 +407,40 @@ provided in Table~\ref{tab:search-strings}.
 
   \textbf{Retrieval.} Forward citations for the 20 seed papers were
   retrieved via Semantic Scholar, yielding 1,126 citing records. Of
-  these, 1,041 were unique; 17 were already in the 93-paper corpus,
+  these, 1,041 were unique; \aiedit{17} were already in the \aiedit{93-paper corpus,
   leaving 1,024 new candidates, and a manual triage removed 14 further
-  records as non-English or venue-index entries, leaving 1,010. Of these,
-  62 were identified as surveys and excluded (EC6), leaving 948
+  records as non-English or venue-index entries, leaving 1,010.} \aiedit{Of these,}
+  62 were identified as surveys and excluded \aiedit{(EC6),} leaving 948
   candidates for primary studies.
 
   \textbf{Tiering.} The candidates were organized into tiers based on the
   number of seed papers that cited them. Tier 1 includes 60 papers cited
   by two or more seed papers, which were screened individually according
   to the same inclusion and exclusion criteria used in the database search. Tier 2 encompasses the remaining
-  888 papers, each cited by only a single seed paper. These were screened
-  later, after the Tier-1 studies had been classified, as described below.
+  888 papers, each cited by only a single seed paper. \ai{These were screened
+  later, after the Tier-1 studies had been classified, as described below.}
 
-  \textbf{Tier-1 outcome.} Screening of the 60 Tier-1 candidates yielded 17
+  \ai{\textbf{Tier-1 outcome.}} Screening of the 60 Tier-1 candidates yielded 17
   inclusions and 43 exclusions under the same criteria applied throughout
   the review. One of the 17 -- TheBotCompany -- was subsequently excluded
-  during the later keywording-pass re-read, leaving 16. The recheck of earlier
-  exclusions later added four more (see ``Rechecks After Screening''), so 20 of the 60 Tier-1 candidates are
+  during the later keywording-pass re-read, leaving 16. The \aiedit{recheck of earlier
+  exclusions later added four more (see ``Rechecks After Screening''), so 20} of the 60 Tier-1 candidates \aiedit{are}
   in the final corpus.
 
 % >>> REWRITE (AI draft): Tier-2 screening and AI trial
-  \textbf{Tier-2 screening.} Of the 888 Tier-2 candidates, 73 had already
+  \ai{\textbf{Tier-2 screening.} Of the 888 Tier-2 candidates, 73 had already
   been decided earlier in the review: 65 at title or abstract screening, 5
   at full text, and 3 were already included. The remaining 815 were screened
   against the same criteria, first by title and then by abstract
   (Table~\ref{tab:tier2-flow}). A reason was recorded for each exclusion at
-  full text, but not at the title and abstract stages.
+  full text, but not at the title and abstract stages.}
 
   \begin{table}[htbp]
   \centering
   \small
-  \caption{Screening of the Tier-2 snowball candidates.}
+  \caption{\ai{Screening of the Tier-2 snowball candidates.}}
   \label{tab:tier2-flow}
-  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.62\linewidth} r r r@{}}
+  \aitable \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.62\linewidth} r r r@{}}
   \toprule
   \textbf{Stage} & \textbf{In} & \textbf{Out} & \textbf{Kept} \\
   \midrule
@@ -453,21 +453,21 @@ provided in Table~\ref{tab:search-strings}.
   \end{tabular}
   \end{table}
 
-  Seven candidates that had been excluded by title or abstract were
+  \ai{Seven candidates that had been excluded by title or abstract were
   returned to full-text screening. They came from a separate list of 15
   Tier-2 titles on failure attribution, fault injection, fault tolerance, or
   recovery, compiled earlier to examine sub-category RQ4-d. Three of the
   seven were included and four were excluded. The 18 full-text exclusions
   were made because IC1 (5) or IC2 (8) was not met, under EC2 (2) or EC4 (2),
-  and in one case because the full text could not be obtained.
+  and in one case because the full text could not be obtained.}
 
-  A title match of the full candidate pool against the final corpus finds
+  \ai{A title match of the full candidate pool against the final corpus finds
   46 candidates: the 20 Tier-1 and 22 Tier-2 inclusions, and four Tier-2
   titles that entered the corpus through the database search (two in the
   fill-down-error reinstatement, one in the gap check, and one in the recheck
-  of earlier exclusions).
+  of earlier exclusions).}
 
-  \textbf{AI pre-screening trial.} Before the Tier-2 screening, a large
+  \ai{\textbf{AI pre-screening trial.} Before the Tier-2 screening, a large
   language model (Claude Opus 5.5) labelled all 815 records from title and
   abstract, using three successive versions of a prompt. The aim was to
   reduce the number of records to read, on the condition that the model kept
@@ -478,7 +478,7 @@ provided in Table~\ref{tab:search-strings}.
   screened all 815 records. The screening tool did not show the labels, but
   the author had seen part of them while revising the prompt. The protocol,
   the prompts, all labels, and the author's decisions are in
-  \texttt{screening/tier2/}.
+  \texttt{screening/tier2/}.}
 % <<< END REWRITE
 
   \textbf{Backward Snowballing.} Backward snowballing was deprioritized.
@@ -487,30 +487,30 @@ provided in Table~\ref{tab:search-strings}.
   fall outside this timeframe. This limitation reduces the expected
   benefit of pursuing this direction relative to the effort required.
 
-  \subsubsection{Rechecks After Screening}
+  \subsubsection{\texorpdfstring{\ai{Rechecks After Screening}}{Rechecks After Screening}}
   \label{sec:method:recheck}
 
 % >>> REWRITE (AI draft): rechecks after screening
-  After the Tier-2 screening, the corpus held 134 studies. Two rechecks then
+  \ai{After the Tier-2 screening, the corpus held 134 studies. Two rechecks then
   applied the clarified IC2 and the contribution rule to earlier decisions:
-  the first to selected exclusions, the second to all included studies.
+  the first to selected exclusions, the second to all included studies.}
 
-  \textbf{Recheck of earlier exclusions.} Seventeen exclusions were examined
+  \ai{\textbf{Recheck of earlier exclusions.} Seventeen exclusions were examined
   again. Thirteen concerned governance, failure attribution, or recovery: six
   had been excluded at the abstract stage of the database search and seven in
   Tier 1. The other four were Tier-1 studies on security or privacy that had
   been excluded under the original wording of IC2. The full texts of all 17
   were read; for two articles, the version read was the preprint and not the
-  published one.
+  published one.}
 
-  Seven studies were included: three from the database
+  \ai{Seven studies were included: three from the database
   search~\cite{famas2026,coopetition2026,mastitch2026} and four from
   Tier 1~\cite{upstream2025,openevoshield2026,nodecontribution2026,agentsrogue2026}.
   Ten remained excluded: six because IC2 was not met, two under EC1, one
   under EC4, and one because its authors had withdrawn it, which was treated
-  as a non-primary record (EC5).
+  as a non-primary record (EC5).}
 
-  An AI assistant read the 17 full texts and suggested a decision for each
+  \ai{An AI assistant read the 17 full texts and suggested a decision for each
   paper. Three further runs of an AI model then reviewed the papers in
   separate parts without being shown these suggestions; for two papers,
   MAStitch and Mosaic, these runs had only the abstracts. This review was not
@@ -518,28 +518,28 @@ provided in Table~\ref{tab:search-strings}.
   it, and both opinions came from the same model family, so their agreement is
   weak evidence. The author made the final decisions. They differ from both AI
   opinions on three papers, FlowSteer, IP Leakage Attacks, and Mosaic, which
-  the author excluded.
+  the author excluded.}
 
-  \textbf{Check of the included studies.} The 134 studies included before the
+  \ai{\textbf{Check of the included studies.} The 134 studies included before the
   recheck were then checked against the contribution rule. An AI assistant
   did the first pass, mostly from abstracts, and flagged 17 papers for a
   closer look. The author excluded eight of them and confirmed the other nine.
   Seven of the eight were excluded under IC2 after their full texts had been
   read, because they combine known parts without a new mechanism or finding.
   The eighth was excluded under IC3: in that study, prediction models and a
-  consensus algorithm coordinate the system, and the LLMs only execute tasks.
+  consensus algorithm coordinate the system, and the LLMs only execute tasks.}
 
-  This check also changes the distribution of research types. All seven
+  \ai{This check also changes the distribution of research types. All seven
   studies excluded under IC2 had been coded as Solution Proposals. Without the
   check, the corpus would hold 141 studies, 11 of them Solution Proposals
   (8\%) instead of 4 of 133 (3\%). All decisions, AI suggestions, and reviews
-  are in \texttt{screening/}.
+  are in \texttt{screening/}.}
 % <<< END REWRITE
 
 \subsection{Data Extraction}
 \label{sec:method:extraction}
 
-Each of the 133 included papers was coded using a standardized extraction
+Each of the \aiedit{133} included papers was coded using a standardized extraction
 schema consisting of four fields: Venue, Research Type, Research
 Method, and the corresponding Research Question. Petersen et
 al.~\cite{petersen2015} (\S5.1.3) recommend venue, research type, and
@@ -552,7 +552,7 @@ Research Type required more careful judgment and was assigned based on
 explicit decision rules rather than informal coding. This is motivated by
 Wohlin et al.'s finding, reported by Petersen et
 al.~\cite{petersen2015,wohlin2013}, that two independent teams applying
-Wieringa et al.'s classification~\cite{wieringa2006} of the same set of articles agreed on Research
+\aiedit{Wieringa et al.'s classification~\cite{wieringa2006}} of the same set of articles agreed on Research
 Type in only 33\% of cases -- a low-reliability finding revisited in the
 discussion of classification reliability in
 Section~\ref{sec:method:validity}.
@@ -565,14 +565,14 @@ was a formal or conceptual framework rather than a system or evaluation;
 and as \emph{Evaluation} if it assessed a system in practical use, rather
 than in a controlled experimental setting.
 
-For Research Method, benchmark experiments and simulation runs are
+\ai{For Research Method, benchmark experiments and simulation runs are
 reported as one category, \emph{Experiment/Simulation}. In this corpus
 the two are hard to separate (most studies run their system on
 benchmarks or in simulated multi-agent settings), and an earlier split
-into two categories was not applied consistently.
+into two categories was not applied consistently.}
 
 % >>> REWRITE (AI draft): coding of the later studies
-For the 29 studies added later (22 from Tier 2 and seven from the recheck),
+\ai{For the 29 studies added later (22 from Tier 2 and seven from the recheck),
 these rules were written out in more detail before coding, following Petersen
 et al.~\cite{petersen2008,petersen2015}: the research method had to be
 consistent with the research type, a paper using several methods was coded by
@@ -581,11 +581,11 @@ method, and the sub-category. An AI assistant drafted the values and reasons
 from the full texts, and the author reviewed each paper and confirmed or
 changed the draft. Three sub-categories changed during this review, all among
 the Tier-2 studies. For MAStitch, the draft was first made from the abstract
-and then checked against the full text.
+and then checked against the full text.}
 % <<< END REWRITE
 
 Data extraction was conducted for every paper that passed full-text
-screening. Consequently, all 133 entries in the post-screening record
+screening. Consequently, all \aiedit{133} entries in the post-screening record
 correspond to a row in the extraction record.
 
 \subsection{Analysis and Classification}
@@ -603,8 +603,8 @@ the SMS guidelines~\cite{petersen2015} (\S5.1.3). For this study, the
 method was applied as a five-step procedure. First, each paper's
 abstract was open-coded; when the abstract was insufficient to identify
 the paper's contribution, the full text was consulted, which was
-necessary for 10 of the first 112 papers. For the 29 studies added later (22
-from Tier 2 and seven from the recheck), the full text was used throughout.
+necessary for 10 of the \aiedit{first 112 papers.} \ai{For the 29 studies added later (22
+from Tier 2 and seven from the recheck), the full text was used throughout.}
 Second, 2--4 keywords describing the paper's contribution or mechanism
 were extracted for each paper. Third, keywords were pooled separately
 within each of the four RQ facets. Fourth, the pooled keywords were
@@ -614,7 +614,7 @@ finalized, and each paper was assigned to a single sub-category, after
 which sub-category counts were calculated.
 
 % >>> REWRITE (AI draft): AI support in keywording, later studies
-An AI assistant supported this coding. For the first 58 entries of the
+\ai{An AI assistant supported this coding. For the first 58 entries of the
 keywording log, the author extracted the keywords. For entries 59 to 120, the
 assistant proposed keywords, which the author checked against the abstract and
 edited where necessary. For RQ1 and RQ2, the author built the clusters in small
@@ -625,9 +625,9 @@ access to the author's scheme. It arrived at the same 22 sub-categories and
 placed 110 papers (98\%) in the same one; the author reviewed the two
 differences and kept the original coding. This is a consistency check and not a
 second human coding, because the AI run worked with the keywords that the
-author had already confirmed.
+author had already confirmed.}
 
-The scheme was derived from the first 112 papers, eight of which were excluded
+\ai{The scheme was derived from the first 112 papers, eight of which were excluded
 later (Section~\ref{sec:method:recheck}). The 29 later studies were assigned to
 it, and none of them required a new sub-category. For these studies, the
 keyword rules were made more specific: four keywords per paper (three if a
@@ -637,7 +637,7 @@ generic terms or benchmark names; and an existing phrase reused where the
 meaning is the same. The AI assistant drafted these keywords. The author
 reviewed all of them and agreed to changes for 11 of the 22 Tier-2 papers and
 none of the seven from the recheck. A draft sub-category already existed when
-these keywords were written, so they did not shape the scheme.
+these keywords were written, so they did not shape the scheme.}
 % <<< END REWRITE
 
 Clustering was constrained along one dimension only, the paper's
@@ -649,7 +649,7 @@ were judged genuinely mechanistically distinct from neighbouring clusters,
 rather than merged for size alone.
 
 % >>> REWRITE (AI draft): boundary rule RQ2-e / RQ4-d
-One boundary needed an explicit rule. Both RQ2-e (reflection, alignment,
+\ai{One boundary needed an explicit rule. Both RQ2-e (reflection, alignment,
 and credit assignment) and RQ4-d (failure attribution and recovery)
 involve assigning responsibility and correcting outputs. A paper is coded
 RQ4-d when its primary contribution is to diagnose a failure --- to
@@ -659,7 +659,7 @@ when responsibility assignment or output verification is a built-in part
 of the collaboration protocol or of the training signal, without a
 failure diagnosis as its output. Under this rule, SagaLLM's transactional
 rollback~\cite{sagallm2025} and the credit and blame signals of Yang et
-al.~\cite{rewardblame2025} are coded RQ2-e.
+al.~\cite{rewardblame2025} are coded RQ2-e.}
 % <<< END REWRITE
 
 This procedure yielded 22 sub-categories across the four facets (4, 5, 7,
@@ -671,7 +671,7 @@ Table~\ref{tab:classification-schema}.
 \small
 \caption{The two-level classification schema: each RQ facet (Level 1,
 fixed a priori), a worked example paper, one illustrative Level-2
-sub-category, and the paper count per facet (n=133).}
+sub-category, and the paper count per facet \aiedit{(n=133).}}
 \label{tab:classification-schema}
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.26\linewidth} >{\raggedright\arraybackslash}p{0.24\linewidth} >{\raggedright\arraybackslash}p{0.32\linewidth} r@{}}
 \toprule
@@ -681,28 +681,28 @@ RQ1 -- Execution topologies \& structural paradigms &
 Static / hand-designed architecture &
 A Large Language Model-Enabled Multi-Agent Collaboration Method for
 Complex Task Solving &
-23 (17\%) \\
+\aiedit{23 (17\%)} \\
 \addlinespace
 
 RQ2 -- Coordination, state-sharing \& modular memory &
 Memory architectures &
 A Hybrid, Multi-Layered Memory Architecture for Collaborative Reasoning
 in Multi-Agent Systems &
-25 (19\%) \\
+\aiedit{25 (19\%)} \\
 \addlinespace
 
 RQ3 -- Dynamic routing, adaptive control \& negotiation &
 Debate dynamics \& failure modes &
 ``Tipping the Balance'': Human Intervention in Large Language Model
 Multi-Agent Debate &
-49 (37\%) \\
+\ai{49 (37\%)} \\
 \addlinespace
 
 RQ4 -- Governance, observability, verification \& recovery &
 Trust, verification \& accountability infrastructure &
 A Trustworthy Agentic Multi-LLM Network: Challenges, Solutions, and a
 Use Case &
-36 (27\%) \\
+\ai{36 (27\%)} \\
 
 \bottomrule
 \end{tabular}
@@ -710,18 +710,18 @@ Use Case &
 \vspace{2pt}
 {\footnotesize Each facet resolves into 4--8 Level-2 sub-categories (22
 total: RQ1~4, RQ2~5, RQ3~7, RQ4~6); the sub-category shown per facet here
-is illustrative, not exhaustive. Validation Research accounts for 94\% of
-the full corpus (n=133).}
-\end{table}
+is illustrative, not exhaustive. Validation Research accounts for \aiedit{94\%} of
+the full corpus \aiedit{(n=133).}
+}\end{table}
 
-The complete keywording log (all 150 rows, including the nine papers
+\ai{The complete keywording log (all 150 rows, including the nine papers
 excluded in the keywording pass, eight from the database search and one
 snowball inclusion, and the eight papers excluded in the check of the
 included studies; \texttt{keywording\_log\_full.csv}) and the iteration log
 recording every merge, split, and rename decision
 (\texttt{iteration\_log.md}) are provided as supplementary material to
 support auditability. Publisher abstracts are omitted from the released
-log; each row carries the paper's DOI.
+log; each row carries the paper's DOI.}
 
 \subsection{Validity Evaluation}
 \label{sec:method:validity}
@@ -731,20 +731,20 @@ validity typology for mapping studies (\S3.6) \cite{petersen2015} has
 been used, and the results are documented here.
 
 Descriptive Validity -- if the data was recorded accurately -- A uniform
-coding scheme was conducted by a single screener on 133 papers. The main
+coding scheme was conducted by a single screener on \aiedit{133} papers. The main
 threat here was a spreadsheet fill-down error that mis-tagged
 approximately 34 exclusion reasons and hid 9 wrongly-excluded papers
 (Section~\ref{sec:method:selection}); this was caught by a manual
-reconciliation pass. A later check found the same error still present
+reconciliation pass. \ai{A later check found the same error still present
 in the snowball-stage and keywording-stage exclusion groups, where 45
 of 48 rows carried the criterion EC7 regardless of their written
 reason; these rows were recoded from their reasons (EC1, EC3, EC6, or
-IC1/IC2 not met), leaving three genuine duplicates under EC7. A second correction of the same kind surfaced during the
+IC1/IC2 not met), leaving three genuine duplicates under EC7.} A second correction of the same kind surfaced during the
 keywording pass: re-reading abstracts (and full text where unclear)
-found 9 studies that should not have been included --- eight from the
-database search (four that did not meet IC2, one that did not meet IC1,
+found \aiedit{9 studies that should not have been included --- eight from the
+database search (four that} did not meet IC2, \aiedit{one that did not meet IC1,
 two vertical-domain applications under EC1, and one duplicate journal
-version under EC7) and one snowball inclusion, TheBotCompany (EC1) ---
+version under EC7) and one snowball inclusion, TheBotCompany (EC1)} ---
 and they were removed from the corpus accordingly.
 
 Theoretical Validity -- if the method measures what it aims to measure --
@@ -755,7 +755,7 @@ a separate replication study, to agree with each other only 33\% of the
 time \cite{petersen2015,wohlin2013} -- an external benchmark on
 inter-team reliability, not a measurement of this study's own screening.
 % >>> REWRITE (AI draft): reliability and unchecked exclusions
-The available reliability data do not replace a second human reviewer. For
+\ai{The available reliability data do not replace a second human reviewer. For
 screening, 80 Tier-2 records were screened twice by the author, and 77
 received the same outcome (Cohen's $\kappa = 0.56$). The two rounds differed in
 procedure, since the first showed the abstract of every record and the second
@@ -765,14 +765,14 @@ described in Section~\ref{sec:method:classification} agreed with the author on
 the full texts and gave its view on inclusion before the author's final
 decisions, and it drafted the coding that the author then reviewed. This is
 one draft and one review, not two independent codings, and the drafts may have
-influenced the author.
+influenced the author.}
 
-The clarified criteria were also not applied to every earlier decision. All
+\ai{The clarified criteria were also not applied to every earlier decision. All
 studies included up to that point were checked against the contribution rule,
 but only 17 of the earlier exclusions were. Some of the other exclusions might
 be decided differently under the clarified wording, in particular studies that
 were excluded because they analyse existing systems and do not propose a new
-mechanism (Appendix~\ref{app:excluded}). Finally, the written IC3/EC3 decision
+mechanism (Appendix~\ref{app:excluded}).} \aiedit{Finally,} the written IC3/EC3 decision
 rule (Section~\ref{sec:method:selection}) was confirmed against the exclusion
 side only: no included paper in the final corpus specifically tests the hybrid
 case of an LLM-led coordinator invoking a reinforcement-learning sub-policy, so
@@ -788,7 +788,7 @@ deliberately scoped the review to papers contributing a generalizable
 orchestration mechanism, rather than vertical applications.
 
 % >>> REWRITE (AI draft): coverage limitations and bias toward RQ4
-Five further limitations affect coverage. First, the third facet of the
+\ai{Five further limitations affect coverage. First, the third facet of the
 search string contains no term for memory, communication, governance,
 verification, failure, or security, so RQ2 and RQ4 papers were found
 only when they also used a coordination word; this may under-sample these
@@ -804,23 +804,23 @@ seven title and abstract exclusions led to three inclusions, so further
 relevant papers may have been missed at this stage. Fifth, each
 paper was assigned to exactly one facet and one sub-category, so papers
 that contribute to two facets are counted only under their primary
-contribution.
+contribution.}
 
-Interpretive validity -- if the conclusions are reasonable given the
+\ai{Interpretive validity -- if the conclusions are reasonable given the
 results -- facet shares depend on how far the search is pushed.
 Table~\ref{tab:facet-stages} shows the facet counts at four stages. From the first stage to the last, RQ4 grew from 13 to 36 papers and RQ3 from 32
 to 49, while RQ1 and RQ2 ended where they started. After the database search, RQ4 was the smallest facet; in the
-final corpus it is the second largest. The RQ facets themselves were fixed
-a priori (Section~\ref{sec:method:rq}); only their shares depend on the
-search.
+final corpus it is the second largest.} The RQ facets themselves were fixed
+a priori (Section~\ref{sec:method:rq}); \aiedit{only their shares depend on the
+search.}
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Facet counts at four stages of the search. The second stage also
-includes the corrections in Fig.~\ref{fig:funnel}.}
+\caption{\ai{Facet counts at four stages of the search. The second stage also
+includes the corrections in Fig.~\ref{fig:funnel}.}}
 \label{tab:facet-stages}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.40\linewidth} r r r r r@{}}
+\aitable \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.40\linewidth} r r r r r@{}}
 \toprule
 \textbf{Stage} & \textbf{RQ1} & \textbf{RQ2} & \textbf{RQ3} & \textbf{RQ4} & \textbf{Total} \\
 \midrule
@@ -832,7 +832,7 @@ After the rechecks (final corpus) & 23 (17\%) & 25 (19\%) & 49 (37\%) & 36 (27\%
 \end{tabular}
 \end{table}
 
-Two possible sources of bias toward RQ4 were examined. First, each facet
+\ai{Two possible sources of bias toward RQ4 were examined. First, each facet
 supplied five of the 20 snowball seeds, which gives RQ4 more weight than it has
 in the database results. The RQ4 seeds did not dominate the Tier-2 pool,
 however: they supplied 123 of the 815 screened candidates (15\%) but 10 of the
@@ -845,7 +845,7 @@ would hold 27 of 123 papers (22\%). It would still be the second largest facet,
 but only two papers ahead of RQ2. The RQ4-d count of 6 papers is also sensitive
 to the search, because the search string has no failure or recovery terms and
 because the full text of one further candidate on failure attribution could not
-be obtained.
+be obtained.}
 % <<< END REWRITE
 
 This assessment was conducted with Petersen et al.'s own rigor rubric
